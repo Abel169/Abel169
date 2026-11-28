@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Sogoba · Bande démo</title>
+<style>
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Unb;src:url(fonts/unbounded-latin-900-normal.woff2);font-weight:900}
+:root{--ac:#6D3BF5;--ink:#0E0B1F;--bg:#F6F4FF;--gr:linear-gradient(100deg,#25F4EE 0%,#8B5CF6 50%,#FE2C55 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#fff}
+body{font-family:DM;color:var(--ink)}
+#stage{position:absolute;inset:0;overflow:hidden;background:var(--bg)}
+#glow{position:absolute;inset:-300px;background:radial-gradient(circle at 50% 40%,rgba(109,59,245,.14),rgba(109,59,245,0) 45%)}
+.a{position:absolute;left:0;top:0;will-change:transform,opacity}
+.h{font-weight:700;letter-spacing:-3px;line-height:1;white-space:nowrap;width:1080px;text-align:center}
+.hl{display:inline-block;padding:0 .18em .06em;border-radius:.16em;background:var(--ac);color:#fff}
+.phone{width:540px;height:1060px;border-radius:72px;background:#fff;padding:18px;box-shadow:0 0 0 2px #E4E0F5,0 60px 120px rgba(40,20,120,.22)}
+.scr{position:relative;width:504px;height:1024px;border-radius:56px;overflow:hidden;background:#EDEAF7}
+.ui{padding:20px 28px;border-radius:26px;background:#fff;box-shadow:0 20px 50px rgba(40,20,120,.16);display:flex;align-items:center;gap:16px;font-weight:700;font-size:32px;white-space:nowrap}
+.ck{width:46px;height:46px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-size:26px;flex:none}
+.chip{padding:12px 26px;border-radius:40px;background:#fff;box-shadow:0 10px 30px rgba(40,20,120,.12);font-weight:700;font-size:28px;white-space:nowrap}
+.post{position:absolute;left:24px;right:24px;height:300px;border-radius:30px;background:#fff;overflow:hidden}
+.post i{position:absolute;left:24px;right:24px;height:22px;border-radius:11px;background:#E8E4F5}
+#circ{position:absolute;left:540px;top:960px;width:100px;height:100px;margin:-50px;border-radius:50%;background:var(--ac);z-index:30}
+#sig{position:absolute;left:0;width:1080px;top:1866px;text-align:center;font-weight:700;font-size:20px;letter-spacing:9px;color:rgba(14,11,31,.4);z-index:50}
+</style></head><body>
+<div id="stage"><div id="glow"></div>
+ <!-- hook -->
+ <div class="a h" id="k1" style="font-size:92px">Tu scrolles…</div>
+ <div class="a phone" id="ph0"><div class="scr" id="feed"></div></div>
+ <div class="a" id="stop" style="padding:30px 60px;border-radius:40px;background:var(--ink);color:#fff;font-family:Unb;font-weight:900;font-size:150px;letter-spacing:-4px;z-index:20">STOP.</div>
+ <div id="circ"></div>
+ <div class="a h" id="k2" style="font-size:110px;color:#fff;z-index:31">Moi, je crée</div>
+ <div class="a h" id="k3" style="font-size:66px;color:#fff;z-index:31">des vidéos qui <span style="background:#fff;color:var(--ac);padding:0 .2em .06em;border-radius:.16em">arrêtent le scroll.</span></div>
+ <!-- reel -->
+ <div class="a chip" id="lab" style="font-size:30px"></div>
+ <div class="a phone" id="ph1"><div class="scr"><img id="clip" style="width:100%;height:100%;object-fit:cover;display:block"></div></div>
+ <div class="a" id="cnt" style="font-family:Unb;font-weight:900;font-size:34px;color:var(--ac)"></div>
+ <div class="a" id="bar" style="width:420px;height:10px;border-radius:5px;background:#E4E0F5;overflow:hidden"><div id="barf" style="height:100%;width:0;background:var(--ac)"></div></div>
+ <div class="a ui fl" id="u1"><span class="ck">✓</span>Motion design</div>
+ <div class="a ui fl" id="u2"><span class="ck">✓</span>Voix off</div>
+ <div class="a ui fl" id="u3"><span class="ck">✓</span>Sous-titres</div>
+ <div class="a ui fl" id="u4"><span class="ck">✓</span>Livré en 48 h</div>
+ <!-- checklist -->
+ <div class="a h" id="c0" style="font-size:44px;color:#7A7495;font-weight:500;letter-spacing:0">Tout ce qu’il te faut :</div>
+ <div class="a" id="clist" style="width:760px"></div>
+ <div class="a h" id="cdone" style="font-size:96px">Tout est <span class="hl">prêt.</span></div>
+ <!-- logo -->
+ <div class="a" id="dot" style="width:120px;height:120px;border-radius:50%;background:var(--gr)"></div>
+ <div class="a h" id="w1" style="font-family:Unb;font-weight:900;font-size:120px;letter-spacing:-4px">SOGOBA</div>
+ <div class="a h" id="w2" style="font-family:Unb;font-weight:900;font-size:120px;letter-spacing:-4px"><span style="background:var(--gr);-webkit-background-clip:text;color:transparent">CRÉATIVE</span></div>
+ <div class="a h" id="w3" style="font-size:52px;font-weight:500;letter-spacing:-1px">Ton produit mérite d’être <b class="hl">vu.</b></div>
+ <div class="a chip" id="w4" style="background:#25D366;color:#fff;font-size:40px">WhatsApp · +223 64 97 57 93</div>
+ <div class="a chip" id="w5" style="font-size:34px">@sogobacreative · Motion design · Bamako</div>
+</div>
+<div id="sig">SOGOBA CRÉATIVE</div>
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const lerp=(a,b,t)=>a+(b-a)*t;const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const EZ={outExpo:x=>x>=1?1:1-Math.pow(2,-10*x),outBack:x=>{const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)},outCubic:x=>1-Math.pow(1-x,3),inCubic:x=>x*x*x,inOutCubic:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,inExpo:x=>x<=0?0:Math.pow(2,10*x-10)};
+const E=(t,a,b,e='outExpo')=>EZ[e](seg(t,a,b));
+function tf(el,o){const {x=0,y=0,s=1,r=0,c=true,op}=o;el.style.transform=`translate(${x}px,${y}px)${c?' translate(-50%,-50%)':''} rotate(${r}deg) scale(${s})`;if(op!==undefined)el.style.opacity=op;}
+const show=(ids,on)=>ids.forEach(i=>$(i).style.display=on?'':'none');
+// feed placeholder
+$('feed').innerHTML='<div id="feedin" style="position:absolute;inset:0">'+Array.from({length:14},(_,i)=>`<div class="post" style="top:${30+i*330}px;background:${['#fff','#F1EEFB','#fff'][i%3]}"><i style="top:200px;width:60%"></i><i style="top:240px;width:40%"></i><div style="position:absolute;left:24px;top:24px;width:150px;height:150px;border-radius:24px;background:${['#DDD6F7','#F7D6E0','#D6F2F7'][i%3]}"></div></div>`).join('')+'</div>';
+const CL=[['Typographie animée','c0'],['Histoire de marque','c1'],['Pub d’appli','c2'],['Spot BTP','c3'],['Tuto WhatsApp','c4'],['Tuto Orange Money','c5']];
+const R0=3.3,RD=1.2;
+const CK=['Spots publicitaires','Tutoriels animés','Histoires de marques','Présentations d’appli'];
+$('clist').innerHTML=CK.map(c=>`<div class="ui ckl" style="margin-bottom:22px;font-size:40px"><span class="ck">✓</span>${c}</div>`).join('');
+let curSrc='';
+function render(t){
+ /* HOOK 0-2.2 */
+ const hk=t<2.25;show(['k1','ph0','stop'],hk);
+ if(hk){tf($('k1'),{x:540,y:300,op:E(t,0,.25),s:lerp(1.15,1,E(t,0,.35))});
+  const st=1.2;const sp=t<st?t*3600*(1-seg(t,.9,st)*.85):st*3600*.6;$('feedin').style.transform=`translateY(${-(sp%3300)}px)`;
+  $('feedin').style.filter=`blur(${t<st?(1-seg(t,.8,st))*6:0}px)`;
+  const ps=E(t,0,.4,'outCubic');tf($('ph0'),{x:540,y:1040,s:lerp(.9,.82,ps)+(t>st&&t<st+.15?.02:0)});
+  const sp2=E(t,st,st+.18,'outBack');tf($('stop'),{x:540,y:1040,s:lerp(2.2,1,clamp(sp2)),r:-6,op:t<st?0:1});}
+ // circle wipe 1.75-2.25 grows, shrinks to nothing at 3.3
+ const cg=E(t,1.75,2.2,'inOutCubic'),cs=E(t,3.05,3.35,'inCubic');const cr=t<1.75?0:(t<3.05?cg*46:46*(1-cs));
+ $('circ').style.transform=`scale(${cr})`;$('circ').style.display=cr>0.01?'':'none';
+ show(['k2','k3'],t>=2.1&&t<3.3);
+ if(t>=2.1&&t<3.3){const a=E(t,2.15,2.45),b=E(t,2.45,2.75);tf($('k2'),{x:540,y:860+(1-a)*60,op:a*(1-cs)});tf($('k3'),{x:540,y:1000+(1-b)*60,op:b*(1-cs)});}
+ /* REEL 3.3-10.5 */
+ const rl=t>=R0-.05&&t<R0+CL.length*RD+.3;show(['ph1','lab','cnt','bar','u1','u2','u3','u4'],rl);
+ if(rl){const lt=t-R0,ci=clamp(Math.floor(lt/RD),0,CL.length-1),ct=lt-ci*RD;
+  const pin=E(t,R0-.05,R0+.45,'outBack'),pout=E(t,R0+CL.length*RD-.1,R0+CL.length*RD+.3,'inCubic');
+  const punch=ct<.18?1+.04*(1-ct/.18):1;
+  tf($('ph1'),{x:540,y:1000,s:lerp(.4,.9,clamp(pin))*punch*(1-pout*.6),r:(ci%2?1.5:-1.5)*(1-E(ct,0,.3)),op:1-pout});
+  const fr=clamp(Math.floor(ct*30),0,37)+1;const src=`clips/${CL[ci][1]}/f${String(fr).padStart(3,'0')}.jpg`;if(src!==curSrc){$('clip').src=src;curSrc=src}
+  $('lab').textContent=CL[ci][0];tf($('lab'),{x:540,y:390,s:E(ct,0,.25,'outBack'),op:1-pout});
+  $('cnt').textContent=`0${ci+1} / 0${CL.length}`;tf($('cnt'),{x:540,y:1570,op:(1-pout)*E(t,R0,R0+.3)});
+  tf($('bar'),{x:540,y:1620,op:(1-pout)*E(t,R0,R0+.3)});$('barf').style.width=(clamp(lt/(CL.length*RD))*100)+'%';
+  [['u1',250,640,3.6],['u2',840,860,4.9],['u3',240,1240,6.2],['u4',830,1440,7.5]].forEach(([id,x,y,a],i)=>{const p=E(t,a,a+.4,'outBack');tf($(id),{x:x+(1-clamp(p))*(x<540?-500:500),y:y+Math.sin(t*2+i)*8,s:.9,op:clamp(p*2)*(1-pout)})});}
+ /* CHECKLIST 10.5-12.4 */
+ const C0=R0+CL.length*RD+.2;const ckOn=t>=C0&&t<12.6;show(['c0','clist','cdone'],ckOn);
+ if(ckOn){tf($('c0'),{x:540,y:560,op:E(t,C0,C0+.25)});tf($('clist'),{x:540,y:900});
+  document.querySelectorAll('.ckl').forEach((el,i)=>{const p=E(t,C0+.15+i*.22,C0+.45+i*.22,'outBack');el.style.transform=`translateX(${(1-clamp(p))*(i%2?600:-600)}px) scale(${.9+.1*clamp(p)})`;el.style.opacity=clamp(p*2)});
+  const d=E(t,C0+1.2,C0+1.45,'outBack');tf($('cdone'),{x:540,y:1290,s:d,op:clamp(d*2)});
+  const out=E(t,12.3,12.6,'inCubic');['c0','clist','cdone'].forEach(id=>$(id).style.opacity=(+($(id).style.opacity||1))*(1-out));}
+ /* LOGO 12.4-15 */
+ const L0=12.45;const lg=t>=L0;show(['dot','w1','w2','w3','w4','w5'],lg);
+ if(lg){const dp=E(t,L0,L0+.3,'outBack');const dm=E(t,L0+.35,L0+.6,'inOutCubic');tf($('dot'),{x:lerp(540,540,dm),y:lerp(960,560,dm),s:dp*(1-dm*.55)});
+  const a1=E(t,L0+.45,L0+.75);tf($('w1'),{x:540,y:740+(1-a1)*40,op:a1});const a2=E(t,L0+.6,L0+.9);tf($('w2'),{x:540,y:870+(1-a2)*40,op:a2});
+  const a3=E(t,L0+.95,L0+1.25);tf($('w3'),{x:540,y:1030,op:a3});
+  const a4=E(t,L0+1.25,L0+1.55,'outBack');tf($('w4'),{x:540,y:1220,s:a4});const a5=E(t,L0+1.45,L0+1.75);tf($('w5'),{x:540,y:1330,op:a5});}
+}
+window.render=render;
+window.settle=()=>$('clip').decode().catch(()=>{});
+window.ready=Promise.all([document.fonts.load('700 40px DM'),document.fonts.load('500 40px DM'),document.fonts.load('900 40px Unb')]);
+</script></body></html>
