@@ -2,13 +2,15 @@
 
 Règles fixées le 28 novembre 2026, à appliquer pour chaque vidéo.
 
-## 1. Seulement des ressources gratuites
-- **Aucune dépense de crédits ElevenLabs.** Pas de voix IA, d'images IA, de vidéos IA ni de musique IA, sauf si Abel le demande pour une vidéo précise.
-- **Les visuels** sont dessinés en code : formes, illustrations vectorielles, typographie et textures.
-- **Les polices** sont gratuites (Fontsource, installées via npm).
-- **Les effets sonores** sont fabriqués à la main (sfx.py).
-- **La musique** est ajoutée par Abel sur TikTok au moment de publier (un son tendance).
-- **La voix :** pas de voix par défaut, tout passe par le texte à l'écran. La voix d'Abel peut être ajoutée quand il peut enregistrer.
+## 1. Ressources gratuites uniquement (mise à jour du 28 nov.)
+- **ElevenLabs reste utilisé, en plan gratuit** : **la voix off** est choisie selon le sujet. Pas toujours Tony : David pour les conseils dynamiques, Bakumba pour les histoires de marques, Marco 13 pour les tutos, Dahlia ou Clara pour une voix féminine. Ne pas dépasser le quota gratuit (environ 10 000 crédits par mois).
+- **Les effets sonores et la musique : Abel s'en occupe** au montage ou sur TikTok. Livrer la vidéo avec **la voix seule**, bien calée, sans effets ni musique.
+- **Les images d'illustration**, de qualité pro et fidèles au texte, dans cet ordre de priorité :
+  1. génération d'images ElevenLabs, dans le quota gratuit du jour (environ 3 images) ;
+  2. génération d'images Canva, avec les crédits gratuits ;
+  3. illustration dessinée en code (SVG/CSS), toujours possible.
+  Toujours demander le **format vertical 9:16** au générateur.
+- **Les polices** restent gratuites (Fontsource, via npm).
 - **Les pubs de clients** respectent les licences : pas de contenu dont la licence interdit l'usage commercial.
 
 ## 2. Économiser
@@ -20,7 +22,8 @@ Quand Abel demande le programme du jour, livrer directement **une vidéo prête 
 1. un sujet utile pour les commerçants et entrepreneurs maliens ;
 2. le style qui convient au sujet (voir ci-dessous), jamais le même deux fois de suite ;
 3. **une accroche dans la première seconde qui arrête le scroll** : un mouvement inattendu, une question choc, un chiffre ou une contradiction ;
-4. la description TikTok, les hashtags, le conseil pour le son et l'heure de publication.
+4. la voix off ElevenLabs adaptée, calée mot par mot grâce à la transcription gratuite ;
+5. la description TikTok, les hashtags et l'heure de publication.
 
 ## 4. Les 5 styles (planche-styles/)
 | Style | Pour quels sujets |
