@@ -27,6 +27,7 @@ Quand Abel demande le programme du jour, livrer directement **une vidéo prête 
 
 ## 4. Références Prompt Motion
 Avant chaque vidéo motion design, consulter `references-motion/index-prompt-motion.json`. Choisir 2 ou 3 références du bon style, analyser leurs techniques et les adapter, **sans copier**. Voir `references-motion/README.md`.
+Pour **chaque scène**, chercher le mouvement adapté dans **Motion Prompt** (`node … search <mots>`), et le porter avec ses timings exacts. Citer les numéros utilisés à Abel.
 
 ## 5. Les styles (planche-styles/)
 | Style | Pour quels sujets |
