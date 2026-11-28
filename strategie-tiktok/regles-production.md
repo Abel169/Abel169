@@ -25,7 +25,10 @@ Quand Abel demande le programme du jour, livrer directement **une vidéo prête 
 4. la voix off ElevenLabs adaptée, calée mot par mot grâce à la transcription gratuite ;
 5. la description TikTok, les hashtags et l'heure de publication.
 
-## 4. Les 5 styles (planche-styles/)
+## 4. Références Prompt Motion
+Avant chaque vidéo motion design, consulter `references-motion/index-prompt-motion.json`. Choisir 2 ou 3 références du bon style, analyser leurs techniques et les adapter, **sans copier**. Voir `references-motion/README.md`.
+
+## 5. Les styles (planche-styles/)
 | Style | Pour quels sujets |
 |---|---|
 | 1. Papier découpé | Histoires, conseils « humains » |
@@ -33,8 +36,9 @@ Quand Abel demande le programme du jour, livrer directement **une vidéo prête 
 | 3. Isométrique | Commerce, BTP, logistique |
 | 4. Plat et lumineux | Tutos, applis, services |
 | 5. Luxe et éditorial | Beauté, mode, haut de gamme |
+| 6. Clean & Product UI | Services, applis, banques, voyages, bande démo |
 
-## 5. Les règles qui restent valables
+## 6. Les règles qui restent valables
 - Ne jamais inventer de faits. Les histoires de marques se font seulement à partir de sources vérifiées.
 - Les images de clients et de personnes restent hors de GitHub sans leur accord.
 - Aucune dépense publicitaire TikTok sans validation explicite d'Abel.
