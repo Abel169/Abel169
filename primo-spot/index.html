@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>PRIMO · Teaser</title>
+<style>
+@font-face{font-family:Fr;src:url(fonts/fraunces-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Fr;src:url(fonts/fraunces-latin-400-italic.woff2);font-style:italic;font-weight:400}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-500-normal.woff2);font-weight:500}
+:root{--g:#1E4A35;--g2:#163828;--gold:#C9A04A;--cr:#F6F1E6;--ink:#14261C}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#stage{position:absolute;inset:0;overflow:hidden}
+.L{position:absolute;inset:0;overflow:hidden}
+.a{position:absolute;left:0;top:0;will-change:transform,opacity}
+.ser{font-family:Fr;font-weight:600;letter-spacing:-2px;line-height:1.02;white-space:nowrap;text-align:center;width:1080px}
+.it{font-family:Fr;font-style:italic;font-weight:400;color:var(--gold)}
+.eb{font-family:DM;font-weight:700;letter-spacing:8px;font-size:26px;white-space:nowrap;text-align:center;width:1080px}
+.clip{position:absolute;left:0;width:1080px;overflow:hidden}
+.card{width:860px;height:300px;border-radius:30px}
+.face{position:absolute;inset:0;border-radius:30px;display:flex;align-items:center;gap:34px;padding:0 50px}
+.face .ic{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;font-size:80px;flex:none}
+.face .t1{font-family:DM;font-weight:700;font-size:24px;letter-spacing:6px;opacity:.7}
+.face .t2{font-family:Fr;font-weight:600;font-size:56px;line-height:1.05;margin-top:8px}
+canvas{position:absolute;left:0;top:0}
+#sig{position:absolute;left:0;width:1080px;top:1866px;text-align:center;font-family:DM;font-weight:700;font-size:20px;letter-spacing:9px;z-index:50}
+</style></head><body>
+<div id="stage">
+ <!-- layer A (green) and layer B (cream) alternate; #017 mask transition reveals the next layer inside a growing circle -->
+ <div class="L" id="LA" style="background:var(--g)"></div>
+ <div class="L" id="LB" style="background:var(--cr)"></div>
+</div>
+<div id="sig">SOGOBA CRÉATIVE</div>
+
+<template id="tpl">
+ <!-- S0 hook -->
+ <div class="sc" data-s="0">
+  <svg class="a" id="wheat" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+  <div class="eb a" id="h0" style="top:520px;color:var(--gold)">À TOUS LES ÉLEVEURS</div>
+  <div class="clip" style="top:600px;height:170px"><div class="ser a" id="h1" style="font-size:112px;color:var(--cr)">Éleveurs de porcs</div></div>
+  <div style="position:absolute;left:340px;width:400px;top:780px;height:5px;background:var(--gold);transform-origin:50% 50%" id="hline"></div>
+  <div class="clip" style="top:790px;height:170px"><div class="ser it a" id="h2" style="font-size:140px">de Bamako…</div></div>
+  <div class="ser a" id="h3" style="font-size:64px;color:var(--cr);top:1010px">écoutez bien.</div>
+ </div>
+ <!-- S1 mangeoire -->
+ <div class="sc" data-s="1">
+  <div class="eb a" style="top:330px;color:#7A8B7F" id="m0">LE SECRET</div>
+  <div class="clip" style="top:400px;height:150px"><div class="ser a" id="m1" style="font-size:118px;color:var(--ink)">Un bon élevage</div></div>
+  <div class="clip" style="top:560px;height:250px"><div class="ser it a" id="m2" style="font-size:96px;line-height:1.1">commence dans<br>la mangeoire.</div></div>
+  <canvas id="grain" width="1080" height="1920"></canvas>
+  <svg class="a" id="trough" width="1080" height="1920" viewBox="0 0 1080 1920">
+   <path d="M210 1380 L870 1380 L820 1560 L260 1560 Z" fill="#1E4A35"/><rect x="190" y="1360" width="700" height="34" rx="17" fill="#163828"/>
+   <rect x="300" y="1560" width="40" height="90" fill="#163828"/><rect x="740" y="1560" width="40" height="90" fill="#163828"/>
+   <path id="pile" d="M260 1380 Q540 1380 820 1380 Z" fill="#C9A04A"/>
+  </svg>
+ </div>
+ <!-- S2 PRIMO reveal -->
+ <div class="sc" data-s="2">
+  <div class="eb a" id="p0" style="top:430px;color:var(--gold)">BIENTÔT</div>
+  <img class="a" id="pig" src="assets/pig-light.png" style="width:720px">
+  <div class="clip" style="top:1170px;height:220px"><div class="a" id="pw" style="width:1080px;text-align:center;font-family:Mont;font-weight:800;font-size:200px;letter-spacing:6px;color:var(--cr)">PRIMO</div></div>
+  <div class="a" id="p3" style="padding:18px 42px;border-radius:50px;border:3px solid var(--gold);color:var(--gold);font-family:DM;font-weight:700;font-size:38px;letter-spacing:4px;white-space:nowrap">ARRIVE À BAMAKO</div>
+ </div>
+ <!-- S3 two pillars (#021 flip) -->
+ <div class="sc" data-s="3">
+  <div class="eb a" id="q0" style="top:380px;color:#7A8B7F">CE QUI ARRIVE</div>
+  <div class="a card" id="cA"><div class="face" id="cAf" style="background:var(--g);color:var(--cr)"><div class="ic" style="background:rgba(201,160,74,.18)">🌾</div><div><div class="t1">01 · PRIMO</div><div class="t2">Aliments<br><span class="it">pour porcs</span></div></div></div><div class="face" id="cAb" style="background:var(--gold)"></div></div>
+  <div class="a card" id="cB"><div class="face" id="cBf" style="background:#fff;color:var(--ink);box-shadow:0 30px 60px rgba(20,38,28,.12)"><div class="ic" style="background:rgba(30,74,53,.1)">🐖</div><div><div class="t1">02 · PRIMO</div><div class="t2">Élevage &amp; vente<br><span class="it">de porcs vivants</span></div></div></div><div class="face" id="cBb" style="background:var(--g)"></div></div>
+  <div class="ser it a" id="q3" style="font-size:96px;top:1430px">ici, à Bamako.</div>
+ </div>
+ <!-- S4 lieu -->
+ <div class="sc" data-s="4">
+  <svg class="a" id="map" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+  <div class="a" id="pin" style="width:120px;height:160px"><svg width="120" height="160" viewBox="0 0 24 32"><path d="M12 0C5.4 0 0 5.4 0 12c0 9 12 20 12 20s12-11 12-20C24 5.4 18.6 0 12 0z" fill="#C9A04A"/><circle cx="12" cy="12" r="5" fill="#1E4A35"/></svg></div>
+  <div class="eb a" id="r0" style="top:420px;color:var(--gold)">RENDEZ-VOUS À</div>
+  <div class="clip" style="top:480px;height:200px"><div class="ser a" id="r1" style="font-size:170px;color:var(--cr)">Faladiè</div></div>
+  <div class="ser it a" id="r2" style="font-size:72px;top:1450px">près de la pharmacie</div>
+ </div>
+ <!-- S5 abonnez-vous -->
+ <div class="sc" data-s="5">
+  <div class="clip" style="top:380px;height:160px"><div class="ser a" id="f1" style="font-size:130px;color:var(--ink)">Abonnez-vous</div></div>
+  <div class="ser it a" id="f2" style="font-size:66px;top:560px">pour être les premiers informés</div>
+  <div class="a" id="fbcard" style="width:860px;padding:40px;border-radius:34px;background:#fff;box-shadow:0 40px 90px rgba(20,38,28,.14);display:flex;align-items:center;gap:30px">
+   <div style="width:150px;height:150px;border-radius:50%;background:#fff;border:3px solid #E6E0D2;display:grid;place-items:center;overflow:hidden;flex:none"><img src="assets/pig.png" style="width:130px"></div>
+   <div style="flex:1"><div style="font-family:DM;font-weight:700;font-size:40px;color:var(--ink)">PRIMO Aliments &amp; Élevage</div><div style="font-family:DM;font-weight:500;font-size:28px;color:#7A8B7F;margin-top:6px">Agriculture · Bamako</div>
+   <div id="fbtn" style="margin-top:22px;display:inline-block;padding:16px 40px;border-radius:14px;background:#1877F2;color:#fff;font-family:DM;font-weight:700;font-size:32px">+ S’abonner</div></div>
+  </div>
+  <div class="a" id="cur" style="width:70px;height:70px"><svg width="70" height="70" viewBox="0 0 24 24"><path d="M5 2l14 9-6 1.5L16.5 20l-3 1.3-3.4-7.5L5 18z" fill="#14261C" stroke="#fff" stroke-width="1.3"/></svg></div>
+  <div class="eb a" id="f3" style="top:1420px;color:#7A8B7F">DU LANCEMENT</div>
+ </div>
+ <!-- S6 whatsapp -->
+ <div class="sc" data-s="6">
+  <div class="eb a" id="w0" style="top:560px;color:var(--gold)">WHATSAPP</div>
+  <div class="a" id="wico" style="width:180px;height:180px;border-radius:50%;background:#25D366;display:grid;place-items:center"><svg width="110" height="110" viewBox="0 0 24 24"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg></div>
+  <div class="a" id="num" style="width:1080px;text-align:center;font-family:Mont;font-weight:800;font-size:132px;color:var(--cr);white-space:nowrap"></div>
+  <div class="ser it a" id="w2" style="font-size:54px;top:1290px">+223</div>
+ </div>
+ <!-- S7 end -->
+ <div class="sc" data-s="7">
+  <img class="a" id="ePig" src="assets/pig.png" style="width:640px">
+  <div class="clip" style="top:980px;height:200px"><div class="a" id="eW" style="width:1080px;text-align:center;font-family:Mont;font-weight:800;font-size:180px;letter-spacing:5px;color:var(--g)">PRIMO</div></div>
+  <div class="ser it a" id="eT" style="font-size:76px;top:1190px">Aliments &amp; Élevage</div>
+  <div class="a" id="eI" style="width:900px;padding:26px 30px;border-radius:26px;background:var(--g);color:var(--cr);font-family:DM;font-weight:700;font-size:34px;text-align:center;line-height:1.5">📍 Faladiè, près de la pharmacie · Bamako<br><span style="color:var(--gold)">WhatsApp +223 83 05 10 10</span></div>
+  <div class="eb a" id="eB" style="top:1640px;color:var(--gold)">BIENTÔT DISPONIBLE</div>
+ </div>
+</template>
+<script>
+// Motion moves adapted from Motion Prompt (MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/):
+// #005 Mask reveal · #017 Mask transition · #015 Particles · #021 Flip — timings/easing ported from their specs.
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const lerp=(a,b,t)=>a+(b-a)*t;const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const EZ={quintOut:x=>1-Math.pow(1-x,5),cubicIO:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,cubicIn:x=>x*x*x,cubicOut:x=>1-Math.pow(1-x,3),
+ backOut:(x,s=1.5)=>1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2),backIn:(x,s=1.2)=>(s+1)*x*x*x-s*x*x};
+const E=(t,a,b,e='quintOut')=>EZ[e](seg(t,a,b));
+function tf(el,o){const {x=0,y=0,s=1,r=0,c=true,op}=o;el.style.transform=`translate(${x}px,${y}px)${c?' translate(-50%,-50%)':''} rotate(${r}deg) scale(${s})`;if(op!==undefined)el.style.opacity=op;}
+const O=0.3,W=t=>t+O;
+// scene starts (word-aligned) and which layer (A green / B cream) each lives on
+const SC=[[0,'A'],[W(3.1),'B'],[W(5.75),'A'],[W(7.7),'B'],[W(12.35),'A'],[W(14.85),'B'],[W(17.95),'A'],[W(21.45),'B']];const END=25.6;
+// build: clone each scene into its layer
+const tpl=$('tpl').content;const scenes=[...tpl.querySelectorAll('.sc')];
+scenes.forEach((s,i)=>{const n=s.cloneNode(true);n.style.position='absolute';n.style.inset='0';n.style.display='none';$('L'+SC[i][1]).appendChild(n)});
+const sceneEl=i=>document.querySelector(`.sc[data-s="${i}"]`);
+// wheat stalk (hook)
+(function(){const s=$('wheat');let h='<path id="stem" d="M540 1920 C 540 1700, 548 1500, 540 1300" fill="none" stroke="#C9A04A" stroke-width="8" stroke-linecap="round" pathLength="1"/>';
+ for(let i=0;i<7;i++){const y=1640-i*52;h+=`<ellipse class="kern" cx="${540+(i%2?28:-28)}" cy="${y}" rx="20" ry="44" fill="#C9A04A" transform="rotate(${i%2?28:-28} ${540+(i%2?28:-28)} ${y})"/>`}
+ h+='<ellipse class="kern" cx="540" cy="1290" rx="18" ry="46" fill="#C9A04A"/>';s.innerHTML=h})();
+// map (S4)
+(function(){const s=$('map');let h='';const R=[['M-50 900 C 300 860, 700 980, 1130 920',26],['M300 1950 C 360 1500, 420 1200, 520 700',20],['M1130 1500 C 800 1400, 600 1300, 520 1050',16],['M-50 1300 C 200 1250, 400 1150, 520 1050',14],['M700 1950 C 690 1600, 620 1300, 520 1050',12]];
+ R.forEach(([d,w],i)=>h+=`<path class="road" d="${d}" fill="none" stroke="rgba(246,241,230,${.16+i*.03})" stroke-width="${w}" stroke-linecap="round" pathLength="1"/>`);
+ h+='<circle id="ring" cx="520" cy="1050" r="20" fill="none" stroke="#C9A04A" stroke-width="5"/>';s.innerHTML=h})();
+// #015 Particles, adapted: grains falling into the trough (gravity 470 px/s² scaled ×2.6 for 1080p), fixed seed
+const gctx=$('grain').getContext('2d');let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
+const GR=Array.from({length:90},()=>({x:240+rnd()*600,t0:rnd()*1.9,vx:(rnd()-.5)*120,sz:5+rnd()*6,spin:(rnd()-.5)*9,kind:Math.floor(rnd()*3)}));
+function grains(u){gctx.clearRect(0,0,1080,1920);gctx.fillStyle='#C9A04A';const G=470*2.6;
+ GR.forEach(p=>{const tt=u-p.t0;if(tt<0)return;const y=760+0.5*G*tt*tt;if(y>1385)return;const x=p.x+p.vx*tt;const a=Math.min(1,tt/.06);gctx.globalAlpha=a;
+  gctx.save();gctx.translate(x,y);gctx.rotate(tt*p.spin);const sz=p.sz*1.6;if(p.kind===0){gctx.beginPath();gctx.ellipse(0,0,sz*.6,sz,0,0,7);gctx.fill()}else{gctx.beginPath();gctx.ellipse(0,0,sz*.5,sz*1.2,0,0,7);gctx.fill()}gctx.restore()});gctx.globalAlpha=1;
+ const fill=clamp(u/2.2);$('pile').setAttribute('d',`M260 1380 Q540 ${1380-fill*170} 820 1380 Z`)}
+// #021 Flip: rotate 180° over 1.05 s with backOut(1.5); width ×|cosθ|; face swap at 90°; +8% scale & lift on sin
+function flip(card,front,back,t,a,y){const p=seg(t,a,a+1.05);const th=Math.PI*EZ.backOut(p,1.5);const c=Math.cos(th),sn=Math.abs(Math.sin(th));
+ // here the card arrives showing its back (brand colour) and turns to its front
+ const showFront=c<0;front.style.display=showFront?'flex':'none';back.style.display=showFront?'none':'flex';
+ card.style.transform=`translate(540px,${y-6*sn}px) translate(-50%,-50%) scaleX(${Math.max(.02,Math.abs(c))}) scale(${1+.08*sn})`;front.style.filter=back.style.filter=`brightness(${1-.34*sn})`;card.style.opacity=t<a-.3?0:E(t,a-.3,a)}
+// #005 Mask reveal: line grows 0.1–0.5 s (cubic IO), top text rises from +120 into clip 0.35–1.0 s quint out, bottom drops from −60 0.55–1.15 s
+function reveal(el,t,a,dir=1,dist=180){el.style.transform=`translateY(${(1-E(t,a,a+.65))*dist*dir}px)`}
+function render(t){
+ let cur=0;SC.forEach(([s],i)=>{if(t>=s)cur=i});
+ // #017 Mask transition: next scene inside a growing circle, 1.15 s cubic IO, with a 7px outline (scaled ×2)
+ const nxt=SC[cur+1];const trDur=1.15*.6;let trP=0;if(nxt&&t>nxt[0]-trDur)trP=EZ.cubicIO(seg(t,nxt[0]-trDur,nxt[0]));
+ const show=new Set([cur]);if(trP>0)show.add(cur+1);
+ document.querySelectorAll('.sc').forEach(el=>{const i=+el.dataset.s;el.style.display=show.has(i)?'block':'none'});
+ const curL=SC[cur][1],nxtL=nxt?nxt[1]:null;
+ $('LA').style.zIndex=$('LB').style.zIndex=1;
+ const top=trP>0?nxtL:curL;$('L'+top).style.zIndex=2;
+ const ox=[540,540,540,540,520,540,540,540][cur+1]||540,oy=[960,1380,960,960,1050,960,960,960][cur+1]||960;
+ const R=trP*2300;$('L'+top).style.clipPath=trP>0?`circle(${R}px at ${ox}px ${oy}px)`:'none';
+ $('L'+top).style.outline='none';
+ if(trP===0){$('L'+(curL==='A'?'B':'A')).style.clipPath='none'}
+ $('sig').style.color=(trP>0?nxtL:curL)==='A'?'rgba(246,241,230,.55)':'rgba(20,38,28,.45)';
+ const S0=sceneEl(0);if(S0.style.display!=='none'){
+  const st=document.querySelector('#stem');st.style.strokeDasharray=1;st.style.strokeDashoffset=1-E(t,0,.9,'cubicOut');
+  document.querySelectorAll('.kern').forEach((k,i)=>{k.setAttribute('opacity',E(t,.35+i*.08,.6+i*.08,'cubicOut'))});
+  tf($('h0'),{c:false,op:E(t,W(.0),W(.3))});
+  reveal($('h1'),t,W(.13),1,180);$('hline').style.transform=`scaleX(${EZ.cubicIO(seg(t,W(.0),W(.4)))})`;
+  reveal($('h2'),t,W(1.0),-1,180);tf($('h3'),{c:false,op:E(t,W(1.92),W(2.3)),y:(1-E(t,W(1.92),W(2.4)))*30});}
+ const S1=sceneEl(1);if(S1.style.display!=='none'){const a=SC[1][0];tf($('m0'),{c:false,op:E(t,a,a+.3)});reveal($('m1'),t,W(3.25),1,170);reveal($('m2'),t,W(4.24),-1,260);grains(t-(a+.2));}
+ const S2=sceneEl(2);if(S2.style.display!=='none'){const a=SC[2][0];tf($('p0'),{c:false,op:E(t,W(5.92),W(6.2))});
+  const pp=E(t,W(6.5),W(7.0),'backOut');tf($('pig'),{x:540,y:830,s:.6+.4*pp,op:clamp(pp*1.5)});reveal($('pw'),t,W(6.56),1,230);
+  const cp=E(t,W(6.96),W(7.3),'backOut');tf($('p3'),{x:540,y:1490,s:cp,op:clamp(cp*2)});}
+ const S3=sceneEl(3);if(S3.style.display!=='none'){const a=SC[3][0];tf($('q0'),{c:false,op:E(t,a,a+.3)});
+  flip($('cA'),$('cAf'),$('cAb'),t,W(7.92),760);flip($('cB'),$('cBf'),$('cBb'),t,W(9.12),1110);
+  const q3=E(t,W(10.96),W(11.4),'cubicOut');tf($('q3'),{c:false,op:q3,y:(1-q3)*40});}
+ const S4=sceneEl(4);if(S4.style.display!=='none'){const a=SC[4][0];document.querySelectorAll('.road').forEach((r,i)=>{r.style.strokeDasharray=1;r.style.strokeDashoffset=1-E(t,a+i*.12,a+.9+i*.12,'cubicOut')});
+  const pd=seg(t,W(13.0),W(13.5));tf($('pin'),{x:520,y:lerp(700,975,EZ.backOut(pd,2)),op:pd>0?1:0});const rr=((t-W(13.4))*1.2)%1;$('ring').setAttribute('r',20+rr*90);$('ring').setAttribute('opacity',t>W(13.4)?1-rr:0);
+  tf($('r0'),{c:false,op:E(t,W(12.48),W(12.8))});reveal($('r1'),t,W(13.15),1,210);const r2=E(t,W(13.73),W(14.1),'cubicOut');tf($('r2'),{c:false,op:r2,y:(1-r2)*40});}
+ const S5=sceneEl(5);if(S5.style.display!=='none'){reveal($('f1'),t,W(14.96),1,170);const f2=E(t,W(16.0),W(16.4),'cubicOut');tf($('f2'),{c:false,op:f2,y:(1-f2)*30});
+  const fc=E(t,W(15.1),W(15.6),'backOut');tf($('fbcard'),{x:540,y:1000,s:.9+.1*clamp(fc),op:clamp(fc*2)});
+  const cm=E(t,W(16.2),W(16.9),'cubicIO');tf($('cur'),{x:lerp(980,520,cm),y:lerp(1500,1095,cm),c:false,op:t>W(16.1)?1:0,s:t>W(16.95)&&t<W(17.15)?.85:1});
+  const on=t>W(17.05);$('fbtn').textContent=on?'✓ Abonné':'+ S’abonner';$('fbtn').style.background=on?'#1E4A35':'#1877F2';$('fbtn').style.transform=`scale(${on?1+.08*Math.max(0,1-(t-W(17.05))/.25):1})`;
+  tf($('f3'),{c:false,op:E(t,W(17.49),W(17.8))});}
+ const S6=sceneEl(6);if(S6.style.display!=='none'){tf($('w0'),{c:false,op:E(t,W(18.08),W(18.3))});const wi=E(t,W(18.08),W(18.45),'backOut');tf($('wico'),{x:540,y:810,s:wi});
+  const parts=[['83',W(18.77)],[' 05',W(19.75)],[' 10',W(20.4)],[' 10',W(20.88)]];let s='';parts.forEach(([p,k])=>{if(t>=k)s+=p});$('num').textContent=s;tf($('num'),{x:540,y:1120});
+  tf($('w2'),{c:false,op:E(t,W(18.77),W(19.1))});}
+ const S7=sceneEl(7);if(S7.style.display!=='none'){const pp=E(t,W(21.57),W(22.1),'backOut');tf($('ePig'),{x:540,y:700,s:.7+.3*pp,op:clamp(pp*1.5)});
+  reveal($('eW'),t,W(21.7),1,220);const et=E(t,W(22.36),W(22.8),'cubicOut');tf($('eT'),{c:false,op:et,y:(1-et)*30});
+  const ei=E(t,W(23.2),W(23.7),'backOut');tf($('eI'),{x:540,y:1450,s:.92+.08*clamp(ei),op:clamp(ei*2)});tf($('eB'),{c:false,op:E(t,W(23.9),W(24.3))*(.65+.35*Math.abs(Math.sin(t*3)))});}
+}
+window.render=render;
+window.ready=Promise.all([document.fonts.load('600 40px Fr'),document.fonts.load('italic 400 40px Fr'),document.fonts.load('800 40px Mont'),document.fonts.load('700 20px DM'),document.fonts.load('500 20px DM'),...[...document.images].map(i=>i.decode().catch(()=>{}))]);
+</script></body></html>
