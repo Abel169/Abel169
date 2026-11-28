@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Allô Pizza · Spot</title>
+<style>
+@font-face{font-family:Bebas;src:url(fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Archivo;src:url(fonts/archivo-black-latin-400-normal.woff2)}
+@font-face{font-family:Brush;src:url(fonts/caveat-brush-latin-400-normal.woff2)}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+:root{--or:#E8572A;--k:#121212;--cr:#FFF3E6;--ch:#FFC23A;--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#stage{position:absolute;inset:0;overflow:hidden;background:var(--k)}
+.a{position:absolute;left:0;top:0;will-change:transform,opacity}
+.sc{position:absolute;inset:0;display:none}
+.bb{font-family:Bebas;line-height:.86;white-space:nowrap;text-align:center;width:1080px}
+.br{font-family:Brush;white-space:nowrap}
+.ph{overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.55)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.tag{padding:14px 34px 6px;font-family:Bebas;font-size:96px;line-height:1;white-space:nowrap;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+#lines{position:absolute;inset:0;pointer-events:none;z-index:40}
+#wipe{position:absolute;inset:0;background:var(--or);z-index:45;transform:translateX(-110%)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:60;pointer-events:none}
+#grain{position:absolute;inset:0;width:1080px;height:1920px;mix-blend-mode:overlay;opacity:.06;pointer-events:none;z-index:70}
+#sig{position:absolute;left:0;width:1080px;top:1866px;text-align:center;font-family:DM;font-weight:700;font-size:20px;letter-spacing:9px;color:rgba(255,243,230,.6);z-index:80}
+</style></head><body>
+<div id="stage">
+ <!-- S0 hook: 20:00 -->
+ <div class="sc" id="s0">
+  <svg class="a" id="clock" width="760" height="760" viewBox="0 0 760 760">
+   <circle cx="380" cy="380" r="340" fill="none" stroke="#E8572A" stroke-width="26"/>
+   <g id="ticks"></g>
+   <line id="hh" x1="380" y1="380" x2="380" y2="200" stroke="#FFF3E6" stroke-width="30" stroke-linecap="round"/>
+   <line id="mh" x1="380" y1="380" x2="380" y2="120" stroke="#E8572A" stroke-width="18" stroke-linecap="round"/>
+   <circle cx="380" cy="380" r="26" fill="#FFF3E6"/>
+  </svg>
+  <div class="a bb" id="h20" style="font-size:330px;color:var(--cr)">20:00</div>
+  <div class="a bb" id="h1" style="font-size:120px;color:var(--cr)">IL EST 20 H…</div>
+  <div class="a bb" id="h2" style="font-size:150px;color:var(--or)">TON VENTRE</div>
+  <div class="a bb" id="h3" style="font-size:190px;color:var(--cr)">CRIE FAMINE ?</div>
+  <div class="a br" id="grr" style="font-size:150px;color:var(--ch)">grrrr…</div>
+ </div>
+ <!-- S1 Allô Pizza -->
+ <div class="sc" id="s1" style="background:var(--or)">
+  <div class="a bb" id="r1" style="font-size:90px;color:var(--k)">UN SEUL RÉFLEXE :</div>
+  <img class="a" id="run1" src="assets/runner.png" style="width:900px">
+  <div class="a bb" id="ap1" style="font-size:240px;color:var(--cr);text-shadow:0 12px 0 var(--k)">ALLÔ PIZZA !</div>
+ </div>
+ <!-- S2 food -->
+ <div class="sc" id="s2" style="background:var(--cr)">
+  <div class="a" id="pz1" style="width:880px;height:880px;border-radius:50%;overflow:hidden;box-shadow:0 50px 100px rgba(0,0,0,.4)"><img src="photos/pizza-board.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+  <div class="a tag" id="t1" style="background:var(--or);color:var(--cr)">GÉNÉREUSES</div>
+  <div class="a ph" id="pz2" style="width:900px;height:620px;border-radius:40px;border:14px solid #fff"><img src="photos/pizza-box1.jpg"></div>
+  <div class="a tag" id="t2" style="background:var(--k);color:var(--ch)">BIEN GARNIES</div>
+  <div class="a ph" id="pz3" style="width:1080px;height:1920px"><img src="photos/pizza-box2.jpg" style="object-position:45% 50%"></div>
+  <div class="a br" id="t3" style="font-size:190px;color:var(--ch);text-shadow:0 8px 30px rgba(0,0,0,.7)">fondante !</div>
+  <div class="a ph" id="bg1" style="width:760px;height:950px;border-radius:40px;border:14px solid #fff"><img src="photos/burger.jpg"></div>
+  <div class="a tag" id="t4" style="background:var(--or);color:var(--cr);font-size:120px">+ BURGERS</div>
+ </div>
+ <!-- S3 livraison -->
+ <div class="sc" id="s3" style="background:var(--k)">
+  <svg class="a" id="road" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+  <img class="a" id="run3" src="assets/runner.png" style="width:620px">
+  <div class="a bb" id="l1" style="font-size:230px;color:var(--or)">LIVRÉES VITE</div>
+  <div class="a bb" id="l2" style="font-size:120px;color:var(--cr)">PARTOUT À BAMAKO 📍</div>
+ </div>
+ <!-- S4 commande -->
+ <div class="sc" id="s4" style="background:var(--wa)">
+  <div class="a bb" id="c1" style="font-size:140px;color:#073B1C">COMMANDE MAINTENANT</div>
+  <div class="a" id="wa" style="width:300px;height:300px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 30px 70px rgba(0,0,0,.3)">
+   <svg width="190" height="190" viewBox="0 0 24 24"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
+  </div>
+  <div class="a" id="num" style="width:1080px;text-align:center;font-family:Archivo;font-size:150px;color:#fff;letter-spacing:-2px;white-space:nowrap"></div>
+  <div class="a bb" id="c2" style="font-size:70px;color:#073B1C">SUR WHATSAPP</div>
+ </div>
+ <!-- S5 outro -->
+ <div class="sc" id="s5" style="background:var(--cr)">
+  <div class="a" id="disc" style="width:820px;height:820px;border-radius:50%;background:#fff;border:16px solid var(--or)"></div>
+  <img class="a" id="run5" src="assets/runner.png" style="width:760px">
+  <div class="a br" id="o1" style="font-size:120px;color:var(--k)">la pizza qui court</div>
+  <div class="a br" id="o2" style="font-size:150px;color:var(--or)">vers toi !</div>
+  <div class="a" id="card" style="width:900px;padding:30px 40px;border-radius:34px;background:var(--k);color:var(--cr);font-family:DM;font-weight:700;font-size:44px;line-height:1.6;text-align:center">
+   <span style="color:var(--wa)">●</span> WhatsApp : +223 92 18 18 92<br><span style="font-size:34px;opacity:.8">allopizza223.com · Livraison partout à Bamako</span></div>
+ </div>
+ <canvas id="lines" width="1080" height="1920"></canvas>
+ <div id="wipe"></div><div id="flash"></div>
+</div>
+<canvas id="grain" width="360" height="640"></canvas>
+<div id="sig">SOGOBA CRÉATIVE</div>
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const lerp=(a,b,t)=>a+(b-a)*t;const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const EZ={outExpo:x=>x>=1?1:1-Math.pow(2,-10*x),outBack:x=>{const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)},outCubic:x=>1-Math.pow(1-x,3),inCubic:x=>x*x*x,inOutCubic:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const E=(t,a,b,e='outExpo')=>EZ[e](seg(t,a,b));
+function tf(el,o){const {x=0,y=0,s=1,r=0,c=true,op}=o;el.style.transform=`translate(${x}px,${y}px)${c?' translate(-50%,-50%)':''} rotate(${r}deg) scale(${s})`;if(op!==undefined)el.style.opacity=op;}
+const O=0.3; // voice offset
+const W=t=>t+O; // word time -> video time
+const T={s1:W(2.98),s2:W(5.05),s3:W(10.25),s4:W(12.2),s5:W(15.75),END:21.5};
+const SC=[['s0',0,T.s1],['s1',T.s1,T.s2],['s2',T.s2,T.s3],['s3',T.s3,T.s4],['s4',T.s4,T.s5],['s5',T.s5,99]];
+// clock ticks
+(function(){let g='';for(let i=0;i<12;i++){const a=i*Math.PI/6,r1=i%3?290:270;g+=`<line x1="${380+Math.sin(a)*r1}" y1="${380-Math.cos(a)*r1}" x2="${380+Math.sin(a)*315}" y2="${380-Math.cos(a)*315}" stroke="#FFF3E6" stroke-width="${i%3?8:16}" stroke-linecap="round"/>`}$('ticks').innerHTML=g})();
+// road
+(function(){const s=$('road');let h='<path d="M-50 1500 C 300 1300, 700 1650, 1130 1350" fill="none" stroke="#2a2a2a" stroke-width="150"/>';
+ h+='<path id="rd" d="M-50 1500 C 300 1300, 700 1650, 1130 1350" fill="none" stroke="#FFC23A" stroke-width="10" stroke-dasharray="40 40"/>';s.innerHTML=h})();
+const lctx=$('lines').getContext('2d');
+function speed(t,amt,col){lctx.clearRect(0,0,1080,1920);if(amt<=0)return;lctx.strokeStyle=col;lctx.lineCap='round';
+ for(let i=0;i<26;i++){const y=(i*173)%1920,len=200+(i*97)%500,x=((i*331)-t*4200)%1600+1600-300;lctx.globalAlpha=amt*(.25+(i%3)*.15);lctx.lineWidth=4+(i%4)*3;lctx.beginPath();lctx.moveTo(x%1600-260,y);lctx.lineTo(x%1600-260+len,y);lctx.stroke()}}
+const gctx=$('grain').getContext('2d');const gimg=gctx.createImageData(360,640);
+function grain(f){let s=(f*7919+13)%2147483647||1;const d=gimg.data;for(let i=0;i<d.length;i+=4){s=(s*16807)%2147483647;const v=s&255;d[i]=d[i+1]=d[i+2]=v;d[i+3]=255}gctx.putImageData(gimg,0,0)}
+
+function render(t,frame){
+ SC.forEach(([id,a,b])=>{$(id).style.display=(t>=a&&t<b)?'block':'none'});
+ let shake=0,sp=0,spc='#FFF3E6';
+ const fl=a=>Math.max(0,1-Math.abs(t-a)/.12);$('flash').style.opacity=Math.max(fl(W(4.08)),fl(T.s4))*.55;
+ // wipe (runner transition) into S1 and S3
+ const wp=(a,d=.45)=>{const p=seg(t,a-d/2,a+d/2);return p>0&&p<1?p:-1};
+ let w=wp(T.s1);if(w<0)w=wp(T.s3);
+ $('wipe').style.transform=w<0?'translateX(-110%)':`translateX(${lerp(-110,110,EZ.inOutCubic(w))}%)`;
+ /* S0 hook */
+ if(t<T.s1){const k=E(t,0,.35,'outBack');tf($('clock'),{x:540,y:760,s:.6+.4*k,r:Math.sin(t*30)*(t<.5?6:1)});
+  const sw=E(t,0,1.0,'outCubic');$('mh').setAttribute('transform',`rotate(${720*(1-sw)+0} 380 380)`);$('hh').setAttribute('transform',`rotate(${240+0*sw} 380 380)`);
+  tf($('h20'),{x:540,y:760,s:lerp(2.2,1,E(t,.05,.4,'outCubic')),op:E(t,.05,.2)*(1-seg(t,W(.5),W(.7)))});$('clock').style.opacity=1-seg(t,W(.5),W(.8))*.75;
+  tf($('h1'),{x:540,y:1330,op:E(t,W(.2),W(.4)),s:lerp(1.3,1,E(t,W(.2),W(.45)))});
+  const g2=E(t,W(1.4),W(1.6),'outBack');tf($('h2'),{x:540,y:1330+140,s:g2,op:clamp(g2*2)});
+  const g3=E(t,W(2.05),W(2.3),'outCubic');tf($('h3'),{x:540,y:1640,s:lerp(1.6,1,g3),op:g3});if(t>W(2.05)&&t<W(2.6))shake=12;
+  tf($('grr'),{x:820,y:420,r:-10+Math.sin(t*40)*4,op:E(t,W(2.3),W(2.5))*(1-seg(t,W(2.9),T.s1))});
+  if(t<.4)shake=Math.max(shake,(1-t/.4)*16);}
+ /* S1 */
+ if(t>=T.s1&&t<T.s2){const a=T.s1;tf($('r1'),{x:540,y:520,op:E(t,a,a+.2),s:lerp(1.2,1,E(t,a,a+.25))});
+  const rp=seg(t,W(3.9),W(4.6));tf($('run1'),{x:lerp(-700,560,EZ.outExpo(rp)),y:980,s:1,r:-4+Math.sin(t*18)*2});sp=rp>0?1-seg(t,W(4.4),W(4.9)):0;spc='#121212';
+  const ap=E(t,W(4.08),W(4.3),'outBack');tf($('ap1'),{x:540,y:1560,s:ap,op:clamp(ap*2),r:-3});if(t>W(4.08)&&t<W(4.4))shake=14;}
+ /* S2 food */
+ if(t>=T.s2&&t<T.s3){
+  const p1=E(t,W(5.12),W(5.45),'outBack');tf($('pz1'),{x:540,y:860,s:p1*(1+.03*(t-W(5.1))),r:(t-W(5.1))*14,op:1-seg(t,W(6.55),W(6.7))});
+  const tp1=E(t,W(5.6),W(5.85),'outBack');tf($('t1'),{x:540,y:1450,s:tp1,r:-4,op:clamp(tp1*2)*(1-seg(t,W(6.55),W(6.7)))});
+  const p2=E(t,W(6.6),W(6.85),'outCubic');tf($('pz2'),{x:540+(1-p2)*1100,y:820,r:3,s:1+(t-W(6.6))*.03,op:t<W(7.3)?1:1-seg(t,W(7.3),W(7.45))});
+  const tp2=E(t,W(6.9),W(7.1),'outBack');tf($('t2'),{x:540,y:1290,s:tp2,r:3,op:clamp(tp2*2)*(1-seg(t,W(7.3),W(7.45)))});
+  const p3=seg(t,W(7.3),W(8.9));tf($('pz3'),{x:540,y:960,s:1.35-.25*EZ.outCubic(p3),op:E(t,W(7.3),W(7.45))*(1-seg(t,W(8.85),W(8.95)))});
+  const tp3=E(t,W(7.7),W(7.95),'outBack');tf($('t3'),{x:540,y:1420,s:tp3,r:-6,op:clamp(tp3*2)*(1-seg(t,W(8.85),W(8.95)))});
+  const p4=E(t,W(8.9),W(9.2),'outBack');tf($('bg1'),{x:540,y:860,s:p4,r:-3+(1-clamp(p4))*20});
+  const tp4=E(t,W(9.25),W(9.5),'outBack');tf($('t4'),{x:540,y:1490,s:tp4,r:4,op:clamp(tp4*2)});
+  [W(5.12),W(6.6),W(7.3),W(8.9)].forEach(k=>{if(t>k&&t<k+.2)shake=Math.max(shake,(1-(t-k)/.2)*10)});}
+ /* S3 livraison */
+ if(t>=T.s3&&t<T.s4){const a=T.s3;const rp=seg(t,a+.05,a+1.7);
+  tf($('run3'),{x:lerp(-400,1400,EZ.inOutCubic(rp)),y:1180+Math.sin(rp*Math.PI*6)*14,r:-3});sp=Math.sin(rp*Math.PI);spc='#E8572A';
+  $('rd').setAttribute('stroke-dashoffset',-t*600);
+  const l1=E(t,a,a+.25,'outBack');tf($('l1'),{x:540,y:520,s:l1,op:clamp(l1*2)});
+  const l2=E(t,W(11.1),W(11.35),'outCubic');tf($('l2'),{x:540,y:720,op:l2,s:lerp(.8,1,l2)});}
+ /* S4 commande */
+ if(t>=T.s4&&t<T.s5){const a=T.s4;tf($('c1'),{x:540,y:430,op:E(t,a,a+.2),s:lerp(1.2,1,E(t,a,a+.25))});
+  const wp2=E(t,W(12.9),W(13.2),'outBack');tf($('wa'),{x:540,y:820,s:wp2*(1+.04*Math.sin(t*10)),r:Math.sin(t*28)*(t<W(13.6)?8:2)});
+  const parts=[['92',W(13.6)],[' 18',W(13.76)],[' 18',W(14.0)],[' 92',W(14.32)]];let s='';parts.forEach(([p,k])=>{if(t>=k)s+=p});$('num').textContent=s;
+  tf($('num'),{x:540,y:1200});parts.forEach(([,k])=>{if(t>k&&t<k+.15)shake=Math.max(shake,8)});
+  tf($('c2'),{x:540,y:1340,op:E(t,W(12.96),W(13.2))});}
+ /* S5 outro */
+ if(t>=T.s5){const a=T.s5;const d=E(t,a,a+.4,'outBack');tf($('disc'),{x:540,y:760,s:d});
+  tf($('run5'),{x:lerp(-500,560,E(t,a+.05,a+.6,'outExpo')),y:760+Math.sin(t*12)*8,r:-3});sp=1-seg(t,a+.4,a+1);spc='#E8572A';
+  const o1=E(t,W(16.68),W(16.95),'outCubic');tf($('o1'),{x:540,y:1280,op:o1,s:lerp(.8,1,o1),r:-3});
+  const o2=E(t,W(17.64),W(17.9),'outBack');tf($('o2'),{x:560,y:1410,s:o2,r:-4,op:clamp(o2*2)});
+  tf($('card'),{x:540,y:1640,op:E(t,W(18.2),W(18.5)),s:lerp(.9,1,E(t,W(18.2),W(18.5)))});}
+ speed(t,sp,spc);
+ $('stage').style.transform=`translate(${Math.sin(t*97)*shake}px,${Math.cos(t*83)*shake}px)`;
+ $('sig').style.color=(t>=T.s2&&t<T.s3)||t>=T.s5?'rgba(18,18,18,.55)':'rgba(255,243,230,.6)';
+ grain(frame);
+}
+window.render=render;
+window.ready=Promise.all([document.fonts.load('100px Bebas'),document.fonts.load('100px Archivo'),document.fonts.load('100px Brush'),document.fonts.load('700 20px DM'),...[...document.images].map(i=>i.decode().catch(()=>{}))]);
+</script></body></html>
