@@ -94,7 +94,7 @@ const E=(t,a,b,e='outExpo')=>EZ[e](seg(t,a,b));
 function tf(el,o){const {x=0,y=0,s=1,r=0,c=true,op}=o;el.style.transform=`translate(${x}px,${y}px)${c?' translate(-50%,-50%)':''} rotate(${r}deg) scale(${s})`;if(op!==undefined)el.style.opacity=op;}
 const O=0.3; // voice offset
 const W=t=>t+O; // word time -> video time
-const T={s1:W(2.98),s2:W(5.05),s3:W(10.25),s4:W(12.2),s5:W(15.75),END:21.5};
+const T={s1:W(2.98),s2:W(5.05),s3:W(10.25),s4:W(12.2),s5:W(16.95),END:22.5};
 const SC=[['s0',0,T.s1],['s1',T.s1,T.s2],['s2',T.s2,T.s3],['s3',T.s3,T.s4],['s4',T.s4,T.s5],['s5',T.s5,99]];
 // clock ticks
 (function(){let g='';for(let i=0;i<12;i++){const a=i*Math.PI/6,r1=i%3?290:270;g+=`<line x1="${380+Math.sin(a)*r1}" y1="${380-Math.cos(a)*r1}" x2="${380+Math.sin(a)*315}" y2="${380-Math.cos(a)*315}" stroke="#FFF3E6" stroke-width="${i%3?8:16}" stroke-linecap="round"/>`}$('ticks').innerHTML=g})();
@@ -147,16 +147,16 @@ function render(t,frame){
   const l2=E(t,W(11.1),W(11.35),'outCubic');tf($('l2'),{x:540,y:720,op:l2,s:lerp(.8,1,l2)});}
  /* S4 commande */
  if(t>=T.s4&&t<T.s5){const a=T.s4;tf($('c1'),{x:540,y:430,op:E(t,a,a+.2),s:lerp(1.2,1,E(t,a,a+.25))});
-  const wp2=E(t,W(12.9),W(13.2),'outBack');tf($('wa'),{x:540,y:820,s:wp2*(1+.04*Math.sin(t*10)),r:Math.sin(t*28)*(t<W(13.6)?8:2)});
-  const parts=[['92',W(13.6)],[' 18',W(13.76)],[' 18',W(14.0)],[' 92',W(14.32)]];let s='';parts.forEach(([p,k])=>{if(t>=k)s+=p});$('num').textContent=s;
+  const wp2=E(t,W(13.35),W(13.65),'outBack');tf($('wa'),{x:540,y:820,s:wp2*(1+.04*Math.sin(t*10)),r:Math.sin(t*28)*(t<W(14.0)?8:2)});
+  const parts=[['92',W(13.96)],[' 18',W(14.63)],[' 18',W(15.19)],[' 92',W(15.75)]];let s='';parts.forEach(([p,k])=>{if(t>=k)s+=p});$('num').textContent=s;
   tf($('num'),{x:540,y:1200});parts.forEach(([,k])=>{if(t>k&&t<k+.15)shake=Math.max(shake,8)});
-  tf($('c2'),{x:540,y:1340,op:E(t,W(12.96),W(13.2))});}
+  tf($('c2'),{x:540,y:1340,op:E(t,W(13.4),W(13.65))});}
  /* S5 outro */
  if(t>=T.s5){const a=T.s5;const d=E(t,a,a+.4,'outBack');tf($('disc'),{x:540,y:760,s:d});
   tf($('run5'),{x:lerp(-500,560,E(t,a+.05,a+.6,'outExpo')),y:760+Math.sin(t*12)*8,r:-3});sp=1-seg(t,a+.4,a+1);spc='#E8572A';
-  const o1=E(t,W(16.68),W(16.95),'outCubic');tf($('o1'),{x:540,y:1280,op:o1,s:lerp(.8,1,o1),r:-3});
-  const o2=E(t,W(17.64),W(17.9),'outBack');tf($('o2'),{x:560,y:1410,s:o2,r:-4,op:clamp(o2*2)});
-  tf($('card'),{x:540,y:1640,op:E(t,W(18.2),W(18.5)),s:lerp(.9,1,E(t,W(18.2),W(18.5)))});}
+  const o1=E(t,W(17.88),W(18.15),'outCubic');tf($('o1'),{x:540,y:1280,op:o1,s:lerp(.8,1,o1),r:-3});
+  const o2=E(t,W(18.84),W(19.1),'outBack');tf($('o2'),{x:560,y:1410,s:o2,r:-4,op:clamp(o2*2)});
+  tf($('card'),{x:540,y:1640,op:E(t,W(19.4),W(19.7)),s:lerp(.9,1,E(t,W(19.4),W(19.7)))});}
  speed(t,sp,spc);
  $('stage').style.transform=`translate(${Math.sin(t*97)*shake}px,${Math.cos(t*83)*shake}px)`;
  $('sig').style.color=(t>=T.s2&&t<T.s3)||t>=T.s5?'rgba(18,18,18,.55)':'rgba(255,243,230,.6)';
