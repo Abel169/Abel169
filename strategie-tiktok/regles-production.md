@@ -5,6 +5,7 @@ Règles fixées le 28 novembre 2026, à appliquer pour chaque vidéo.
 ## 0. Ligne éditoriale (29 nov.)
 - **La priorité, ce sont les vidéos motion design éducatives** : la série « Marques maliennes » (histoires de marques), les conseils et les tutos.
 - **Les spots publicitaires se font uniquement sur commande payante** d'un client. On ne fait plus de spots gratuits de démarchage.
+- **Toutes les vidéos ont une voix off ElevenLabs**, y compris les spots et les showreels, sauf si Abel demande le contraire.
 - **Chaque vidéo terminée est livrée avec** sa **couverture TikTok** (1080×1920, PNG) et sa **description TikTok** (texte, hashtags, heure de publication).
 
 ## 1. Ressources gratuites uniquement (mise à jour du 28 nov.)
