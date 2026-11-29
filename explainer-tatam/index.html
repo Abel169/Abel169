@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Explainer Sogoba · Céréales de Tatam</title>
+<style>
+@font-face{font-family:Unb;src:url(fonts/unbounded-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Fr;src:url(fonts/fraunces-latin-400-italic.woff2);font-style:italic;font-weight:400}
+@font-face{font-family:Fr;src:url(fonts/fraunces-latin-600-normal.woff2);font-weight:600}
+/* ===== Gabarit « Explainer Sogoba » : 4 zones fixes (signature · carte animée · sous-titre · 3 icônes) ===== */
+:root{--bg:#F3EFE8;--card:#FFFDF9;--ink:#191526;--mut:#8B8597;--vi:#6D3BF5;--pk:#FE2C55;--cy:#25C9D0;--gr:linear-gradient(100deg,#25D0D8 0%,#7B4CF6 50%,#FE2C55 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+body{font-family:DM;color:var(--ink)}
+#bg{position:absolute;inset:0;background-image:linear-gradient(rgba(25,21,38,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(25,21,38,.045) 2px,transparent 2px);background-size:90px 90px}
+#mark{position:absolute;left:0;width:1080px;top:84px;text-align:center;font-family:Unb;font-weight:900;font-size:50px;letter-spacing:-1px}
+#mark span{background:var(--gr);-webkit-background-clip:text;color:transparent}
+#ep{position:absolute;left:0;width:1080px;top:158px;text-align:center;font-weight:700;font-size:22px;letter-spacing:7px;color:var(--mut)}
+#card{position:absolute;left:80px;top:230px;width:920px;height:1000px;border-radius:44px;background:var(--card);border:2px solid #E9E3D8;box-shadow:0 30px 80px rgba(60,40,20,.10);overflow:hidden}
+#src{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-weight:500;font-size:19px;color:#A39DAD}
+.sc{position:absolute;inset:0;display:none}
+.a{position:absolute;left:0;top:0;will-change:transform,opacity}
+.cw{width:920px;text-align:center;white-space:nowrap}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:12px 26px;border-radius:40px;background:#F1EDFE;color:var(--vi);font-weight:700;font-size:26px;white-space:nowrap}
+.big{font-family:Fr;font-weight:600;letter-spacing:-3px;line-height:1}
+.it{font-family:Fr;font-style:italic;font-weight:400}
+.node{width:220px;text-align:center}.node .e{width:150px;height:150px;margin:0 auto;border-radius:38px;background:#F6F2EA;display:grid;place-items:center;font-size:84px}.node .l{margin-top:14px;font-weight:700;font-size:28px}
+.stamp{padding:14px 34px;border:6px solid var(--pk);color:var(--pk);border-radius:16px;font-family:Unb;font-weight:900;font-size:44px;white-space:nowrap;background:rgba(255,253,249,.9)}
+.okst{border-color:#1DB46A;color:#1DB46A}
+.stat{display:flex;align-items:center;gap:26px;width:760px;padding:24px 34px;border-radius:28px;background:#F6F2EA}
+.stat .n{font-family:Unb;font-weight:900;font-size:64px;letter-spacing:-2px;min-width:350px}.stat .u{font-weight:700;font-size:30px;line-height:1.2;color:#4A4458}
+/* sous-titre */
+#cap{position:absolute;left:60px;width:960px;top:1300px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;white-space:nowrap}
+#cap .w{display:inline-block;margin:0 .12em;transition:none}
+#cap .hl{font-family:Fr;font-style:italic;font-weight:400;color:#fff;background:var(--gr);padding:0 .22em .06em;border-radius:.18em}
+/* barre d'icônes */
+#tray{position:absolute;left:0;width:1080px;top:1490px;display:flex;justify-content:center;gap:56px}
+.tile{width:200px;text-align:center}.tile .e{width:170px;height:170px;margin:0 auto;border-radius:44px;background:#fff;border:2px solid #ECE6DC;box-shadow:0 14px 34px rgba(60,40,20,.10);display:grid;place-items:center;font-size:84px}.tile .l{margin-top:14px;font-weight:700;font-size:24px;color:#5C5668;white-space:nowrap}
+#sig{position:absolute;left:0;width:1080px;top:1866px;text-align:center;font-weight:700;font-size:20px;letter-spacing:9px;color:rgba(25,21,38,.35)}
+</style></head><body>
+</head><body>
+<div id="bg"></div>
+<div id="mark"><span>sogoba</span></div>
+<div id="ep">MARQUES MALIENNES · ÉPISODE 2</div>
+<div id="card">
+ <div class="sc" data-g="0">
+  <div class="a cw" id="a1" style="top:110px"><span class="chip">📍 Bamako</span></div>
+  <div class="a cw big" id="a2" style="top:200px;font-size:250px">1992</div>
+  <div class="a" id="a3" style="left:0;top:520px;width:920px;display:flex;justify-content:center;gap:40px">
+   <div class="node"><div class="e">👩🏾</div><div class="l">une mère</div></div><div class="node"><div class="e">🌾</div><div class="l">des céréales</div></div><div class="node"><div class="e">🤲🏾</div><div class="l">à la main</div></div></div>
+ </div>
+ <div class="sc" data-g="1">
+  <div class="a cw it" id="b1" style="top:130px;font-size:64px;color:var(--mut)">des années plus tard…</div>
+  <div class="a" id="b_ml" style="font-size:180px">🇲🇱</div><div class="a" id="b_fr" style="font-size:130px">🇫🇷</div><div class="a" id="b_us" style="font-size:130px">🇺🇸</div>
+  <svg class="a" width="920" height="1000" viewBox="0 0 920 1000"><path id="b_a1" d="M400 560 Q 300 420 220 380" stroke="#FE2C55" stroke-width="8" fill="none" pathLength="1"/><path id="b_a2" d="M520 560 Q 620 420 700 380" stroke="#FE2C55" stroke-width="8" fill="none" pathLength="1"/></svg>
+  <div class="a cw" id="b2" style="top:820px"><span class="chip">📦 ses sachets s’exportent</span></div>
+ </div>
+ <div class="sc" data-g="2">
+  <div class="a cw" id="c1" style="top:260px"><span class="chip">L’histoire des</span></div>
+  <div style="position:absolute;left:0;top:360px;width:920px;height:150px;overflow:hidden"><div class="a cw big" id="c2" style="font-size:124px">Céréales</div></div>
+  <div style="position:absolute;left:0;top:510px;width:920px;height:200px;overflow:hidden"><div class="a cw it" id="c3" style="font-size:150px;background:var(--gr);-webkit-background-clip:text;color:transparent">de Tatam</div></div>
+ </div>
+ <div class="sc" data-g="3">
+  <div class="a cw" id="d1" style="top:110px"><span class="chip">Au départ · la fondatrice</span></div>
+  <div class="a cw big" id="d2" style="top:210px;font-size:86px">Aïssata Thiam Dem</div>
+  <div class="a cw" id="d3" style="top:340px"><span class="chip" style="background:#FFF0F3;color:var(--pk);font-size:32px">surnommée « Tatam »</span></div>
+  <div class="a" id="d4" style="left:0;top:470px;width:920px;display:flex;justify-content:center;gap:30px">
+   <div class="node"><div class="e">🌾</div><div class="l">fonio</div></div><div class="node"><div class="e">🌿</div><div class="l">mil</div></div><div class="node"><div class="e">🌽</div><div class="l">maïs</div></div></div>
+  <div class="a cw" id="d5" style="top:800px"><span class="stamp" style="font-size:36px;border-color:var(--vi);color:var(--vi)">ARTISANAL</span></div>
+ </div>
+ <div class="sc" data-g="4">
+  <div class="a cw big" id="e1" style="top:90px;font-size:170px">2010</div>
+  <div class="a cw" id="e2" style="top:300px;font-size:170px">👩🏾‍🎓</div>
+  <div class="a cw" id="e3" style="top:510px;font-family:Fr;font-weight:600;font-size:60px">sa fille <span class="it" style="color:var(--vi)">Halatou</span></div>
+  <div class="a cw" id="e4" style="top:630px"><span class="chip" style="font-size:30px">🎓 diplômée en finance</span></div>
+  <div class="a cw" id="e5" style="top:760px"><span class="chip" style="background:#E8F8EF;color:#1DB46A;font-size:34px">⚙️ elle modernise</span></div>
+ </div>
+ <div class="sc" data-g="5">
+  <div class="a cw" id="f0" style="top:110px"><span class="chip">La modernisation</span></div>
+  <div class="a" id="f1" style="left:0;top:260px;width:920px;display:flex;justify-content:center;align-items:center;gap:30px;font-size:150px"><span class="fx">⚙️</span><span class="fx" style="font-size:70px;color:var(--mut)">→</span><span class="fx">🏭</span></div>
+  <div class="a cw" id="f2" style="top:540px;font-family:Fr;font-weight:600;font-size:64px">Dialakorobougou</div>
+  <div class="a cw" id="f3" style="top:650px"><span class="chip" style="font-size:32px">🎀 inaugurée le 6 mars 2015</span></div>
+ </div>
+ <div class="sc" data-g="6">
+  <div class="a cw big" id="g1" style="top:90px;font-size:170px">2018</div>
+  <div class="a cw" id="g2" style="top:330px;font-family:Fr;font-weight:600;font-size:70px;color:var(--mut)"><span id="g2s" style="position:relative">Danaya Céréales<span id="g2l" style="position:absolute;left:-10px;top:52%;height:8px;width:0;background:var(--pk)"></span></span></div>
+  <div class="a cw" id="g3" style="top:450px;font-size:60px;color:var(--mut)">↓</div>
+  <div class="a cw" id="g4" style="top:540px;font-family:Fr;font-weight:600;font-size:76px">Les Céréales <span class="it" style="background:var(--gr);-webkit-background-clip:text;color:transparent">de Tatam</span></div>
+ </div>
+ <div class="sc" data-g="7">
+  <div class="a cw" id="h1" style="top:150px;font-size:170px">🏦</div>
+  <div class="a cw" id="h2" style="top:380px;font-family:Fr;font-weight:600;font-size:58px">Les banques n’y croyaient pas</div>
+  <div class="a" id="h3"><span class="stamp">PAS RENTABLE ?</span></div>
+  <div class="a" id="h4"><span class="stamp okst">✓ RENTABLE</span></div>
+ </div>
+ <div class="sc" data-g="8">
+  <div class="a cw" id="i0" style="top:70px"><span class="chip">📊 Résultat</span></div>
+  <div class="a stat" id="i1" style="left:80px;top:170px"><div class="n" id="i1n">0</div><div class="u">employés,<br>dont 22 femmes</div></div>
+  <div class="a" id="i1g" style="left:80px;top:350px;width:760px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center"></div>
+  <div class="a stat" id="i2" style="left:80px;top:500px"><div class="n" id="i2n">0</div><div class="u">producteurs<br>partenaires</div></div>
+  <div class="a stat" id="i3" style="left:80px;top:680px"><div class="n" id="i3n">0</div><div class="u">prix de la qualité<br><span style="font-size:22px;color:var(--mut)">2008 · 2010 · 2014 · 2017</span></div></div>
+ </div>
+ <div class="sc" data-g="9">
+  <div class="a cw" id="j0" style="top:110px"><span class="chip" style="background:#FFF0F3;color:var(--pk)">La leçon pour ton business</span></div>
+  <div class="a cw" id="j1" style="top:260px;font-size:120px">🏠</div>
+  <div class="a cw" id="j2" style="top:410px;font-family:Fr;font-weight:600;font-size:60px">un savoir-faire <span class="it" style="color:var(--vi)">familial</span></div>
+  <div class="a cw" id="j3" style="top:520px;font-size:60px;color:var(--mut)">↓</div>
+  <div class="a cw" id="j4" style="top:610px;font-size:120px">🏭</div>
+  <div class="a cw" id="j5" style="top:760px;font-family:Fr;font-weight:600;font-size:60px">une <span class="it" style="background:var(--gr);-webkit-background-clip:text;color:transparent">vraie entreprise</span></div>
+ </div>
+ <div class="sc" data-g="10">
+  <div class="a" id="o1" style="width:300px;height:300px;border-radius:50%;padding:10px;background:var(--gr)"><div style="width:100%;height:100%;border-radius:50%;border:8px solid var(--card);background:#ddd url(assets/abel.jpg) center 22%/cover"></div></div>
+  <div class="a cw big" id="o2" style="top:470px;font-size:84px">Abonne-toi</div>
+  <div class="a cw it" id="o3" style="top:580px;font-size:52px;color:var(--vi)">pour l’épisode 3</div>
+  <div class="a cw" id="o4" style="top:700px"><span class="chip" style="background:var(--ink);color:#fff;font-size:34px">@sogobacreative</span></div>
+ </div>
+ <div id="src"></div>
+</div>
+<div id="cap"></div>
+<div id="tray"></div>
+<div id="sig">SOGOBA CRÉATIVE</div>
+<script src="assets/segs.js"></script>
+<script>
+// Motion Prompt (MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/): #005 Mask reveal, #007 Count-up, #231 Pictogram chart
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const lerp=(a,b,t)=>a+(b-a)*t;const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const EZ={quintOut:x=>1-Math.pow(1-x,5),cubicOut:x=>1-Math.pow(1-x,3),cubicIn:x=>x*x*x,cubicIO:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,backOut:(x,s=1.6)=>1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2),expoOut:x=>x>=1?1:1-Math.pow(2,-10*x)};
+const E=(t,a,b,e='quintOut')=>EZ[e](seg(t,a,b));
+function tf(el,o){const {x=0,y=0,s=1,r=0,c=true,op}=o;el.style.transform=`translate(${x}px,${y}px)${c?' translate(-50%,-50%)':''} rotate(${r}deg) scale(${s})`;if(op!==undefined)el.style.opacity=op;}
+const O=0.3;const G=SEGS;const WS=(g,i)=>G[g].words[Math.min(i,G[g].words.length-1)].s; // time of word i in segment g
+const WORDS=[];G.forEach(g=>g.words.forEach(w=>WORDS.push(w)));
+/* sous-titres : une phrase courte (≤5 mots), mot clé surligné */
+const HL=new Set(['1992,','main.','France','États-Unis.','Tatam.','Tatam,','artisanale.','2010,','Halatou,','modernise.','usine','2015.','2018,','Tatam.','banques','rentable.','vingt-deux','mille','qualité.','familial','entreprise.','Abonne-toi']);
+const PH=[];G.forEach(g=>{let cur=[];g.words.forEach((w,i)=>{cur.push(w);if(/[.,…?!:]$/.test(w.t)||cur.length>=5){PH.push(cur);cur=[]}});if(cur.length)PH.push(cur)});
+let lastPh=-1;
+function captions(vt){let pi=-1;PH.forEach((p,i)=>{if(vt>=p[0].s-.05)pi=i});const cap=$('cap');if(pi<0){cap.innerHTML='';return}const p=PH[pi];
+ if(pi!==lastPh){cap.innerHTML=p.map(w=>`<span class="w${HL.has(w.t)?' hl':''}">${w.t.replace(/[,:]$/,'')}</span>`).join('');lastPh=pi}
+ const fade=pi<PH.length-1?1:1-seg(vt,p[p.length-1].e+.6,p[p.length-1].e+1);[...cap.children].forEach((el,k)=>{const on=E(vt,p[k].s-.06,p[k].s+.12,'cubicOut');el.style.opacity=on*fade;el.style.transform=`translateY(${(1-on)*18}px)`});}
+/* barre de 3 icônes par chapitre */
+const TRAY=[[0,[['👩🏾','la mère'],['🌾','céréales'],['✈️','export']]],[3,[['🌾','fonio'],['🌿','mil'],['🌽','maïs']]],[4,[['👩🏾‍🎓','Halatou'],['⚙️','machines'],['🏭','usine 2015']]],[6,[['🏷️','nouveau nom'],['🏦','banques'],['✅','rentable']]],[8,[['👩🏾‍🔧','22 femmes'],['🧑🏾‍🌾','1 000 producteurs'],['🏆','4 prix']]],[9,[['🏠','famille'],['📈','savoir-faire'],['🏭','entreprise']]]];
+let lastTr=-1;
+function tray(vt){let ci=0;TRAY.forEach(([g],i)=>{if(vt>=G[g].s)ci=i});if(ci!==lastTr){$('tray').innerHTML=TRAY[ci][1].map(([e,l])=>`<div class="tile"><div class="e">${e}</div><div class="l">${l}</div></div>`).join('');lastTr=ci}
+ const st=G[TRAY[ci][0]].s;[...$('tray').children].forEach((el,k)=>{const p=E(vt,st+.1+k*.12,st+.5+k*.12,'backOut');el.style.transform=`translateY(${(1-clamp(p))*60}px) scale(${.85+.15*p})`;el.style.opacity=clamp(p*2)});$('tray').style.opacity=1-seg(vt,G[10].s-.2,G[10].s+.1);}
+const SRC_T='Sources : Maliweb / Info Sept (8 juil. 2019) · Fiche PAFO–COLEACP (agrinnovators.org)';
+const scenes=[...document.querySelectorAll('#card .sc')].map(el=>{const g=+el.dataset.g;return {el,a:G[g].s-.15,b:g<10?G[g+1].s-.15:99}});
+$('i1g').innerHTML=Array.from({length:30},(_,i)=>`<div class="pg" style="width:40px;height:40px;border-radius:12px;background:#E5DFF8"></div>`).join('');
+const fmt=n=>Math.round(n).toLocaleString('fr-FR').replace(/ | /g,' ');
+function countUp(el,t,a,v,pre='',suf=''){const p=E(t,a,a+1.1,'expoOut');el.textContent=pre+fmt(v*p)+suf}
+function mask(el,t,a,d=170){el.style.transform=`translateY(${(1-E(t,a,a+.65))*d}px)`}
+const pop=(id,t,a,x=null,y=null)=>{const p=E(t,a,a+.4,'backOut');if(x!==null)tf($(id),{x,y,s:p,op:clamp(p*2)});else tf($(id),{c:false,s:p,op:clamp(p*2)})};
+const fade=(id,t,a)=>{const p=E(t,a,a+.4,'cubicOut');tf($(id),{c:false,op:p,y:(1-p)*30})};
+function render(t){const vt=t-O;captions(vt);tray(vt);$('src').textContent=vt<G[10].s-.15?SRC_T:'';
+ scenes.forEach(({el,a,b})=>{const on=vt>=a&&vt<b+.3;el.style.display=on?'block':'none';if(!on)return;const i=E(vt,a,a+.35,'cubicOut'),o=seg(vt,b,b+.3);el.style.opacity=i*(1-o);el.style.filter=`blur(${(1-i)*10+o*12}px)`;el.style.transform=`scale(${.97+.03*i+o*.03})`});
+ // S0
+ fade('a1',vt,0);tf($('a2'),{c:false,s:lerp(1.25,1,E(vt,.15,.8,'cubicOut')),op:E(vt,.15,.45)});[...$('a3').children].forEach((n,k)=>{const a=[WS(0,5),WS(0,7),WS(0,10)][k];const p=E(vt,a,a+.4,'backOut');n.style.transform=`scale(${p})`;n.style.opacity=clamp(p*2)});
+ // S1
+ fade('b1',vt,G[1].s);pop('b_ml',vt,G[1].s+.3,460,640);pop('b_fr',vt,WS(1,8),190,300);pop('b_us',vt,WS(1,11),730,300);
+ [['b_a1',WS(1,8)],['b_a2',WS(1,11)]].forEach(([id,a])=>{const p=$(id);p.style.strokeDasharray=1;p.style.strokeDashoffset=1-E(vt,a-.3,a+.3)});fade('b2',vt,WS(1,5));
+ // S2
+ fade('c1',vt,G[2].s);mask($('c2'),vt,WS(2,3),160);mask($('c3'),vt,WS(2,4),-200);
+ // S3
+ fade('d1',vt,G[3].s);fade('d2',vt,WS(3,2));pop('d3',vt,WS(3,6));[...$('d4').children].forEach((n,k)=>{const a=WS(3,[10,12,15][k]);const p=E(vt,a,a+.4,'backOut');n.style.transform=`scale(${p})`;n.style.opacity=clamp(p*2)});
+ {const p=E(vt,WS(3,17),WS(3,17)+.3,'backOut');tf($('d5'),{c:false,s:lerp(1.8,1,clamp(p)),op:clamp(p*2),r:-4})}
+ // S4
+ tf($('e1'),{c:false,s:lerp(1.2,1,E(vt,G[4].s,G[4].s+.5,'cubicOut')),op:E(vt,G[4].s,G[4].s+.3)});pop('e2',vt,WS(4,3));fade('e3',vt,WS(4,3));pop('e4',vt,WS(4,5));pop('e5',vt,WS(4,11));
+ // S5
+ fade('f0',vt,G[5].s);[...document.querySelectorAll('.fx')].forEach((n,k)=>{const a=[G[5].s+.1,WS(5,2),WS(5,4)][k];const p=E(vt,a,a+.4,'backOut');n.style.display='inline-block';n.style.transform=`scale(${p})`;n.style.opacity=clamp(p*2)});
+ fade('f2',vt,WS(5,6));pop('f3',vt,WS(5,8));
+ // S6
+ tf($('g1'),{c:false,s:lerp(1.2,1,E(vt,G[6].s,G[6].s+.5,'cubicOut')),op:E(vt,G[6].s,G[6].s+.3)});fade('g2',vt,WS(6,2));$('g2l').style.width=(E(vt,WS(6,4),WS(6,4)+.4,'cubicIO')*104)+'%';fade('g3',vt,WS(6,5));
+ {const p=E(vt,WS(6,6),WS(6,6)+.5,'backOut');tf($('g4'),{c:false,s:clamp(p),op:clamp(p*2)})}
+ // S7
+ pop('h1',vt,G[7].s+.1);fade('h2',vt,WS(7,2));{const p=E(vt,WS(7,6),WS(7,6)+.25,'backOut'),o=E(vt,WS(7,10),WS(7,10)+.3,'cubicIn');tf($('h3'),{x:460,y:620,s:lerp(1.8,1,clamp(p))*(1-o*.3),r:-7,op:clamp(p*2)*(1-o)})}
+ {const p=E(vt,WS(7,14),WS(7,14)+.3,'backOut');tf($('h4'),{x:460,y:620,s:lerp(1.8,1,clamp(p)),r:-4,op:clamp(p*2)})}
+ // S8 (#007 + #231)
+ fade('i0',vt,G[8].s);[['i1',WS(8,3),30,'~',''],['i2',WS(8,10),1000,'+',''],['i3',WS(8,15),4,'','']].forEach(([id,a,v,pre,suf])=>{const p=E(vt,a-.15,a+.25,'backOut');$(id).style.transform=`translateX(${(1-clamp(p))*-900}px)`;countUp($(id+'n'),vt,a,v,pre,suf)});
+ [...document.querySelectorAll('.pg')].forEach((g,k)=>{const a=WS(8,3)+.2+k*.04;const p=E(vt,a,a+.25,'backOut');g.style.transform=`scale(${p})`;g.style.background=k<22&&vt>WS(8,6)+k*.03?'#FE2C55':(vt>a?'#7B4CF6':'#E5DFF8')});
+ // S9
+ fade('j0',vt,G[9].s);pop('j1',vt,WS(9,6));fade('j2',vt,WS(9,6));fade('j3',vt,WS(9,9));pop('j4',vt,WS(9,11));fade('j5',vt,WS(9,11));
+ // S10
+ {const a=G[10].s;const op=E(vt,a+.1,a+.6,'backOut');tf($('o1'),{x:460,y:250,s:op});fade('o2',vt,a+.2);fade('o3',vt,WS(10,3));pop('o4',vt,WS(10,5))}
+}
+window.render=render;
+window.ready=Promise.all([document.fonts.load('900 40px Unb'),document.fonts.load('700 40px DM'),document.fonts.load('500 40px DM'),document.fonts.load('italic 400 40px Fr'),document.fonts.load('600 40px Fr'),new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src='assets/abel.jpg'})]);
+</script></body></html>
