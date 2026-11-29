@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Showreel · Haïdara Service Commercial</title>
+<style>
+@font-face{font-family:Unb;src:url(fonts/unbounded-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-500-normal.woff2);font-weight:500}
+:root{--red:#D3141B;--red2:#8E0B10;--ink:#1C1C1E;--char:#2A2A2C;--lt:#F4F4F4;--mut:#8A8A8E;--wa:#22C55E}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink);font-family:DM;color:#fff}
+.a{position:absolute;left:0;top:0;will-change:transform,opacity}
+.cw{width:1080px;text-align:center;white-space:nowrap}
+.sc{position:absolute;inset:0;display:none;overflow:hidden}
+.M{font-family:Mont;font-weight:800;letter-spacing:-1px}
+.U{font-family:Unb;font-weight:900;letter-spacing:-2px}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:14px 30px;border-radius:50px;background:rgba(211,20,27,.12);color:var(--red);font-family:Mont;font-weight:800;font-size:32px;letter-spacing:3px}
+svg.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* HUD showreel */
+#hud{position:absolute;inset:0;pointer-events:none;z-index:50;font-family:DM;font-weight:700;font-size:22px;letter-spacing:4px}
+#tl{position:absolute;left:60px;top:70px}#tr{position:absolute;right:60px;top:70px;font-variant-numeric:tabular-nums}
+#bar{position:absolute;left:60px;right:60px;top:112px;height:4px;background:rgba(128,128,128,.25);border-radius:2px}#barf{height:100%;width:0;background:var(--red);border-radius:2px}
+.cr{position:absolute;width:34px;height:34px;border-color:var(--red);border-style:solid;opacity:.8}
+#sig{position:absolute;left:0;width:1080px;top:1840px;text-align:center;font-family:DM;font-weight:700;font-size:22px;letter-spacing:9px;z-index:50}
+#wipe{position:absolute;left:-300px;top:-200px;width:1700px;height:2400px;background:var(--red);z-index:40;transform:translateX(-2000px) skewX(-14deg)}
+#wipe2{position:absolute;left:-300px;top:-200px;width:1700px;height:2400px;background:var(--ink);z-index:39;transform:translateX(-2000px) skewX(-14deg)}
+canvas{position:absolute;left:0;top:0}
+/* S4 cards */
+.car{position:absolute;left:90px;top:520px;width:900px;border-radius:40px;overflow:hidden;background:#fff;box-shadow:0 40px 90px rgba(0,0,0,.45);color:var(--ink)}
+.car .ph{height:560px;background:#300 center/cover}
+.car .bd{padding:34px 50px 40px}
+.car .nm{font-family:Mont;font-weight:800;font-size:66px;letter-spacing:-1px}
+.car .yr{margin-top:10px;font-weight:500;font-size:34px;color:var(--mut)}
+.car .pr{margin-top:26px;display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid #eee;padding-top:24px}
+.car .pl{font-weight:500;font-size:32px;color:var(--mut)}.car .pv{font-family:Mont;font-weight:800;font-size:58px;color:var(--red);font-variant-numeric:tabular-nums}
+.dots{display:flex;gap:16px;justify-content:center}.dots i{width:16px;height:16px;border-radius:8px;background:rgba(255,255,255,.25)}
+.row{display:flex;align-items:center;gap:34px;width:900px;padding:34px 40px;border-radius:32px;background:#fff;box-shadow:0 20px 50px rgba(0,0,0,.08)}
+.row .ic{width:120px;height:120px;border-radius:60px;background:rgba(211,20,27,.1);color:var(--red);display:grid;place-items:center;flex:none}
+.row .tx{font-family:Mont;font-weight:800;font-size:44px;line-height:1.15;color:var(--ink)}
+.row .ck{margin-left:auto;width:64px;height:64px;color:var(--wa);flex:none}
+.step{width:260px;text-align:center}.step .ic{width:170px;height:170px;margin:0 auto;border-radius:50%;background:#fff;color:var(--red);display:grid;place-items:center;box-shadow:0 20px 50px rgba(0,0,0,.3)}.step .l{margin-top:22px;font-family:Mont;font-weight:800;font-size:38px}
+.wa{display:inline-flex;align-items:center;gap:22px;padding:30px 54px;border-radius:30px;background:var(--wa);color:#fff;font-family:Mont;font-weight:800;font-size:54px;box-shadow:0 24px 60px rgba(34,197,94,.45)}
+.inf{display:flex;align-items:center;gap:20px;justify-content:center;font-weight:500;font-size:36px;color:#ddd}
+</style></head><body>
+<!-- S1 hook -->
+<div class="sc" id="s1" style="background:#0E0E0F">
+ <canvas id="speed" width="1080" height="1920"></canvas>
+ <div class="a" id="flare" style="width:1400px;height:420px;left:-160px;top:760px;background:radial-gradient(closest-side,rgba(255,255,255,.55),rgba(211,20,27,.35) 40%,rgba(211,20,27,0));filter:blur(6px)"></div>
+ <div class="a cw M" id="h1" style="top:700px;font-size:120px">UN MALIEN,</div>
+ <div class="a cw U" id="h2" style="top:860px;font-size:100px;color:var(--red)">UNE VOITURE !</div>
+ <div class="a cw" id="h3" style="top:1060px;font-weight:500;font-size:38px;color:#bbb;letter-spacing:6px">HAÏDARA SERVICE COMMERCIAL</div>
+</div>
+<!-- S2 brand -->
+<div class="sc" id="s2" style="background:var(--lt);color:var(--ink)">
+ <div class="a" id="lgb" style="left:420px;top:330px;width:240px;height:240px;border-radius:40px;background:url(assets/logo.jpg) center/cover;box-shadow:0 30px 60px rgba(0,0,0,.18)"></div>
+ <div class="a cw" id="wm" style="top:690px;height:200px;overflow:hidden"><span class="U" style="font-size:150px;letter-spacing:4px" id="wmt"></span></div>
+ <div class="a" id="rb" style="left:190px;top:900px;height:16px;width:700px;background:var(--red);transform-origin:0 50%"></div>
+ <div class="a cw M" id="sc2" style="top:950px;font-size:50px;letter-spacing:14px">SERVICE COMMERCIAL</div>
+ <div class="a cw" id="tg" style="top:1110px;font-weight:700;font-size:40px;line-height:1.35;color:var(--red);white-space:normal;padding:0 120px">Votre partenaire de confiance pour l’achat et l’importation de véhicules modernes et fiables.</div>
+</div>
+<!-- S3 import route -->
+<div class="sc" id="s3" style="background:var(--char)">
+ <div class="a" style="inset:0;width:1080px;height:1920px;background-image:linear-gradient(rgba(255,255,255,.04) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.04) 2px,transparent 2px);background-size:90px 90px"></div>
+ <div class="a cw" id="r0" style="top:250px"><span class="chip" style="background:rgba(211,20,27,.2);color:#ff5a5f">IMPORTATION</span></div>
+ <div class="a cw M" id="r1" style="top:350px;font-size:76px">Importés depuis…</div>
+ <svg class="a" width="1080" height="1920" viewBox="0 0 1080 1920" style="left:0;top:0">
+  <path id="p1" d="M230 700 C 300 950, 380 1150, 470 1330" stroke="#fff" stroke-width="6" stroke-dasharray="4 18" stroke-linecap="round" fill="none" opacity=".9"/>
+  <path id="p2" d="M860 1110 C 760 1180, 620 1260, 500 1330" stroke="#fff" stroke-width="6" stroke-dasharray="4 18" stroke-linecap="round" fill="none" opacity=".9"/>
+  <path id="p1m" d="M230 700 C 300 950, 380 1150, 470 1330" pathLength="1" fill="none"/>
+  <path id="p2m" d="M860 1110 C 760 1180, 620 1260, 500 1330" pathLength="1" fill="none"/>
+  <rect id="cov1" x="0" y="0" width="0" height="0"/>
+ </svg>
+ <div class="a" id="n1"><div style="display:flex;flex-direction:column-reverse;align-items:center;gap:14px"><div style="width:44px;height:44px;border-radius:50%;background:#fff;border:10px solid var(--red)"></div><div class="M" style="font-size:46px">CANADA</div></div></div>
+ <div class="a" id="n2"><div style="display:flex;flex-direction:column-reverse;align-items:center;gap:14px"><div style="width:44px;height:44px;border-radius:50%;background:#fff;border:10px solid var(--red)"></div><div class="M" style="font-size:46px">COTONOU</div></div></div>
+ <div class="a" id="mv1" style="width:30px;height:30px;border-radius:50%;background:var(--red);box-shadow:0 0 30px var(--red)"></div>
+ <div class="a" id="mv2" style="width:30px;height:30px;border-radius:50%;background:var(--red);box-shadow:0 0 30px var(--red)"></div>
+ <div class="a" id="bk"><div style="position:relative;display:flex;flex-direction:column;align-items:center"><div id="pulse" style="position:absolute;top:30px;width:120px;height:120px;border-radius:50%;border:6px solid var(--red)"></div><svg class="i" width="150" height="150" viewBox="0 0 24 24" style="color:#fff;fill:var(--red);stroke:#fff;stroke-width:1.4"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3" fill="#fff"/></svg><div class="U" style="font-size:70px;margin-top:6px">BAMAKO</div></div></div>
+ <div class="a cw" id="r2" style="top:1560px;font-weight:500;font-size:38px;color:#ccc">…et d’autres pays partenaires · <b style="color:#fff">livraison à Bamako</b></div>
+</div>
+<!-- S4 catalogue -->
+<div class="sc" id="s4" style="background:radial-gradient(ellipse at 50% 40%,#3a0a0c,#141415 70%)">
+ <div class="a cw M" id="c0" style="top:250px;font-size:84px">Notre Catalogue</div>
+ <div class="a" id="c0b" style="left:440px;top:360px;width:200px;height:12px;background:var(--red);border-radius:6px;transform-origin:50% 50%"></div>
+ <div class="car" id="k0"><div class="ph" style="background-image:url(assets/highlander-2014.jpg)"></div><div class="bd"><div class="nm">Toyota Highlander</div><div class="yr">Année 2014 · Essence · Auto/Manuelle</div><div class="pr"><span class="pl">Automatique</span><span class="pv" id="pv0">0</span></div></div></div>
+ <div class="car" id="k1"><div class="ph" style="background-image:url(assets/4runner.jpg)"></div><div class="bd"><div class="nm">Toyota 4 Runner</div><div class="yr">Année 2011-2013 · Essence · Auto/Manuelle</div><div class="pr"><span class="pl">Automatique</span><span class="pv" id="pv1">0</span></div></div></div>
+ <div class="car" id="k2"><div class="ph" style="background-image:url(assets/sorento-2016.jpg)"></div><div class="bd"><div class="nm">KIA Sorento</div><div class="yr">Année 2016-2017 · Essence · Auto/Manuelle</div><div class="pr"><span class="pl">Automatique</span><span class="pv" id="pv2">0</span></div></div></div>
+ <div class="car" id="k3"><div class="ph" style="background-image:url(assets/highlander-2011.jpg)"></div><div class="bd"><div class="nm">Toyota Highlander</div><div class="yr">Année 2011-2013 · Essence · Auto/Manuelle</div><div class="pr"><span class="pl">Automatique</span><span class="pv" id="pv3">0</span></div></div></div>
+ <div class="car" id="k4"><div class="ph" style="background-image:url(assets/sorento-2011.jpg)"></div><div class="bd"><div class="nm">KIA Sorento</div><div class="yr">Année 2011-2012 · Essence · Auto/Manuelle</div><div class="pr"><span class="pl">Manuelle</span><span class="pv" id="pv4">0</span></div></div></div>
+ <div class="a dots" id="dots" style="left:0;width:1080px;top:1560px"><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+<!-- S5 mission -->
+<div class="sc" id="s5" style="background:var(--lt);color:var(--ink)">
+ <div class="a cw" id="m0" style="top:330px"><span class="chip">NOTRE MISSION</span></div>
+ <div class="a cw M" id="m1" style="top:430px;font-size:78px">est simple :</div>
+ <div class="a row" id="m2" style="left:90px;top:620px"><div class="ic"><svg class="i" width="64" height="64" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></div><div class="tx">Des véhicules<br>de qualité</div><svg class="ck i" viewBox="0 0 24 24" stroke-width="3"><path d="M20 6 9 17l-5-5" pathLength="1" class="ckp"/></svg></div>
+ <div class="a row" id="m3" style="left:90px;top:860px"><div class="ic"><svg class="i" width="64" height="64" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div><div class="tx">Un service transparent<br>et professionnel</div><svg class="ck i" viewBox="0 0 24 24" stroke-width="3"><path d="M20 6 9 17l-5-5" pathLength="1" class="ckp"/></svg></div>
+ <div class="a row" id="m4" style="left:90px;top:1100px"><div class="ic"><svg class="i" width="64" height="64" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg></div><div class="tx">Un achat<br>sans stress</div><svg class="ck i" viewBox="0 0 24 24" stroke-width="3"><path d="M20 6 9 17l-5-5" pathLength="1" class="ckp"/></svg></div>
+</div>
+<!-- S6 process -->
+<div class="sc" id="s6" style="background:var(--red)">
+ <div class="a cw M" id="q0" style="top:420px;font-size:72px">Du choix du véhicule…</div>
+ <div class="a" id="ql" style="left:240px;top:880px;width:600px;height:10px;background:rgba(255,255,255,.35);border-radius:5px"><div id="qlf" style="height:100%;width:0;background:#fff;border-radius:5px"></div></div>
+ <div class="a" id="qs" style="left:0;width:1080px;top:790px;display:flex;justify-content:center;gap:50px">
+  <div class="step"><div class="ic"><svg class="i" width="84" height="84" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div><div class="l">Choix</div></div>
+  <div class="step"><div class="ic"><svg class="i" width="84" height="84" viewBox="0 0 24 24"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M12 10v4"/><path d="M12 2v3"/></svg></div><div class="l">Importation</div></div>
+  <div class="step"><div class="ic"><svg class="i" width="84" height="84" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></div><div class="l">Livraison</div></div>
+ </div>
+ <div class="a cw M" id="q1" style="top:1230px;font-size:72px">…jusqu’à <span style="background:#fff;color:var(--red);padding:0 20px;border-radius:14px">Bamako</span></div>
+</div>
+<!-- S7 CTA -->
+<div class="sc" id="s7" style="background:radial-gradient(ellipse at 50% 30%,#4a0b0e,#111112 65%)">
+ <div class="a" id="e1" style="width:260px;height:260px;border-radius:44px;background:url(assets/logo.jpg) center/cover;box-shadow:0 30px 70px rgba(0,0,0,.5)"></div>
+ <div class="a cw U" id="e2" style="top:560px;font-size:96px;letter-spacing:4px">HAÏDARA</div>
+ <div class="a cw M" id="e3" style="top:680px;font-size:40px;letter-spacing:12px;color:#ff5a5f">SERVICE COMMERCIAL</div>
+ <div class="a cw" id="e4" style="top:820px"><span class="wa"><svg class="i" width="60" height="60" viewBox="0 0 24 24" stroke-width="2.4"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>+223 76 03 06 03</span></div>
+ <div class="a cw" id="e5" style="top:1030px"><div class="inf"><svg class="i" width="44" height="44" viewBox="0 0 24 24" style="color:#ff5a5f"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Kalaban-Coura, route de l’aéroport · Bamako</div></div>
+ <div class="a cw" id="e6" style="top:1110px"><div class="inf"><svg class="i" width="44" height="44" viewBox="0 0 24 24" style="color:#ff5a5f"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Lun – Sam · 8h – 18h &nbsp;·&nbsp; Dimanche sur rendez-vous</div></div>
+ <div class="a cw" id="e7" style="top:1220px;font-weight:700;font-size:34px;color:#fff;opacity:.85">haidara-service-commercial.lovable.app</div>
+</div>
+<div id="wipe2"></div><div id="wipe"></div>
+<div id="hud"><div id="tl">HAÏDARA S.C · SHOWREEL</div><div id="tr">00:00:00</div><div id="bar"><div id="barf"></div></div>
+ <div class="cr" style="left:40px;top:150px;border-width:4px 0 0 4px"></div><div class="cr" style="right:40px;top:150px;border-width:4px 4px 0 0"></div><div class="cr" style="left:40px;top:1760px;border-width:0 0 4px 4px"></div><div class="cr" style="right:40px;top:1760px;border-width:0 4px 4px 0"></div></div>
+<div id="sig">MOTION DESIGN · SOGOBA CRÉATIVE</div>
+<script>
+// Motion Prompt (MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/): #005 Mask reveal, #007 Count-up, #017 Mask transition, #021 Flip
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const lerp=(a,b,t)=>a+(b-a)*t;const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const EZ={quintOut:x=>1-Math.pow(1-x,5),cubicOut:x=>1-Math.pow(1-x,3),cubicIn:x=>x*x*x,cubicIO:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,backOut:(x,s=1.7)=>1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2),expoOut:x=>x>=1?1:1-Math.pow(2,-10*x),expoIO:x=>x<.5?Math.pow(2,20*x-10)/2:(2-Math.pow(2,-20*x+10))/2};
+const E=(t,a,b,e='quintOut')=>EZ[e](seg(t,a,b));
+function tf(el,o){const {x=0,y=0,s=1,r=0,c=true,op}=o;el.style.transform=`translate(${x}px,${y}px)${c?' translate(-50%,-50%)':''} rotate(${r}deg) scale(${s})`;if(op!==undefined)el.style.opacity=op;}
+const fade=(id,t,a,d=40)=>{const p=E(t,a,a+.4,'cubicOut');tf($(id),{c:false,op:p,y:(1-p)*d})};
+const pop=(id,t,a,x,y)=>{const p=E(t,a,a+.45,'backOut');tf($(id),{x,y,s:p,op:clamp(p*2)})};
+const slam=(id,t,a,from=2)=>{const p=E(t,a,a+.22,'cubicIn');tf($(id),{c:false,s:lerp(from,1,p),op:clamp(p*3)})};
+// cuts (s) — wipes at each cut
+const CUT=[0,2.7,5.4,9.3,19.6,23.4,26.0,30];const IDS=['s1','s2','s3','s4','s5','s6','s7'];
+const fmtP=n=>Math.round(n).toLocaleString('fr-FR').replace(/[  ]/g,' ')+' F';
+// speed lines
+const R=(s=>()=>(s=(s*16807)%2147483647)/2147483647)(9);const L=Array.from({length:70},()=>({y:R()*1920,len:200+R()*700,sp:1500+R()*3500,ph:R()*3000,w:2+R()*6,red:R()<.35}));
+const sx=$('speed').getContext('2d');
+function speed(t){sx.clearRect(0,0,1080,1920);L.forEach(l=>{const x=1080+l.len-((t*l.sp+l.ph)%(2200+l.len));const g=sx.createLinearGradient(x,0,x+l.len,0);const c=l.red?'211,20,27':'255,255,255';g.addColorStop(0,`rgba(${c},.0)`);g.addColorStop(.7,`rgba(${c},.55)`);g.addColorStop(1,`rgba(${c},0)`);sx.fillStyle=g;sx.fillRect(x,l.y,l.len,l.w)})}
+const WM='HAÏDARA';$('wmt').innerHTML=[...WM].map(c=>`<span style="display:inline-block">${c}</span>`).join('');
+const CARS=[[14800000],[14500000],[10500000],[10800000],[6000000]];const C0=10.0,CD=1.9;
+function wipe(t){let p=-1;CUT.slice(1,-1).forEach(c=>{if(t>c-.35&&t<c+.35)p=(t-(c-.35))/.7});
+ const w=$('wipe'),w2=$('wipe2');if(p<0){w.style.transform='translateX(-2400px) skewX(-14deg)';w2.style.transform=w.style.transform;return}
+ const x=lerp(-2400,2400,EZ.expoIO(p));w.style.transform=`translateX(${x}px) skewX(-14deg)`;w2.style.transform=`translateX(${x-260}px) skewX(-14deg)`}
+function render(t){
+ // HUD
+ const f=Math.floor(t*30)%30,s=Math.floor(t);$('tr').textContent=`00:${String(s).padStart(2,'0')}:${String(f).padStart(2,'0')}`;$('barf').style.width=(t/30*100)+'%';
+ const light=(t>=CUT[1]&&t<CUT[2])||(t>=CUT[4]&&t<CUT[5]);$('hud').style.color=light?'#1C1C1E':'#fff';$('sig').style.color=light?'rgba(28,28,30,.45)':'rgba(255,255,255,.5)';
+ IDS.forEach((id,k)=>{$(id).style.display=t>=CUT[k]&&t<CUT[k+1]?'block':'none'});wipe(t);
+ // S1
+ if(t<CUT[1]){speed(t);$('flare').style.transform=`translateX(${lerp(-900,900,E(t,.1,1.6,'cubicIO'))}px)`;$('flare').style.opacity=1-seg(t,1.3,1.8)*.6;
+  slam('h1',t,.25,2.2);slam('h2',t,.85,2.6);fade('h3',t,1.5);const sh=Math.max(0,1-Math.abs(t-1.07)/.25);document.getElementById('s1').style.transform=`translate(${Math.sin(t*80)*12*sh}px,${Math.cos(t*70)*12*sh}px)`}
+ // S2
+ {const a=CUT[1];pop('lgb',t,a+.15,0,0);$('lgb').style.transform=`translate(0,0) scale(${E(t,a+.15,a+.6,'backOut')}) rotate(${(1-E(t,a+.15,a+.6))*-10}deg)`;
+  [...$('wmt').children].forEach((el,k)=>{const p=E(t,a+.45+k*.06,a+1.05+k*.06);el.style.transform=`translateY(${(1-p)*200}px)`});
+  $('rb').style.transform=`scaleX(${E(t,a+1.0,a+1.5,'expoOut')})`;fade('sc2',t,a+1.2);fade('tg',t,a+1.6)}
+ // S3 route
+ {const a=CUT[2];fade('r0',t,a+.1);fade('r1',t,a+.25);pop('n1',t,a+.6,230,665);pop('n2',t,a+.9,860,1075);
+  const p1=E(t,a+.9,a+2.6,'cubicIO'),p2=E(t,a+1.3,a+2.9,'cubicIO');
+  [['p1',p1,'p1m','mv1'],['p2',p2,'p2m','mv2']].forEach(([pid,p,mid,dot])=>{const m=$(mid);const len=m.getTotalLength();const pt=m.getPointAtLength(len*clamp(p,0,1)*m.getTotalLength()/len);$(pid).style.clipPath='none';$(pid).setAttribute('stroke-dashoffset',0);$(pid).style.opacity=p>0?.9:0;
+   $(pid).setAttribute('stroke-dasharray',`4 18`);$(pid).style.strokeDashoffset=0;const P=m.getPointAtLength(m.getTotalLength()*p);tf($(dot),{x:P.x,y:P.y,op:p>0&&p<1?1:0});
+   $(pid).style.webkitMaskImage='none';$(pid).setAttribute('pathLength','1');$(pid).style.strokeDasharray=`${p} 1`;});
+  pop('bk',t,a+2.6,485,1400);const pl=((t-(a+2.8))%1.2)/1.2;$('pulse').style.transform=`scale(${1+pl*1.4})`;$('pulse').style.opacity=t>a+2.8?(1-pl):0;fade('r2',t,a+3.0)}
+ // S4 catalogue (#021 flip-in, #007 count-up)
+ {const a=CUT[3];fade('c0',t,a+.05);$('c0b').style.transform=`scaleX(${E(t,a+.3,a+.8,'expoOut')})`;
+  CARS.forEach(([v],k)=>{const st=C0+k*CD,en=st+CD;const el=$('k'+k);const pin=E(t,st-.25,st+.35,'quintOut'),pout=E(t,en-.25,en+.1,'cubicIn');
+   const x=(1-pin)*1100-pout*1200,ry=(1-pin)*-35+pout*35;el.style.transform=`perspective(1600px) translateX(${x}px) rotateY(${ry}deg) scale(${.92+.08*pin})`;el.style.opacity=t>st-.3&&t<en+.12?1:0;
+   el.querySelector('.ph').style.backgroundSize=`${lerp(112,100,seg(t,st,en))}%`;
+   const cp=E(t,st+.25,st+1.15,'expoOut');$('pv'+k).textContent=fmtP(v*cp)});
+  [...$('dots').children].forEach((d,k)=>{const on=t>=C0+k*CD-.25&&t<C0+(k+1)*CD-.25;d.style.background=on?'#D3141B':'rgba(255,255,255,.25)';d.style.width=on?'48px':'16px'});
+  $('dots').style.opacity=E(t,a+.6,a+1)}
+ // S5 mission
+ {const a=CUT[4];fade('m0',t,a+.1);fade('m1',t,a+.25);['m2','m3','m4'].forEach((id,k)=>{const st=a+.6+k*.75;const p=E(t,st,st+.5,'quintOut');tf($(id),{c:false,x:(1-p)*-1100,op:clamp(p*2)});
+   const ck=$(id).querySelector('.ckp');ck.style.strokeDasharray=1;ck.style.strokeDashoffset=1-E(t,st+.45,st+.8,'cubicOut')})}
+ // S6 process
+ {const a=CUT[5];fade('q0',t,a+.05);[...$('qs').children].forEach((el,k)=>{const st=a+.35+k*.5;const p=E(t,st,st+.45,'backOut');el.style.transform=`scale(${p})`;el.style.opacity=clamp(p*2)});
+  $('qlf').style.width=(E(t,a+.4,a+1.6,'cubicIO')*100)+'%';fade('q1',t,a+1.6)}
+ // S7 CTA
+ {const a=CUT[6];const p=E(t,a+.1,a+.6,'backOut');tf($('e1'),{x:540,y:380,s:clamp(p,0,1.1),r:(1-clamp(p))*-12,op:clamp(p*2)});
+  {const q=E(t,a+.4,a+.9);$('e2').style.clipPath=`inset(0 ${(1-q)*50}% 0 ${(1-q)*50}%)`;$('e2').style.transform=''}
+  fade('e3',t,a+.7);{const q=E(t,a+1.0,a+1.45,'backOut');const pul=t>a+1.6?1+.04*Math.sin((t-a)*7):1;tf($('e4'),{c:false,s:clamp(q,0,1.2)*pul,op:clamp(q*2)})}
+  fade('e5',t,a+1.5);fade('e6',t,a+1.75);fade('e7',t,a+2.0);
+  $('s7').style.opacity=1-seg(t,29.4,30)*.0}
+}
+window.render=render;
+const img=s=>new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src=s});
+window.ready=Promise.all([document.fonts.load('900 40px Unb'),document.fonts.load('800 40px Mont'),document.fonts.load('700 40px DM'),document.fonts.load('500 40px DM'),...['logo','highlander-2014','4runner','sorento-2016','highlander-2011','sorento-2011'].map(n=>img(`assets/${n}.jpg`))]);
+</script></body></html>
