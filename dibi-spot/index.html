@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Spot · Festival du Dibi</title>
+<style>
+@font-face{font-family:Unb;src:url(fonts/unbounded-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Fr;src:url(fonts/fraunces-latin-400-italic.woff2);font-style:italic;font-weight:400}
+:root{--fire:linear-gradient(180deg,#FFE066 0%,#FFB020 35%,#FF6A00 70%,#D7261E 100%);--y:#FFC72C;--o:#FF6A00;--r:#C8102E;--bg:#170805}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:Mont;color:#FFF3E0}
+.a{position:absolute;left:0;top:0;will-change:transform,opacity}
+.cw{width:1080px;text-align:center;white-space:nowrap}
+.sc{position:absolute;inset:0;display:none}
+.fire{background:var(--fire);-webkit-background-clip:text;color:transparent}
+.U{font-family:Unb;font-weight:900;letter-spacing:-2px;line-height:.95}
+.chip{display:inline-block;padding:16px 38px;border-radius:60px;background:var(--y);color:#2A0C05;font-family:Unb;font-weight:900;font-size:46px}
+.stamp{display:inline-block;padding:14px 40px;border:8px solid var(--y);color:var(--y);border-radius:18px;font-family:Unb;font-weight:900;font-size:64px;background:rgba(23,8,5,.75)}
+.card{width:380px;height:300px;border-radius:30px;background:#FFF3E0;color:#2A0C05;text-align:center;padding-top:30px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.card .n{font-family:Unb;font-weight:900;font-size:150px;line-height:1;color:var(--r)}.card .m{font-family:Unb;font-weight:900;font-size:50px;margin-top:6px}
+.word{display:inline-block;padding:10px 30px;margin:10px;border-radius:20px;font-family:Unb;font-weight:900;font-size:76px;color:#2A0C05}
+.dg{display:inline-block;margin:0 10px;padding:8px 18px;border-radius:22px;background:#FFF3E0;color:#2A0C05}
+#glow{position:absolute;left:-200px;top:1100px;width:1480px;height:1200px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,106,0,.55),rgba(200,16,46,.25) 55%,rgba(200,16,46,0));filter:blur(10px)}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 50%,rgba(0,0,0,.6) 100%);pointer-events:none}
+#embers{position:absolute;inset:0}
+#sig{position:absolute;left:0;width:1080px;top:1840px;text-align:center;font-family:DM;font-weight:700;font-size:22px;letter-spacing:9px;color:rgba(255,243,224,.45)}
+#flash{position:absolute;inset:0;background:#FFE7B0;opacity:0;pointer-events:none}
+</style></head><body>
+<div id="glow"></div>
+<canvas id="embers" width="1080" height="1920"></canvas>
+<div id="world">
+ <!-- S1 hook -->
+ <div class="sc" id="s1">
+  <div class="a cw U fire" id="h1" style="top:620px;font-size:150px">BAMAKO…</div>
+  <div class="a cw" id="h2" style="top:860px;font-family:Fr;font-style:italic;font-size:92px">tu sens cette</div>
+  <div class="a cw U" id="h3" style="top:990px;font-size:170px;color:var(--y)">ODEUR ?</div>
+  <div class="a cw" id="h4" style="top:1230px;font-size:150px">🔥</div>
+ </div>
+ <!-- S2 logo -->
+ <div class="sc" id="s2">
+  <img class="a" id="lg" src="assets/logo-dibi.png" style="width:900px">
+  <div class="a" id="ed"><span class="stamp" style="font-size:72px">12<sup style="font-size:.5em">e</sup> ÉDITION</span></div>
+ </div>
+ <!-- S3 1er festival -->
+ <div class="sc" id="s3">
+  <div class="a cw U fire" id="p1" style="top:330px;font-size:380px;letter-spacing:-14px">1<span style="font-size:.45em;vertical-align:top">ER</span></div>
+  <div style="position:absolute;left:0;top:780px;width:1080px;height:120px;overflow:hidden"><div class="a cw U" id="p2" style="font-size:96px">FESTIVAL</div></div>
+  <div style="position:absolute;left:0;top:900px;width:1080px;height:120px;overflow:hidden"><div class="a cw U" id="p3" style="font-size:80px;color:var(--y)">GASTRONOMIQUE</div></div>
+  <div class="a cw" id="p4" style="top:1070px;font-family:Fr;font-style:italic;font-size:72px">de l’Afrique de l’Ouest</div>
+  <div class="a cw" id="p5" style="top:1220px;font-size:110px">🍢🍗🐟</div>
+ </div>
+ <!-- S4 dates -->
+ <div class="sc" id="s4">
+  <div class="a cw" id="d0" style="top:300px"><span class="chip" style="font-size:40px">📅 RENDEZ-VOUS</span></div>
+  <div class="a card" id="d1"><div class="n">22</div><div class="m">DÉC 2026</div></div>
+  <div class="a U" id="d2" style="font-size:110px;color:var(--y)">→</div>
+  <div class="a card" id="d3"><div class="n">03</div><div class="m">JAN 2027</div></div>
+  <div class="a cw" id="d4" style="top:1050px;font-size:120px">📍</div>
+  <div class="a cw U" id="d5" style="top:1200px;font-size:76px">PLACE DU</div>
+  <div class="a cw U fire" id="d6" style="top:1290px;font-size:78px">CINQUANTENAIRE</div>
+ </div>
+ <!-- S5 24/24 -->
+ <div class="sc" id="s5">
+  <svg class="a" id="ring" width="760" height="760" viewBox="0 0 760 760" style="left:160px;top:420px"><circle cx="380" cy="380" r="340" stroke="rgba(255,243,224,.12)" stroke-width="34" fill="none"/><circle id="arc" cx="380" cy="380" r="340" stroke="url(#fg)" stroke-width="34" fill="none" stroke-linecap="round" pathLength="1" transform="rotate(-90 380 380)"/><defs><linearGradient id="fg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE066"/><stop offset=".5" stop-color="#FF6A00"/><stop offset="1" stop-color="#C8102E"/></linearGradient></defs></svg>
+  <div class="a cw U fire" id="t1" style="top:640px;font-size:200px"><span id="t1n">0</span>H</div>
+  <div class="a cw U" id="t2" style="top:860px;font-size:80px">SUR 24</div>
+  <div class="a" id="t3"><span class="stamp" style="font-size:90px">NON-STOP</span></div>
+ </div>
+ <!-- S6 partage -->
+ <div class="sc" id="s6">
+  <div class="a" id="ph" style="left:40px;top:330px;width:1000px;height:640px;border-radius:40px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.6)"><div id="phi" style="width:100%;height:100%;background:url(assets/partage.jpg) 50% 70%/cover"></div><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,8,5,.95) 0%,rgba(23,8,5,.7) 18%,rgba(23,8,5,0) 40%)"></div></div>
+  <div class="a cw" id="w1" style="top:1000px"><span class="word" style="background:var(--y)">GRILLADES</span></div>
+  <div class="a cw" id="w2" style="top:1120px"><span class="word" style="background:var(--o)">MUSIQUE</span></div>
+  <div class="a cw" id="w3" style="top:1240px"><span class="word" style="background:#FFF3E0">PARTAGE</span></div>
+  <div class="a cw" id="w4" style="top:1400px;font-family:Fr;font-style:italic;font-size:64px">tout <span class="fire" style="font-family:Unb;font-style:normal;font-weight:900">BAMAKO</span> réuni</div>
+ </div>
+ <!-- S7 paix -->
+ <div class="sc" id="s7">
+  <div class="a cw" id="z1" style="top:520px;font-size:200px">🕊️</div>
+  <div class="a cw" id="z2" style="top:800px;font-family:Fr;font-style:italic;font-size:96px">le festival de la</div>
+  <div class="a cw U" id="z3" style="top:930px;font-size:230px;color:#FFF3E0">PAIX</div>
+ </div>
+ <!-- S8 infos -->
+ <div class="sc" id="s8">
+  <div class="a cw" id="n0" style="top:520px"><span class="chip">📞 INFOS</span></div>
+  <div class="a cw U" id="n1" style="top:700px;font-size:110px"><span class="dg">73</span><span class="dg">08</span><span class="dg">10</span><span class="dg">10</span></div>
+  <div class="a cw" id="n2" style="top:900px;font-family:Unb;font-weight:900;font-size:56px;color:var(--y)">ou 73 08 11 11</div>
+  <div class="a cw" id="n3" style="top:1020px;font-family:DM;font-weight:700;font-size:36px;color:rgba(255,243,224,.7)">(+223) · Le Festival du Dibi sur Facebook</div>
+ </div>
+ <!-- S9 final -->
+ <div class="sc" id="s9">
+  <img class="a" id="f1" src="assets/logo-dibi.png" style="width:780px">
+  <div class="a cw U" id="f2" style="top:880px;font-size:86px"><span style="color:var(--y)">22 DÉC</span> → <span style="color:var(--y)">03 JAN</span></div>
+  <div class="a cw" id="f3" style="top:1010px;font-family:Unb;font-weight:900;font-size:50px">📍 PLACE DU CINQUANTENAIRE</div>
+  <div class="a cw" id="f4" style="top:1100px"><span class="chip" style="font-size:40px">24H/24 · NON-STOP</span></div>
+  <div class="a cw" id="f5" style="top:1240px;font-family:DM;font-weight:700;font-size:30px;color:rgba(255,243,224,.75)">Sponsor officiel ONGA · Partenaire officiel Achoura</div>
+  <div class="a cw" id="f6" style="top:1300px;font-family:DM;font-weight:700;font-size:30px;color:rgba(255,243,224,.75)">Organisé par Influence Group</div>
+ </div>
+</div>
+<div id="flash"></div>
+<div id="vig"></div>
+<div id="sig">SOGOBA CRÉATIVE · BAMAKO</div>
+<script src="assets/words.js"></script>
+<script>
+// Motion Prompt (MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/): #005 Mask reveal, #007 Count-up, #015 Particles, #021 Flip
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const lerp=(a,b,t)=>a+(b-a)*t;const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const EZ={quintOut:x=>1-Math.pow(1-x,5),cubicOut:x=>1-Math.pow(1-x,3),cubicIn:x=>x*x*x,backOut:(x,s=1.7)=>1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2),expoOut:x=>x>=1?1:1-Math.pow(2,-10*x)};
+const E=(t,a,b,e='quintOut')=>EZ[e](seg(t,a,b));
+function tf(el,o){const {x=0,y=0,s=1,r=0,c=true,op}=o;el.style.transform=`translate(${x}px,${y}px)${c?' translate(-50%,-50%)':''} rotate(${r}deg) scale(${s})`;if(op!==undefined)el.style.opacity=op;}
+const O=0.3;const W=WORDS.filter(w=>w.t!=='?'&&w.t!=='!'&&w.t!==':');const T=i=>W[i].s; // word index → time
+// indices: 0 Bamako 1 tu 2 sens 3 cette 4 odeur 5 Le 6 Festival 7 du 8 Dibi 9 revient 10 pour 11 sa 12 douzième 13 édition 14 Le 15 premier 16 festival 17 gastronomique 18 de 19 l'Afrique 20 de 21 l'Ouest 22 Du 23 vingt-deux 24 décembre 25 au 26 trois 27 janvier 28 place 29 du 30 Cinquantenaire 31 Vingt-quatre 32 heures 33 sur 34 vingt-quatre 35 non-stop 36 Des 37 grillades 38 de 39 la 40 musique 41 du 42 partage 43 tout 44 Bamako 45 réuni 46 au 47 même 48 endroit 49 Le 50 festival 51 de 52 la 53 paix 54 Infos 55 soixante-treize 56 zéro 57 huit 58 dix 59 dix 60 Festival ...
+const SC=[['s1',-1],['s2',T(5)],['s3',T(14)],['s4',T(22)],['s5',T(31)],['s6',T(36)],['s7',T(49)],['s8',T(54)],['s9',T(60)]].map(([id,a],k,arr)=>({el:$(id),a:a-.12,b:k<arr.length-1?arr[k+1][1]-.12:99}));
+// embers (#015 Particles) — deterministic
+const R=(s=>()=>(s=(s*16807)%2147483647)/2147483647)(42);const P=Array.from({length:140},()=>({x:R()*1080,sp:60+R()*170,ph:R()*30,sz:2+R()*6,w:R()*6.28,a:.4+R()*.6}));
+const cx=$('embers').getContext('2d');
+function embers(t,boost){cx.clearRect(0,0,1080,1920);P.forEach(p=>{const life=((t+p.ph)*p.sp*(1+boost*.8))%2300;const y=1980-life;const x=p.x+Math.sin(t*1.3+p.w)*40;const f=clamp(life/300)*clamp((2300-life)/900);cx.globalAlpha=f*p.a;const g=cx.createRadialGradient(x,y,0,x,y,p.sz*3);g.addColorStop(0,'#FFE7A0');g.addColorStop(.4,'#FF8A1E');g.addColorStop(1,'rgba(255,60,0,0)');cx.fillStyle=g;cx.beginPath();cx.arc(x,y,p.sz*3,0,7);cx.fill()});cx.globalAlpha=1}
+const fade=(id,t,a,d=40)=>{const p=E(t,a,a+.35,'cubicOut');tf($(id),{c:false,op:p,y:(1-p)*d})};
+const pop=(id,t,a,x,y,r=0)=>{const p=E(t,a,a+.4,'backOut');tf($(id),{x,y,s:p,op:clamp(p*2),r})};
+const slam=(id,t,a,x,y,r=0,from=2.2)=>{const p=E(t,a,a+.28,'cubicIn');tf($(id),{x,y,s:lerp(from,1,p),op:clamp(p*3),r})};
+const mask=(id,t,a,d=130)=>{$(id).style.transform=`translateY(${(1-E(t,a,a+.5))*d}px)`};
+function shakeAt(t,list){let s=0;list.forEach(a=>{const k=t-a;if(k>0&&k<.35)s=Math.max(s,(1-k/.35))});return s}
+function render(t){const vt=t-O;
+ const hits=[T(5)+.25,T(12),T(35),T(53)];const sh=shakeAt(vt,hits);
+ $('world').style.transform=`translate(${Math.sin(vt*90)*14*sh}px,${Math.cos(vt*77)*14*sh}px)`;
+ $('flash').style.opacity=Math.max(0,...hits.map(a=>{const k=vt-a;return k>=0&&k<.25?.35*(1-k/.25):0}));
+ embers(t,vt>T(36)&&vt<T(49)?1:0);$('glow').style.opacity=.75+.25*Math.sin(t*3.1)*Math.sin(t*1.7);
+ SC.forEach(({el,a,b})=>{const on=vt>=a&&vt<b+.2;el.style.display=on?'block':'none';if(!on)return;const i=E(vt,a,a+.25,'cubicOut'),o=seg(vt,b,b+.2);el.style.opacity=i*(1-o);el.style.filter=o>0?`blur(${o*14}px)`:'none';el.style.transform=`scale(${1+o*.08})`});
+ // S1
+ {const p=E(vt,-.2,.7,'cubicOut');tf($('h1'),{c:false,op:p,s:lerp(1.3,1,p)});$('h1').style.letterSpacing=lerp(30,-2,p)+'px'}
+ fade('h2',vt,T(1));tf($('h3'),{c:false,s:lerp(1.8,1,E(vt,T(4)-.1,T(4)+.2,'cubicIn')),op:E(vt,T(4)-.1,T(4)+.05)});
+ {const p=E(vt,T(4)+.2,T(4)+.6,'backOut');tf($('h4'),{c:false,s:p*(1+.06*Math.sin(vt*12)),op:clamp(p*2)})}
+ // S2 logo slam
+ {const a=T(5);const p=E(vt,a,a+.28,'cubicIn');tf($('lg'),{x:540,y:860,s:lerp(2.6,1,p)*(1+.02*Math.sin(vt*4)),op:clamp(p*3),r:lerp(-8,0,p)})}
+ {const a=T(12);const p=E(vt,a-.05,a+.25,'cubicIn');tf($('ed'),{x:540,y:1330,s:lerp(2.2,1,p),r:-4,op:clamp(p*3)})}
+ // S3
+ {const a=T(15);const p=E(vt,a-.1,a+.35,'backOut');tf($('p1'),{c:false,s:clamp(p,0,1.2),op:clamp(p*2)})}
+ mask('p2',vt,T(16));mask('p3',vt,T(17));fade('p4',vt,T(19));{const p=E(vt,T(21),T(21)+.4,'backOut');tf($('p5'),{c:false,s:p,op:clamp(p*2)})}
+ // S4 dates (#021 flip)
+ fade('d0',vt,T(22));
+ [['d1',T(23),300,690],['d3',T(26),780,690]].forEach(([id,a,x,y])=>{const p=E(vt,a-.1,a+.5,'cubicOut');$(id).style.transform=`translate(${x}px,${y}px) translate(-50%,-50%) perspective(1000px) rotateX(${(1-p)*-100}deg)`;$(id).style.opacity=clamp(p*3)});
+ pop('d2',vt,T(25),540,690);{const p=E(vt,T(28)-.1,T(28)+.4,'backOut');tf($('d4'),{c:false,s:p,op:clamp(p*2),y:-Math.abs(Math.sin(vt*6))*14*clamp(p)})}
+ fade('d5',vt,T(28));{const p=E(vt,T(30),T(30)+.35,'backOut');tf($('d6'),{c:false,s:clamp(p,0,1.15),op:clamp(p*2)})}
+ // S5 24/24 (#007)
+ {const a=T(31);const p=E(vt,a,a+1.1,'expoOut');$('t1n').textContent=Math.round(24*p);const arc=$('arc');arc.style.strokeDasharray=1;arc.style.strokeDashoffset=1-p;tf($('t1'),{c:false,s:lerp(1.3,1,E(vt,a,a+.4,'cubicOut')),op:E(vt,a,a+.2)})}
+ fade('t2',vt,T(33));{const a=T(35);const p=E(vt,a-.05,a+.22,'cubicIn');tf($('t3'),{x:540,y:1290,s:lerp(2.4,1,p),r:-6,op:clamp(p*3)})}
+ // S6 photo ken burns + words
+ {const a=T(36);const p=E(vt,a,a+.6,'cubicOut');tf($('ph'),{c:false,op:p,y:(1-p)*80,s:.92+.08*p});$('phi').style.transform=`scale(${1.12-seg(vt,a,a+4.5)*.12})`}
+ [['w1',T(37),-1],['w2',T(40),1],['w3',T(42),-1]].forEach(([id,a,d])=>{const p=E(vt,a-.1,a+.35,'backOut');tf($(id),{c:false,x:(1-clamp(p))*1100*d,op:clamp(p*2),r:(1-clamp(p))*d*8})});
+ fade('w4',vt,T(43));
+ // S7 paix
+ {const a=T(49);const p=E(vt,a,a+.7,'cubicOut');tf($('z1'),{c:false,op:p,y:(1-p)*120+Math.sin(vt*3)*10})}fade('z2',vt,T(50));
+ {const a=T(53);const p=E(vt,a-.1,a+.25,'cubicIn');tf($('z3'),{c:false,s:lerp(2,1,p),op:clamp(p*3)});$('z3').style.textShadow=`0 0 ${60*E(vt,a,a+.6)}px rgba(255,199,44,.8)`}
+ // S8 phone
+ fade('n0',vt,T(54));[...$('n1').children].forEach((el,k)=>{const a=T([55,56,58,59][k]);const p=E(vt,a-.08,a+.3,'backOut');el.style.display='inline-block';el.style.transform=`translateY(${(1-clamp(p))*80}px) scale(${clamp(p,0,1.2)})`;el.style.opacity=clamp(p*2);el.style.background=vt>a&&vt<a+.35?'#FFC72C':'#FFF3E0'});
+ fade('n2',vt,T(59)+.3);fade('n3',vt,T(59)+.5);
+ // S9 final
+ {const a=T(60);const p=E(vt,a,a+.5,'backOut');tf($('f1'),{x:540,y:560,s:clamp(p,0,1.1)*(1+.015*Math.sin(vt*4)),op:clamp(p*2)})}
+ fade('f2',vt,T(62));fade('f3',vt,T(66));{const p=E(vt,T(68),T(68)+.4,'backOut');tf($('f4'),{c:false,s:p,op:clamp(p*2)})}fade('f5',vt,T(68)+.5);fade('f6',vt,T(68)+.7);
+}
+window.render=render;
+const img=s=>new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src=s});
+window.ready=Promise.all([document.fonts.load('900 40px Unb'),document.fonts.load('800 40px Mont'),document.fonts.load('700 40px DM'),document.fonts.load('italic 400 40px Fr'),img('assets/logo-dibi.png'),img('assets/partage.jpg')]);
+</script></body></html>

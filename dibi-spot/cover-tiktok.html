@@ -1,0 +1,20 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Dibi · Couverture</title><style>
+@font-face{font-family:Unb;src:url(fonts/unbounded-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Fr;src:url(fonts/fraunces-latin-400-italic.woff2);font-style:italic;font-weight:400}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#170805;color:#FFF3E0;font-family:DM}
+.a{position:absolute}.t{left:0;width:1080px;text-align:center;white-space:nowrap}
+.fire{background:linear-gradient(180deg,#FFE066,#FFB020 35%,#FF6A00 70%,#D7261E);-webkit-background-clip:text;color:transparent}
+.U{font-family:Unb;font-weight:900;letter-spacing:-2px}
+#glow{left:-200px;top:1000px;width:1480px;height:1200px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,106,0,.55),rgba(200,16,46,.25) 55%,rgba(200,16,46,0))}
+</style></head><body><div class="a" id="glow"></div><canvas class="a" id="c" width="1080" height="1920"></canvas>
+<div class="a t U fire" style="top:200px;font-size:120px">TU SENS</div>
+<div class="a t U" style="top:340px;font-size:100px;color:#FFC72C">CETTE ODEUR ?</div>
+<img class="a" src="assets/logo-dibi.png" style="left:120px;top:540px;width:840px">
+<div class="a t U" style="top:1250px;font-size:92px"><span style="color:#FFC72C">22 DÉC</span> → <span style="color:#FFC72C">03 JAN</span></div>
+<div class="a t U" style="top:1390px;font-size:50px">📍 PLACE DU CINQUANTENAIRE</div>
+<div class="a t" style="top:1490px"><span style="display:inline-block;padding:16px 40px;border-radius:60px;background:#FFC72C;color:#2A0C05;font-family:Unb;font-weight:900;font-size:46px">24H/24 · NON-STOP 🔥</span></div>
+<div class="a t" style="top:1840px;font-weight:700;font-size:22px;letter-spacing:9px;color:rgba(255,243,224,.45)">SOGOBA CRÉATIVE · BAMAKO</div>
+<script>const c=document.getElementById('c').getContext('2d');let s=7;const R=()=>(s=(s*16807)%2147483647)/2147483647;
+for(let i=0;i<160;i++){const x=R()*1080,y=R()*1920,r=2+R()*7;c.globalAlpha=.3+R()*.6;const g=c.createRadialGradient(x,y,0,x,y,r*3);g.addColorStop(0,'#FFE7A0');g.addColorStop(.4,'#FF8A1E');g.addColorStop(1,'rgba(255,60,0,0)');c.fillStyle=g;c.beginPath();c.arc(x,y,r*3,0,7);c.fill()}
+window.ready=Promise.all([document.fonts.load('900 40px Unb'),document.fonts.load('700 40px DM'),new Promise(r=>{const i=document.images[0];i.complete?r():i.onload=r})]);</script></body></html>
