@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Explainer Sogoba · Toguna</title>
+<style>
+@font-face{font-family:Unb;src:url(fonts/unbounded-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Fr;src:url(fonts/fraunces-latin-400-italic.woff2);font-style:italic;font-weight:400}
+@font-face{font-family:Fr;src:url(fonts/fraunces-latin-600-normal.woff2);font-weight:600}
+/* ===== Gabarit « Explainer Sogoba » : 4 zones fixes (signature · carte animée · sous-titre · 3 icônes) ===== */
+:root{--bg:#F3EFE8;--card:#FFFDF9;--ink:#191526;--mut:#8B8597;--vi:#6D3BF5;--pk:#FE2C55;--cy:#25C9D0;--gr:linear-gradient(100deg,#25D0D8 0%,#7B4CF6 50%,#FE2C55 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+body{font-family:DM;color:var(--ink)}
+#bg{position:absolute;inset:0;background-image:linear-gradient(rgba(25,21,38,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(25,21,38,.045) 2px,transparent 2px);background-size:90px 90px}
+#mark{position:absolute;left:0;width:1080px;top:84px;text-align:center;font-family:Unb;font-weight:900;font-size:50px;letter-spacing:-1px}
+#mark span{background:var(--gr);-webkit-background-clip:text;color:transparent}
+#ep{position:absolute;left:0;width:1080px;top:158px;text-align:center;font-weight:700;font-size:22px;letter-spacing:7px;color:var(--mut)}
+#card{position:absolute;left:80px;top:230px;width:920px;height:1000px;border-radius:44px;background:var(--card);border:2px solid #E9E3D8;box-shadow:0 30px 80px rgba(60,40,20,.10);overflow:hidden}
+#src{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-weight:500;font-size:19px;color:#A39DAD}
+.sc{position:absolute;inset:0;display:none}
+.a{position:absolute;left:0;top:0;will-change:transform,opacity}
+.cw{width:920px;text-align:center;white-space:nowrap}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:12px 26px;border-radius:40px;background:#F1EDFE;color:var(--vi);font-weight:700;font-size:26px;white-space:nowrap}
+.big{font-family:Fr;font-weight:600;letter-spacing:-3px;line-height:1}
+.it{font-family:Fr;font-style:italic;font-weight:400}
+.node{width:220px;text-align:center}.node .e{width:150px;height:150px;margin:0 auto;border-radius:38px;background:#F6F2EA;display:grid;place-items:center;font-size:84px}.node .l{margin-top:14px;font-weight:700;font-size:28px}
+.stamp{padding:14px 34px;border:6px solid var(--pk);color:var(--pk);border-radius:16px;font-family:Unb;font-weight:900;font-size:44px;white-space:nowrap;background:rgba(255,253,249,.9)}
+.okst{border-color:#1DB46A;color:#1DB46A}
+.stat{display:flex;align-items:center;gap:26px;width:760px;padding:24px 34px;border-radius:28px;background:#F6F2EA}
+.stat .n{font-family:Unb;font-weight:900;font-size:64px;letter-spacing:-2px;min-width:350px}.stat .u{font-weight:700;font-size:30px;line-height:1.2;color:#4A4458}
+/* sous-titre */
+#cap{position:absolute;left:60px;width:960px;top:1300px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;white-space:nowrap}
+#cap .w{display:inline-block;margin:0 .12em;transition:none}
+#cap .hl{font-family:Fr;font-style:italic;font-weight:400;color:#fff;background:var(--gr);padding:0 .22em .06em;border-radius:.18em}
+/* barre d'icônes */
+#tray{position:absolute;left:0;width:1080px;top:1490px;display:flex;justify-content:center;gap:56px}
+.tile{width:200px;text-align:center}.tile .e{width:170px;height:170px;margin:0 auto;border-radius:44px;background:#fff;border:2px solid #ECE6DC;box-shadow:0 14px 34px rgba(60,40,20,.10);display:grid;place-items:center;font-size:84px}.tile .l{margin-top:14px;font-weight:700;font-size:24px;color:#5C5668;white-space:nowrap}
+#sig{position:absolute;left:0;width:1080px;top:1866px;text-align:center;font-weight:700;font-size:20px;letter-spacing:9px;color:rgba(25,21,38,.35)}
+</style></head><body>
+<div id="bg"></div>
+<div id="mark"><span>sogoba</span></div>
+<div id="ep">MARQUES MALIENNES · ÉPISODE 1</div>
+<div id="card">
+ <!-- S1 1989 -->
+ <div class="sc" data-a="0" data-b="5.1">
+  <div class="a cw" id="s1c" style="top:110px"><span class="chip">📍 Pays dogon, Mali</span></div>
+  <div class="a cw big" id="s1y" style="top:200px;font-size:250px;color:var(--ink)">1989</div>
+  <div class="a" id="s1f" style="left:0;top:520px;width:920px;display:flex;justify-content:center;gap:40px">
+   <div class="node"><div class="e">👨🏿</div><div class="l">le père</div></div><div class="node"><div class="e">🧑🏿</div><div class="l">le fils</div></div><div class="node"><div class="e">🌾</div><div class="l">l’engrais</div></div></div>
+ </div>
+ <!-- S2 400 000 -->
+ <div class="sc" data-a="5.1" data-b="10">
+  <div class="a cw it" id="s2t" style="top:150px;font-size:64px;color:var(--mut)">27 ans plus tard…</div>
+  <div class="a cw" id="s2n" style="top:300px;font-family:Unb;font-weight:900;font-size:150px;letter-spacing:-6px">0</div>
+  <div class="a cw" id="s2u" style="top:500px;font-weight:700;font-size:44px">tonnes d’engrais par an</div>
+  <div class="a cw" id="s2s" style="top:600px"><span class="chip" style="background:#FFF0F3;color:var(--pk)">capacité de production · 2016</span></div>
+ </div>
+ <!-- S3 titre -->
+ <div class="sc" data-a="10" data-b="13.7">
+  <div class="a cw" id="s3c" style="top:220px"><span class="chip">L’histoire de</span></div>
+  <div style="position:absolute;left:0;top:320px;width:920px;height:150px;overflow:hidden"><div class="a cw big" id="s3a" style="font-size:100px">Seydou Nantoumé</div></div>
+  <div style="position:absolute;left:0;top:470px;width:920px;height:200px;overflow:hidden"><div class="a cw it" id="s3b" style="font-size:150px;background:var(--gr);-webkit-background-clip:text;color:transparent">& Toguna</div></div>
+ </div>
+ <!-- S4 circuit -->
+ <div class="sc" data-a="13.7" data-b="20">
+  <div class="a cw" id="s4c" style="top:110px"><span class="chip">Au début</span></div>
+  <div class="a" id="s4f" style="left:0;top:250px;width:920px;display:flex;justify-content:center;gap:20px">
+   <div class="node fl"><div class="e">🚢</div><div class="l">importateur</div></div><div class="node fl"><div class="e" style="background:#F1EDFE">🧑🏿</div><div class="l">Seydou</div></div><div class="node fl"><div class="e">👨🏿‍🌾</div><div class="l">paysans</div></div></div>
+  <svg class="a" id="s4ar" width="920" height="600" viewBox="0 0 920 600"><path id="ar1" d="M250 330 L320 330" stroke="#6D3BF5" stroke-width="8" stroke-linecap="round" fill="none" pathLength="1"/><path id="ar2" d="M600 330 L670 330" stroke="#6D3BF5" stroke-width="8" stroke-linecap="round" fill="none" pathLength="1"/></svg>
+  <div class="a" id="s4p" style="left:160px;top:620px;width:600px"><div style="font-weight:700;font-size:28px;color:var(--mut);margin-bottom:14px">il apprend le circuit</div><div style="height:22px;border-radius:11px;background:#EEE8DE;overflow:hidden"><div id="s4bar" style="height:100%;width:0;background:var(--gr)"></div></div></div>
+ </div>
+ <!-- S5 import -->
+ <div class="sc" data-a="20" data-b="24">
+  <div class="a cw" id="s5c" style="top:110px"><span class="chip">Puis il importe lui-même</span></div>
+  <div class="a" id="f_ci" style="font-size:140px">🇨🇮</div><div class="a" id="f_sn" style="font-size:140px">🇸🇳</div><div class="a" id="f_ml" style="font-size:190px">🇲🇱</div>
+  <svg class="a" width="920" height="940" viewBox="0 0 920 940"><path id="ar3" d="M200 620 Q 300 420 400 450" stroke="#FE2C55" stroke-width="8" stroke-dasharray="1" fill="none" pathLength="1"/><path id="ar4" d="M720 620 Q 620 420 520 450" stroke="#FE2C55" stroke-width="8" fill="none" pathLength="1"/></svg>
+ </div>
+ <!-- S6 1994 toguna -->
+ <div class="sc" data-a="24" data-b="33.9">
+  <div class="a cw big" id="s6y" style="top:90px;font-size:170px">1994</div>
+  <div class="a cw" id="s6s" style="top:300px"><span class="stamp" style="border-color:var(--vi);color:var(--vi)">TOGUNA SARL</span></div>
+  <div class="a" id="s6q" style="left:90px;top:430px;width:740px;padding:30px 36px;border-radius:28px;background:#F6F2EA"><div style="font-weight:700;font-size:24px;letter-spacing:5px;color:var(--mut)">« TOGUNA », EN LANGUE DOGON</div><div class="it" style="font-size:46px;line-height:1.2;margin-top:10px">l’abri où les sages jugent les affaires sérieuses</div></div>
+  <svg class="a" id="s6b" width="920" height="940" viewBox="0 0 920 940"><path id="bump" d="M120 860 L200 800 L250 850 L330 770 L380 840 L470 760 L520 830 L610 740 L660 800 L760 720 L800 760" stroke="#FE2C55" stroke-width="9" fill="none" stroke-linejoin="round" stroke-linecap="round" pathLength="1"/></svg>
+  <div class="a" id="s6d" style="left:600px;top:690px;font-weight:700;font-size:28px;color:var(--pk)">débuts difficiles</div>
+ </div>
+ <!-- S7 2006 usine -->
+ <div class="sc" data-a="33.9" data-b="43.6">
+  <div class="a cw big" id="s7y" style="top:90px;font-size:170px">2006</div>
+  <div class="a cw" id="s7i" style="top:290px;font-size:190px">🏭</div>
+  <div class="a" id="s7x"><span class="stamp">PERSONNE N’Y CROIT</span></div>
+  <div class="a cw" id="s7n" style="top:560px;font-family:Fr;font-weight:600;font-size:60px">Toguna <span class="it" style="color:var(--vi)">Agro-Industries</span></div>
+  <div class="a cw" id="s7k" style="top:690px"><span class="chip" style="font-size:34px">💰 Capital : 1,5 milliard FCFA</span></div>
+ </div>
+ <!-- S8 2009 mine -->
+ <div class="sc" data-a="43.6" data-b="49.55">
+  <div class="a cw big" id="s8y" style="top:90px;font-size:170px">2009</div>
+  <div class="a cw" id="s8i" style="top:300px;font-size:170px">⛏️</div>
+  <div class="a cw" id="s8t" style="top:500px;font-family:Fr;font-weight:600;font-size:58px">Mine de phosphate · <span class="it" style="color:var(--vi)">Tilemsi</span></div>
+  <div class="a cw" id="s8k" style="top:640px"><span class="chip" style="background:#E8F8EF;color:#1DB46A;font-size:32px">✓ sa matière première, à lui</span></div>
+ </div>
+ <!-- S9 2016 stats -->
+ <div class="sc" data-a="49.55" data-b="57.2">
+  <div class="a cw" id="s9c" style="top:80px"><span class="chip">📰 2016 · selon Le Pays</span></div>
+  <div class="a stat" id="k1" style="left:80px;top:200px"><div class="n" id="k1n">0</div><div class="u">tonnes<br>par an</div></div>
+  <div class="a stat" id="k2" style="left:80px;top:380px"><div class="n" id="k2n">0</div><div class="u">employés<br>environ</div></div>
+  <div class="a stat" id="k3" style="left:80px;top:560px"><div class="n" id="k3n">0</div><div class="u">pays<br>clients</div></div>
+  <div class="a" id="k3g" style="left:80px;top:750px;width:760px;display:flex;gap:14px;justify-content:center"></div>
+ </div>
+ <!-- S10 leçon -->
+ <div class="sc" data-a="57.2" data-b="65.3">
+  <div class="a cw" id="l0" style="top:90px"><span class="chip" style="background:#FFF0F3;color:var(--pk)">La leçon pour ton business</span></div>
+  <div class="a" id="lst" style="left:80px;top:220px;width:760px"></div>
+  <div class="a" id="lch" style="left:0;top:640px;width:920px;display:flex;justify-content:center;align-items:center;gap:12px;font-weight:700;font-size:30px"></div>
+ </div>
+ <!-- S11 outro -->
+ <div class="sc" data-a="65.3" data-b="99">
+  <div class="a" id="o1" style="width:300px;height:300px;border-radius:50%;padding:10px;background:var(--gr)"><div style="width:100%;height:100%;border-radius:50%;border:8px solid var(--card);background:#ddd url(assets/abel.jpg) center 22%/cover"></div></div>
+  <div class="a cw big" id="o2" style="top:470px;font-size:84px">Abonne-toi</div>
+  <div class="a cw it" id="o3" style="top:580px;font-size:52px;color:var(--vi)">pour l’épisode 2</div>
+  <div class="a cw" id="o4" style="top:700px"><span class="chip" style="background:var(--ink);color:#fff;font-size:34px">@sogobacreative</span></div>
+ </div>
+ <div id="src"></div>
+</div>
+<div id="cap"></div>
+<div id="tray"></div>
+<div id="sig">SOGOBA CRÉATIVE</div>
+<script src="assets/words.js"></script>
+<script>
+// Motion Prompt (MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/): #005 Mask reveal (titres), #007 Count-up (chiffres), #231 Pictogram chart (9 pays)
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const lerp=(a,b,t)=>a+(b-a)*t;const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const EZ={quintOut:x=>1-Math.pow(1-x,5),cubicOut:x=>1-Math.pow(1-x,3),cubicIn:x=>x*x*x,cubicIO:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,backOut:(x,s=1.6)=>1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2),expoOut:x=>x>=1?1:1-Math.pow(2,-10*x)};
+const E=(t,a,b,e='quintOut')=>EZ[e](seg(t,a,b));
+function tf(el,o){const {x=0,y=0,s=1,r=0,c=true,op,bl}=o;el.style.transform=`translate(${x}px,${y}px)${c?' translate(-50%,-50%)':''} rotate(${r}deg) scale(${s})`;if(op!==undefined)el.style.opacity=op;if(bl!==undefined)el.style.filter=`blur(${bl}px)`;}
+const O=0.3;const W=t=>t+O;const END=70;
+/* ---------- sous-titres mot par mot, un mot clé surligné ---------- */
+const HL=new Set(['1989,','dogon','l\'engrais','quatre','Toguna.','importateur,','revendre.','circuit.','lui-même,','Sénégal.','1994,','sages','faciles.','2006,','usine','Personne','même','milliard','2009,','Tilemsi.','autres.','2016,','Pays','employés,','neuf','business','petit,','marché…','chaîne.','fabricant.','Abonne-toi']);
+const PH=[];let curP=[];WORDS.forEach((w,i)=>{curP.push(i);if(/[.,…?!]$/.test(w.t)||curP.length>=5){PH.push(curP);curP=[]}});if(curP.length)PH.push(curP);
+let lastPh=-1;
+function captions(t){const vt=t-O;let pi=-1;PH.forEach((p,i)=>{if(vt>=WORDS[p[0]].s-.05)pi=i});
+ const cap=$('cap');if(pi<0){cap.innerHTML='';return}const p=PH[pi];
+ if(pi!==lastPh){cap.innerHTML=p.map(i=>{const w=WORDS[i].t.replace(/[,]$/,'');return `<span class="w${HL.has(WORDS[i].t)?' hl':''}">${w}</span>`}).join('');lastPh=pi}
+ const end=WORDS[p[p.length-1]].e;const fade=pi<PH.length-1?1:1-seg(vt,end+.6,end+1);
+ [...cap.children].forEach((el,k)=>{const w=WORDS[p[k]];const on=E(vt,w.s-.06,w.s+.12,'cubicOut');el.style.opacity=on*fade;el.style.transform=`translateY(${(1-on)*18}px)`});}
+/* ---------- barre des 3 icônes (résumé du chapitre) ---------- */
+const TRAY=[[0,[['🌾','l’engrais'],['🧑🏿','1989'],['🏭','400 000 t']]],[13.7,[['🚢','importateur'],['🛒','revendre'],['🌍','CI · Sénégal']]],[24,[['🛖','Toguna'],['🧓🏿','les sages'],['📉','débuts durs']]],
+ [33.9,[['🏭','usine 2006'],['❌','personne n’y croit'],['💰','1,5 milliard']]],[43.6,[['⛏️','Tilemsi'],['🪨','phosphate'],['🔓','autonomie']]],[49.55,[['⚖️','400 000 t'],['👷🏿','~500'],['🌍','9 pays']]],[57.2,[['🛒','revendeur'],['🚢','importateur'],['🏭','fabricant']]]];
+let lastTr=-1;
+function tray(t){const vt=t-O;let ci=0;TRAY.forEach(([s],i)=>{if(vt>=s)ci=i});
+ if(ci!==lastTr){$('tray').innerHTML=TRAY[ci][1].map(([e,l])=>`<div class="tile"><div class="e">${e}</div><div class="l">${l}</div></div>`).join('');lastTr=ci}
+ const st=TRAY[ci][0];[...$('tray').children].forEach((el,k)=>{const p=E(vt,st+.1+k*.12,st+.5+k*.12,'backOut');el.style.transform=`translateY(${(1-clamp(p))*60}px) scale(${.85+.15*p})`;el.style.opacity=clamp(p*2)});
+ $('tray').style.opacity=1-seg(vt,65.1,65.4);}
+const SRC=[[0,'Sources : Le Pays / Maliweb (26 mai 2016) · L’Alternance / Bamada.net'],[49.55,'Source : Le Pays / Maliweb, 26 mai 2016'],[65.3,'']];
+/* ---------- scènes de la carte ---------- */
+const scenes=[...document.querySelectorAll('#card .sc')].map(el=>({el,a:+el.dataset.a,b:+el.dataset.b}));
+$('k3g').innerHTML=Array.from({length:9},()=>'<div class="pg" style="width:66px;height:66px;border-radius:16px;background:#E5DFF8"></div>').join('');
+const LS=['Commence petit','Maîtrise ton marché','Remonte la chaîne'];
+$('lst').innerHTML=LS.map((s,i)=>`<div class="lsi" style="display:flex;align-items:center;gap:22px;padding:22px 30px;margin-bottom:18px;border-radius:24px;background:#F6F2EA;font-family:Fr;font-weight:600;font-size:48px"><span style="width:60px;height:60px;border-radius:50%;background:var(--gr);color:#fff;font-family:Unb;font-size:28px;display:grid;place-items:center;flex:none">${i+1}</span>${s}</div>`).join('');
+$('lch').innerHTML=['🛒 revendeur','→','🚢 importateur','→','🏭 fabricant'].map(s=>`<span class="lc" style="${s==='→'?'color:var(--mut)':'padding:12px 20px;border-radius:30px;background:#F1EDFE;color:var(--vi)'}">${s}</span>`).join('');
+const fmt=n=>Math.round(n).toLocaleString('fr-FR').replace(/ | /g,' ');
+function countUp(el,t,a,v,pre=''){const p=E(t,a,a+1.1,'expoOut');el.textContent=pre+fmt(v*p)} // #007 Count-up : course rapide puis verrouillage
+function mask(el,t,a,d=170){el.style.transform=`translateY(${(1-E(t,a,a+.65))*d}px)`} // #005 Mask reveal (quintic ease-out, 0.65 s)
+function render(t){
+ const vt=t-O;captions(t);tray(t);
+ let s0=SRC[0][1];SRC.forEach(([s,v])=>{if(vt>=s)s0=v});$('src').textContent=s0;
+ scenes.forEach(({el,a,b})=>{const on=vt>=a-.05&&vt<b+.25;el.style.display=on?'block':'none';if(!on)return;
+  const i=E(vt,a-.05,a+.35,'cubicOut'),o=seg(vt,b-.05,b+.25);el.style.opacity=i*(1-o);el.style.filter=`blur(${(1-i)*10+o*12}px)`;el.style.transform=`scale(${.97+.03*i+o*.03})`});
+ // S1
+ tf($('s1c'),{c:false,op:E(vt,0,.4)});tf($('s1y'),{c:false,s:lerp(1.25,1,E(vt,.2,.8,'cubicOut')),op:E(vt,.2,.5)});
+ [...$('s1f').children].forEach((n,k)=>{const p=E(vt,[2.1,4.2,3.5][k],[2.1,4.2,3.5][k]+.4,'backOut');n.style.transform=`scale(${p})`;n.style.opacity=clamp(p*2)});
+ // S2
+ tf($('s2t'),{c:false,op:E(vt,5.2,5.6)});countUp($('s2n'),vt,8.0,400000);tf($('s2u'),{c:false,op:E(vt,8.8,9.2)});tf($('s2s'),{c:false,op:E(vt,9.2,9.6)});
+ // S3
+ tf($('s3c'),{c:false,op:E(vt,10,10.3)});mask($('s3a'),vt,11.0,160);mask($('s3b'),vt,12.4,-200);
+ // S4
+ tf($('s4c'),{c:false,op:E(vt,13.8,14.1)});[...$('s4f').children].forEach((n,k)=>{const p=E(vt,[15.4,14.4,16.6][k],[15.4,14.4,16.6][k]+.4,'backOut');n.style.transform=`scale(${p})`;n.style.opacity=clamp(p*2)});
+ [$('ar1'),$('ar2')].forEach((p,k)=>{p.style.strokeDasharray=1;p.style.strokeDashoffset=1-E(vt,[15.6,16.6][k],[16.0,17.0][k])});
+ tf($('s4p'),{c:false,op:E(vt,18.6,18.9)});$('s4bar').style.width=(E(vt,18.7,19.9,'cubicIO')*100)+'%';
+ // S5
+ tf($('s5c'),{c:false,op:E(vt,20,20.3)});const f=(id,x,y,a)=>{const p=E(vt,a,a+.4,'backOut');tf($(id),{x,y,s:p,op:clamp(p*2)})};
+ f('f_ml',460,420,20.3);f('f_ci',190,700,21.9);f('f_sn',730,700,22.96);[['ar3',22.1],['ar4',23.1]].forEach(([id,a])=>{const p=$(id);p.style.strokeDasharray=1;p.style.strokeDashoffset=1-E(vt,a,a+.6)});
+ // S6
+ tf($('s6y'),{c:false,s:lerp(1.2,1,E(vt,24.1,24.6,'cubicOut')),op:E(vt,24.1,24.4)});const sp=E(vt,26.3,26.55,'backOut');tf($('s6s'),{c:false,s:lerp(1.8,1,clamp(sp)),op:clamp(sp*2)});
+ const q=E(vt,27.3,27.8,'cubicOut');tf($('s6q'),{c:false,op:q,y:(1-q)*40});const bp=$('bump');bp.style.strokeDasharray=1;bp.style.strokeDashoffset=1-E(vt,32.1,33.4,'cubicIO');tf($('s6d'),{c:false,op:E(vt,32.6,33)});
+ // S7
+ tf($('s7y'),{c:false,s:lerp(1.2,1,E(vt,34,34.5,'cubicOut')),op:E(vt,34,34.3)});const ip=E(vt,35.8,36.2,'backOut');tf($('s7i'),{c:false,s:ip,op:clamp(ip*2)});
+ const xp=E(vt,37.28,37.5,'backOut'),xo=E(vt,38.6,38.9,'cubicIn');tf($('s7x'),{x:460,y:430,s:lerp(1.9,1,clamp(xp))*(1-xo*.3),r:-8,op:clamp(xp*2)*(1-xo)});
+ const np=E(vt,39.9,40.4,'cubicOut');tf($('s7n'),{c:false,op:np,y:(1-np)*30});const kp=E(vt,41.6,42,'backOut');tf($('s7k'),{c:false,s:kp,op:clamp(kp*2)});
+ // S8
+ tf($('s8y'),{c:false,s:lerp(1.2,1,E(vt,43.7,44.2,'cubicOut')),op:E(vt,43.7,44)});const mp=E(vt,45.2,45.6,'backOut');tf($('s8i'),{c:false,s:mp,op:clamp(mp*2),r:Math.sin(vt*5)*4});
+ const tp=E(vt,45.5,46,'cubicOut');tf($('s8t'),{c:false,op:tp,y:(1-tp)*30});const ck=E(vt,47.2,47.6,'backOut');tf($('s8k'),{c:false,s:ck,op:clamp(ck*2)});
+ // S9 (#007 + #231)
+ tf($('s9c'),{c:false,op:E(vt,49.7,50)});[['k1',52.1,400000,''],['k2',53.6,500,'~'],['k3',56.0,9,'']].forEach(([id,a,v,pre],k)=>{const p=E(vt,a-.15,a+.25,'backOut');tf($(id),{c:false,x:80+(1-clamp(p))*-900,y:200+k*180});$(id).style.transform=`translateX(${(1-clamp(p))*-900}px)`;countUp($(id+'n'),vt,a,v,pre)});
+ [...document.querySelectorAll('.pg')].forEach((g,k)=>{const p=E(vt,56.1+k*.08,56.35+k*.08,'backOut');g.style.transform=`scale(${p})`;g.style.background=vt>56.1+k*.08?'#7B4CF6':'#E5DFF8'});
+ // S10
+ tf($('l0'),{c:false,op:E(vt,57.3,57.6)});[...document.querySelectorAll('.lsi')].forEach((el,k)=>{const a=[58.8,59.8,61.1][k];const p=E(vt,a,a+.4,'backOut');el.style.transform=`translateX(${(1-clamp(p))*-700}px)`;el.style.opacity=clamp(p*2)});
+ [...document.querySelectorAll('.lc')].forEach((el,k)=>{const a=[62.6,63.2,63.5,64.3,64.55][k];const p=E(vt,a,a+.35,'backOut');el.style.transform=`scale(${p})`;el.style.opacity=clamp(p*2)});
+ // S11
+ const op=E(vt,65.4,65.9,'backOut');tf($('o1'),{x:460,y:250,s:op});const o2=E(vt,65.5,66,'cubicOut');tf($('o2'),{c:false,op:o2,y:(1-o2)*30});tf($('o3'),{c:false,op:E(vt,66.4,66.8)});
+ const o4=E(vt,67.2,67.6,'backOut');tf($('o4'),{c:false,s:o4,op:clamp(o4*2)});
+}
+window.render=render;
+window.ready=Promise.all([document.fonts.load('900 40px Unb'),document.fonts.load('700 40px DM'),document.fonts.load('500 40px DM'),document.fonts.load('italic 400 40px Fr'),document.fonts.load('600 40px Fr'),new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src='assets/abel.jpg'})]);
+</script></body></html>
