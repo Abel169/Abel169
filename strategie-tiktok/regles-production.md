@@ -2,6 +2,11 @@
 
 Règles fixées le 28 novembre 2026, à appliquer pour chaque vidéo.
 
+## 0. Ligne éditoriale (29 nov.)
+- **La priorité, ce sont les vidéos motion design éducatives** : la série « Marques maliennes » (histoires de marques), les conseils et les tutos.
+- **Les spots publicitaires se font uniquement sur commande payante** d'un client. On ne fait plus de spots gratuits de démarchage.
+- **Chaque vidéo terminée est livrée avec** sa **couverture TikTok** (1080×1920, PNG) et sa **description TikTok** (texte, hashtags, heure de publication).
+
 ## 1. Ressources gratuites uniquement (mise à jour du 28 nov.)
 - **ElevenLabs reste utilisé, en plan gratuit** : **la voix off** est choisie selon le sujet. Pas toujours Tony : David pour les conseils dynamiques, Bakumba pour les histoires de marques, Marco 13 pour les tutos, Dahlia ou Clara pour une voix féminine. Ne pas dépasser le quota gratuit (environ 10 000 crédits par mois).
 - **Les effets sonores et la musique : Abel s'en occupe** au montage ou sur TikTok. Livrer la vidéo avec **la voix seule**, bien calée, sans effets ni musique.
@@ -18,12 +23,12 @@ Règles fixées le 28 novembre 2026, à appliquer pour chaque vidéo.
 - Des réponses courtes et utiles.
 
 ## 3. « Donne-moi le programme »
-Quand Abel demande le programme du jour, livrer directement **une vidéo prête à publier** :
-1. un sujet utile pour les commerçants et entrepreneurs maliens ;
+Quand Abel demande le programme du jour, livrer directement **une vidéo éducative prête à publier** :
+1. un sujet utile pour les commerçants et entrepreneurs maliens (histoire de marque, conseil ou tuto) ;
 2. le style qui convient au sujet (voir ci-dessous), jamais le même deux fois de suite ;
 3. **une accroche dans la première seconde qui arrête le scroll** : un mouvement inattendu, une question choc, un chiffre ou une contradiction ;
 4. la voix off ElevenLabs adaptée, calée mot par mot grâce à la transcription gratuite ;
-5. la description TikTok, les hashtags et l'heure de publication.
+5. la couverture TikTok, la description, les hashtags et l'heure de publication.
 
 ## 4. Références Prompt Motion
 Avant chaque vidéo motion design, consulter `references-motion/index-prompt-motion.json`. Choisir 2 ou 3 références du bon style, analyser leurs techniques et les adapter, **sans copier**. Voir `references-motion/README.md`.

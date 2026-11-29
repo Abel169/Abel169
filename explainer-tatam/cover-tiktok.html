@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Tatam · Couverture</title>
+<style>
+@font-face{font-family:Unb;src:url(fonts/unbounded-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Fr;src:url(fonts/fraunces-latin-400-italic.woff2);font-style:italic;font-weight:400}
+@font-face{font-family:Fr;src:url(fonts/fraunces-latin-600-normal.woff2);font-weight:600}
+:root{--bg:#F3EFE8;--ink:#191526;--mut:#8B8597;--vi:#6D3BF5;--gr:linear-gradient(100deg,#25D0D8 0%,#7B4CF6 50%,#FE2C55 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:DM;color:var(--ink)}
+#bg{position:absolute;inset:0;background-image:linear-gradient(rgba(25,21,38,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(25,21,38,.045) 2px,transparent 2px);background-size:90px 90px}
+.a{position:absolute}.t{left:0;width:1080px;text-align:center;white-space:nowrap}
+.g{background:var(--gr);-webkit-background-clip:text;color:transparent}
+.hl{font-family:Fr;font-style:italic;font-weight:400;color:#fff;background:var(--gr);padding:0 .22em .06em;border-radius:.18em}
+#card{left:80px;top:560px;width:920px;height:760px;border-radius:44px;background:#FFFDF9;border:2px solid #E9E3D8;box-shadow:0 30px 80px rgba(60,40,20,.10)}
+.st{width:250px;text-align:center}.st .n{font-family:Unb;font-weight:900;font-size:58px;letter-spacing:-2px}.st .l{font-weight:700;font-size:24px;color:#5C5668;margin-top:6px;line-height:1.2}
+</style></head><body><div id="bg"></div>
+<div class="a t" style="top:84px;font-family:Unb;font-weight:900;font-size:50px;letter-spacing:-1px"><span class="g">sogoba</span></div>
+<div class="a t" style="top:170px"><span style="display:inline-block;padding:12px 30px;border-radius:40px;background:#F1EDFE;color:var(--vi);font-weight:700;font-size:28px;letter-spacing:3px">MARQUES MALIENNES · ÉPISODE 2</span></div>
+<div class="a t" style="top:280px;font-weight:700;font-size:62px">Des céréales faites <span class="hl">à la main</span>…</div>
+<div class="a t" style="top:380px;font-weight:700;font-size:62px">…exportées jusqu’en <span class="hl">France</span></div>
+<div class="a" id="card"></div>
+<svg class="a" style="left:80px;top:590px" width="920" height="400" viewBox="0 0 920 400" id="ill"></svg>
+<div class="a t" style="top:1000px;font-family:Fr;font-weight:600;font-size:120px;letter-spacing:-4px;line-height:1">Les Céréales</div>
+<div class="a t" style="top:1120px;font-family:Fr;font-style:italic;font-size:150px;line-height:1"><span class="g" style="padding:0 20px">de Tatam</span></div>
+<div class="a t" style="top:1380px;font-weight:700;font-size:40px;color:#4A4458">L’histoire d’une mère et de sa fille</div>
+<div class="a" style="left:0;width:1080px;top:1470px;display:flex;justify-content:center;gap:30px">
+ <div class="st"><div class="n g">1992</div><div class="l">tout commence<br>à Bamako</div></div>
+ <div class="st"><div class="n g">1 000+</div><div class="l">producteurs<br>partenaires</div></div>
+ <div class="st"><div class="n g">4 prix</div><div class="l">de la qualité<br>malienne</div></div>
+</div>
+<div class="a t" style="top:1866px;font-weight:700;font-size:20px;letter-spacing:9px;color:rgba(25,21,38,.35)">SOGOBA CRÉATIVE · BAMAKO</div>
+<script>
+const NS='http://www.w3.org/2000/svg',s=document.getElementById('ill');
+function e(t,a){const n=document.createElementNS(NS,t);for(const k in a)n.setAttribute(k,a[k]);s.appendChild(n);return n}
+// épis de mil stylisés (gauche) -> flèche -> sachet (droite)
+for(const [x,h,c] of [[120,300,'#25C9D0'],[190,340,'#7B4CF6'],[260,290,'#FE2C55']]){
+ e('path',{d:`M${x} 380 Q${x+10} ${380-h/2} ${x} ${380-h}`,stroke:'#C9B98F',fill:'none','stroke-width':8,'stroke-linecap':'round'});
+ for(let i=0;i<9;i++){const y=380-h+18+i*16;e('ellipse',{cx:x-14,cy:y,rx:16,ry:9,fill:c,transform:`rotate(-30 ${x-14} ${y})`});e('ellipse',{cx:x+14,cy:y,rx:16,ry:9,fill:c,transform:`rotate(30 ${x+14} ${y})`})}}
+e('path',{d:'M360 230 H520',stroke:'#191526','stroke-width':14,'stroke-linecap':'round'});
+e('path',{d:'M495 195 L545 230 L495 265',stroke:'#191526','stroke-width':14,fill:'none','stroke-linecap':'round','stroke-linejoin':'round'});
+const gd=e('defs',{});gd.innerHTML='<linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#25D0D8"/><stop offset=".5" stop-color="#7B4CF6"/><stop offset="1" stop-color="#FE2C55"/></linearGradient>';
+e('path',{d:'M620 110 L800 110 L820 380 L600 380 Z',fill:'url(#gg)'});
+e('path',{d:'M620 110 L640 70 L780 70 L800 110',fill:'#191526'});
+e('rect',{x:640,y:200,width:140,height:110,rx:18,fill:'#FFFDF9'});
+const tx=e('text',{x:710,y:248,'text-anchor':'middle','font-family':'Unb','font-size':26,fill:'#191526'});tx.textContent='FONIO';
+const t2=e('text',{x:710,y:285,'text-anchor':'middle','font-family':'DM','font-weight':700,'font-size':20,fill:'#8B8597'});t2.textContent='Made in Mali';
+window.ready=document.fonts.ready;
+</script></body></html>
