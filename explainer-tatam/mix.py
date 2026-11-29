@@ -12,11 +12,11 @@ def put(n,tp,g):
     a=S[n]; i=int((tp-PK[n])*SR)
     if i<0: a=a[-i:]; i=0
     a=a[:N-i]; fx[i:i+len(a)]+=a*g
-for t in [5.05, 9.05, 11.76, 19.51, 25.03, 29.55, 33.87, 39.34, 46.7, 52.65]: put('whoosh',t-.15+O,.45)
-for t in [11.76, 19.51, 29.55, 39.34, 46.7]:
+for t in [6.0, 10.2, 12.92, 20.8, 26.8, 31.76, 36.29, 41.04, 48.22, 53.2]: put('whoosh',t-.15+O,.45)
+for t in [12.92, 20.8, 31.76, 41.04, 48.22]:
     for k in range(3): put('click',t+O+.15+k*.12,.3)
 pass
-put('logo',52.65+.3+O,.6)
+put('logo',53.2+.3+O,.6)
 sr,v=wavfile.read(sys.argv[1]); v=v.astype(float)/32768
 if v.ndim==1: v=np.stack([v,v],1)
 v=v[:N]; v=np.pad(v,((0,N-len(v)),(0,0)))
