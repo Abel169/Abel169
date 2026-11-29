@@ -44,3 +44,9 @@ Pour **chaque scène**, chercher le mouvement adapté dans **Motion Prompt** (`n
 - Les images de clients et de personnes restent hors de GitHub sans leur accord.
 - Aucune dépense publicitaire TikTok sans validation explicite d'Abel.
 - La signature SOGOBA CRÉATIVE apparaît sur chaque vidéo. Le lieu de publication est Bamako.
+
+## 7. Histoires de marques maliennes (règles du 29 nov.)
+- **57 secondes maximum** pour la voix off. Le script fait environ 750 à 800 caractères.
+- **La voix :** ElevenLabs, avec Bakumba, la voix de la série. Kokoro est écarté pour ces vidéos, sa prononciation du français n'étant pas satisfaisante.
+- **Une analyse approfondie des informations fournies :** recouper les sources, signaler les contradictions, écarter ce qui n'est pas une source (une réponse de ChatGPT, par exemple), dater les chiffres, puis faire la fiche des faits avant le script.
+- Gabarit **Explainer Sogoba** (voir explainer-toguna/ et explainer-tatam/).
