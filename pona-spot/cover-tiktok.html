@@ -1,0 +1,28 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Pona · Couverture</title><style>
+@font-face{font-family:Unb;src:url(fonts/unbounded-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#0A1F5C;color:#fff;font-family:DM}
+.a{position:absolute}.t{left:0;width:1080px;text-align:center;white-space:nowrap}
+</style></head><body>
+<div class="a t" style="top:220px;font-family:Mont;font-weight:800;font-size:74px">Vous construisez à</div>
+<div class="a t" style="top:320px;font-family:Unb;font-weight:900;font-size:130px;color:#FFC72C">BAMAKO ?</div>
+<svg class="a" style="left:0;top:520px" width="1080" height="760" viewBox="0 520 1080 760" id="s"></svg>
+<div class="a t" style="top:1290px;font-family:Mont;font-weight:800;font-size:58px">Tout au <span style="background:#FFC72C;color:#0A1F5C;padding:0 18px;border-radius:14px">même endroit</span></div>
+<div class="a t" style="top:1420px;font-family:Unb;font-weight:900;font-size:76px;color:#ED6334">PONA DISTRIBUTION</div>
+<div class="a t" style="top:1540px;font-family:Mont;font-weight:800;font-size:36px;color:#ddd">Ciment · Sable · Gravier · Parpaings · Pavés</div>
+<div class="a t" style="top:1840px;font-weight:700;font-size:22px;letter-spacing:9px;color:rgba(255,255,255,.5)">SOGOBA CRÉATIVE · BAMAKO</div>
+<script>
+const NS='http://www.w3.org/2000/svg',s=document.getElementById('s');function sv(p,t,a){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+const IW=46,IH=26,IZ=40,G=['#E4E3DE','#BDBCB6','#9D9C97'];
+function cube(ox,oy,i,j,k){const x=ox+(i-j)*IW,y=oy+(i+j)*IH-k*IZ;const g=sv(s,'g',{stroke:'#8A8984','stroke-width':1.5});
+ sv(g,'polygon',{points:`${x},${y-IZ} ${x+IW},${y+IH-IZ} ${x},${y+2*IH-IZ} ${x-IW},${y+IH-IZ}`,fill:G[0]});sv(g,'polygon',{points:`${x-IW},${y+IH-IZ} ${x},${y+2*IH-IZ} ${x},${y+2*IH} ${x-IW},${y+IH}`,fill:G[1]});sv(g,'polygon',{points:`${x+IW},${y+IH-IZ} ${x},${y+2*IH-IZ} ${x},${y+2*IH} ${x+IW},${y+IH}`,fill:G[2]})}
+sv(s,'polygon',{points:'540,760 1000,1020 540,1280 80,1020',fill:'#163380'});
+sv(s,'path',{d:'M500 980 Q 650 720 800 980 Q 650 1040 500 980z',fill:'#E3B672'});sv(s,'path',{d:'M650 850 Q 740 920 800 980 Q 710 1020 650 1010z',fill:'#C99650'});
+sv(s,'path',{d:'M300 1110 Q 430 880 560 1110 Q 430 1170 300 1110z',fill:'#A9ADB5'});
+sv(s,'path',{d:'M260 900 q50 -18 100 0 l14 150 q-64 22 -128 0 z',fill:'#F3A287'});sv(s,'path',{d:'M260 900 q50 -18 100 0 l4 40 q-54 14 -108 0z',fill:'#1E5BC6'});
+for(let k=0;k<3;k++)for(let i=0;i<3;i++)for(let j=0;j<2;j++)cube(720,1020,i,j,k);
+const P=(cx,cy,R)=>{const A=k=>-Math.PI/2+k*Math.PI/3,pt=(a,r)=>[cx+r*Math.cos(a),cy+r*Math.sin(a)],p=[0,1,2,3,4,5].map(k=>pt(A(k),R));const f=(a,c)=>sv(s,'polygon',{points:a.map(q=>q.join(',')).join(' '),fill:c});
+ f([p[5],p[0],p[1],[cx,cy]],'#F3A287');f([p[3],p[4],p[5],[cx,cy]],'#F8D1C2');f([p[1],p[2],p[3],[cx,cy]],'#F3835E');f([0,1,2,3,4,5].map(k=>pt(A(k),R*.3)),'#ED6334')};P(880,640,90);
+window.ready=Promise.all([document.fonts.load('900 40px Unb'),document.fonts.load('800 40px Mont')]);
+</script></body></html>

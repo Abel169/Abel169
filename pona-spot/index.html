@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Spot · Pona Distribution</title>
+<style>
+@font-face{font-family:Unb;src:url(fonts/unbounded-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-500-normal.woff2);font-weight:500}
+:root{--navy:#0A1F5C;--navy2:#06133D;--y:#FFC72C;--o:#ED6334;--o2:#F3835E;--o3:#F3A287;--o4:#F8D1C2;--cream:#FFF3E4;--ink:#14161F;--wa:#22C55E}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy);font-family:DM;color:#fff}
+.a{position:absolute;left:0;top:0;will-change:transform,opacity}
+.cw{width:1080px;text-align:center;white-space:nowrap}
+.sc{position:absolute;inset:0;display:none;overflow:hidden}
+.M{font-family:Mont;font-weight:800;letter-spacing:-1px}.U{font-family:Unb;font-weight:900;letter-spacing:-2px}
+.chip{display:inline-flex;align-items:center;gap:14px;padding:16px 34px;border-radius:60px;background:var(--y);color:var(--navy);font-family:Mont;font-weight:800;font-size:40px}
+.stamp{display:inline-block;padding:16px 46px;border:10px solid var(--y);color:var(--y);border-radius:22px;font-family:Unb;font-weight:900;font-size:110px;background:rgba(6,19,61,.8)}
+.lab{display:inline-block;padding:10px 24px;border-radius:16px;background:#fff;color:var(--navy);font-family:Mont;font-weight:800;font-size:36px;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.tile{width:400px;height:400px;border-radius:30px;background:#333 center/cover;border:8px solid #fff;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.bub{max-width:640px;padding:24px 30px;border-radius:28px;font-weight:500;font-size:34px;line-height:1.3;color:#111;white-space:normal}
+.me{background:#D9FDD3;border-top-right-radius:6px;margin-left:auto}.them{background:#fff;border-top-left-radius:6px}
+.ic{display:flex;flex-direction:column;align-items:center;gap:14px}.ic .c{width:170px;height:170px;border-radius:44px;background:#fff;display:grid;place-items:center;box-shadow:0 20px 40px rgba(0,0,0,.3)}.ic .t{font-family:Mont;font-weight:800;font-size:34px}
+.dg{display:inline-block;margin:0 8px;padding:10px 18px;border-radius:22px;background:#fff;color:var(--navy)}
+#sig{position:absolute;left:0;width:1080px;top:1840px;text-align:center;font-family:DM;font-weight:700;font-size:22px;letter-spacing:9px;z-index:50}
+#wipe{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:40;pointer-events:none}
+</style></head><body>
+<!-- S1 hook : un mur qui se monte -->
+<div class="sc" id="s1" style="background:var(--cream);color:var(--ink)">
+ <div class="a cw M" id="h1" style="top:250px;font-size:76px;color:var(--o)">Propriétaire ou maçon,</div>
+ <div class="a cw M" id="h2" style="top:360px;font-size:66px">vous construisez à</div>
+ <div class="a cw U" id="h3" style="top:450px;font-size:124px;color:var(--navy)">BAMAKO ?</div>
+ <svg class="a" id="wall" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+</div>
+<!-- S2 arrêtez de courir -->
+<div class="sc" id="s2">
+ <div class="a cw M" id="r1" style="top:260px;font-size:72px">Un vendeur ici…</div>
+ <div class="a cw M" id="r1b" style="top:350px;font-size:72px;color:var(--y)">un autre là-bas…</div>
+ <svg class="a" id="run" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+ <div class="a" id="r2"><span class="stamp">STOP !</span></div>
+</div>
+<!-- S3 logo -->
+<div class="sc" id="s3" style="background:var(--cream);color:var(--ink)">
+ <svg class="a" id="hex" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+ <div class="a cw U" id="l1" style="top:1000px;font-size:118px;color:var(--o)">PONA</div>
+ <div class="a cw U" id="l2" style="top:1125px;font-size:74px;color:var(--o);letter-spacing:2px">DISTRIBUTION</div>
+ <div class="a cw" id="l3" style="top:1300px"><span class="chip" style="background:var(--navy);color:#fff">📍 Tout au même endroit</span></div>
+</div>
+<!-- S4 matériaux isométriques -->
+<div class="sc" id="s4">
+ <div class="a cw M" id="m0" style="top:250px;font-size:64px">Tout pour <span style="color:var(--y)">la construction</span></div>
+ <svg class="a" id="iso" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+ <div class="a" id="t1"><span class="lab">Ciment</span></div><div class="a" id="t2"><span class="lab">Sable</span></div><div class="a" id="t3"><span class="lab">Gravier</span></div><div class="a" id="t4"><span class="lab">Parpaings</span></div>
+</div>
+<!-- S5 pavés -->
+<div class="sc" id="s5" style="background:var(--navy2)">
+ <div class="a cw M" id="p0" style="top:200px;font-size:52px">Pavés <span style="color:var(--y)">autobloquants</span> &amp; <span style="color:var(--o3)">décoratifs</span></div>
+ <div class="a tile" id="pa" style="background-image:url(assets/pave-couleurs.jpg)"></div>
+ <div class="a tile" id="pb" style="background-image:url(assets/pave-rosace.jpg)"></div>
+ <div class="a tile" id="pc" style="background-image:url(assets/pave-vague-blanc.jpg)"></div>
+ <div class="a tile" id="pd" style="background-image:url(assets/pave-vague-gris.jpg)"></div>
+ <div class="a" id="pi" style="left:0;width:1080px;top:1250px;display:flex;justify-content:center;gap:80px">
+  <div class="ic"><div class="c"><svg width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#0A1F5C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="18" rx="1"/><path d="M8 3h8M8 21h8M9 8h6M9 16h6"/><circle cx="12" cy="12" r="1.5" fill="#ED6334" stroke="none"/></svg></div><div class="t">Poteaux décoratifs</div></div>
+  <div class="ic"><div class="c"><svg width="120" height="120" viewBox="0 0 64 64" fill="none" stroke="#0A1F5C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24h34l-6 14H16z" fill="#ED6334"/><path d="M40 24l12-10M16 38l-4 10M34 38l6 10"/><circle cx="22" cy="50" r="6" fill="#fff"/></svg></div><div class="t">Outillage</div></div>
+ </div>
+</div>
+<!-- S6 WhatsApp -->
+<div class="sc" id="s6" style="background:linear-gradient(180deg,#0A1F5C,#06133D)">
+ <div class="a cw M" id="w0" style="top:200px;font-size:60px">Envoyez votre liste sur <span style="color:var(--wa)">WhatsApp</span></div>
+ <div class="a" id="ph" style="left:190px;top:330px;width:700px;height:1250px;border-radius:70px;background:#111;padding:22px;box-shadow:0 50px 100px rgba(0,0,0,.5)">
+  <div style="width:100%;height:100%;border-radius:52px;overflow:hidden;background:#EFE7DD;position:relative">
+   <div style="height:150px;background:#075E54;display:flex;align-items:center;gap:20px;padding:40px 30px 0;color:#fff"><div style="width:76px;height:76px;border-radius:50%;background:#fff;display:grid;place-items:center"><svg width="54" height="54" viewBox="0 0 100 100"><polygon points="50,6 90,28 90,72 50,94 10,72 10,28" fill="#F3A287"/><polygon points="50,6 90,28 50,50 10,28" fill="#F3A287"/><polygon points="10,28 50,50 50,94 10,72" fill="#F8D1C2"/><polygon points="90,28 90,72 50,94 50,50" fill="#F3835E"/><polygon points="50,36 62,43 62,57 50,64 38,57 38,43" fill="#ED6334"/></svg></div><div><div style="font-weight:700;font-size:34px">Pona Distribution</div><div style="font-size:24px;opacity:.8">en ligne</div></div></div>
+   <div id="chat" style="position:absolute;left:24px;right:24px;top:190px;display:flex;flex-direction:column;gap:22px">
+    <div class="bub me" id="b1">📐 Bonjour ! Ma cour fait <b>8 m × 6 m</b>, il me faut des pavés.</div>
+    <div class="bub me" id="b2">📝 Et pour le chantier : ciment, sable, gravier, parpaings…</div>
+    <div class="bub them" id="bt" style="width:130px;font-size:40px;letter-spacing:6px;color:#888">•••</div>
+    <div class="bub them" id="b3">Bien reçu ✅ On s’occupe du reste !</div>
+   </div>
+  </div>
+ </div>
+ <div class="a cw" id="w1" style="top:1620px;font-family:DM;font-weight:500;font-size:28px;color:rgba(255,255,255,.6)">Exemple de conversation</div>
+</div>
+<!-- S7 numéro -->
+<div class="sc" id="s7" style="background:var(--y);color:var(--navy)">
+ <div class="a cw" id="n0" style="top:420px"><span class="chip" style="background:var(--wa);color:#fff;font-size:52px;padding:22px 46px"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>WhatsApp</span></div>
+ <div class="a cw U" id="n1" style="top:640px;font-size:120px"><span class="dg">71</span><span class="dg">87</span><span class="dg">90</span><span class="dg">83</span></div>
+ <div class="a cw M" id="n2" style="top:880px;font-size:50px">Tél. 73 04 48 00</div>
+ <div class="a cw M" id="n3" style="top:980px;font-size:46px">📍 Moribabougou, Bamako</div>
+</div>
+<!-- S8 fin -->
+<div class="sc" id="s8" style="background:var(--cream);color:var(--ink)">
+ <svg class="a" id="hex2" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+ <div class="a cw U" id="e1" style="top:900px;font-size:100px;color:var(--o)">PONA</div>
+ <div class="a cw U" id="e2" style="top:1010px;font-size:62px;color:var(--o);letter-spacing:2px">DISTRIBUTION</div>
+ <div class="a cw M" id="e3" style="top:1170px;font-size:58px">La qualité fait <span id="e3h" style="padding:0 16px;border-radius:14px">la différence</span></div>
+ <div class="a cw" id="e4" style="top:1300px;font-family:DM;font-weight:700;font-size:38px;color:#555">WhatsApp +223 71 87 90 83</div>
+</div>
+<svg id="wipe" viewBox="0 0 1080 1920"></svg>
+<div id="sig">SOGOBA CRÉATIVE · BAMAKO</div>
+<script src="assets/words.js"></script>
+<script>
+// Motion Prompt (MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/): #005 Mask reveal, #007 Count-up, #017 Mask transition, #021 Flip
+const $=id=>document.getElementById(id);const NS='http://www.w3.org/2000/svg';
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const lerp=(a,b,t)=>a+(b-a)*t;const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const EZ={quintOut:x=>1-Math.pow(1-x,5),cubicOut:x=>1-Math.pow(1-x,3),cubicIn:x=>x*x*x,cubicIO:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,backOut:(x,s=1.7)=>1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2),bounce:x=>{const n=7.5625,d=2.75;if(x<1/d)return n*x*x;if(x<2/d)return n*(x-=1.5/d)*x+.75;if(x<2.5/d)return n*(x-=2.25/d)*x+.9375;return n*(x-=2.625/d)*x+.984375}};
+const E=(t,a,b,e='quintOut')=>EZ[e](seg(t,a,b));
+function tf(el,o){const {x=0,y=0,s=1,r=0,c=true,op}=o;el.style.transform=`translate(${x}px,${y}px)${c?' translate(-50%,-50%)':''} rotate(${r}deg) scale(${s})`;if(op!==undefined)el.style.opacity=op;}
+function sv(p,t,a){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+const fade=(id,t,a,d=40)=>{const p=E(t,a,a+.35,'cubicOut');tf($(id),{c:false,op:p,y:(1-p)*d})};
+const pop=(id,t,a,x,y,r=0)=>{const p=E(t,a,a+.4,'backOut');tf($(id),{x,y,s:p,op:clamp(p*2),r})};
+const O=0.3;const W=WORDS.filter(w=>!['?','!',':'].includes(w.t));const T=i=>W[i].s;
+const SC=[['s1',-1],['s2',T(7)],['s3',T(14)],['s4',T(22)],['s5',T(26)],['s6',T(34)],['s7',T(50)],['s8',T(57)]].map(([id,a],k,arr)=>({el:$(id),a:a-.12,b:k<arr.length-1?arr[k+1][1]-.12:99}));
+// --- iso helpers ---
+const IW=46,IH=26,IZ=40;const iso=(ox,oy,i,j,k)=>[ox+(i-j)*IW,oy+(i+j)*IH-k*IZ];
+function cube(g,ox,oy,i,j,k,c){const [x,y]=iso(ox,oy,i,j,k);const grp=sv(g,'g',{stroke:'#8A8984','stroke-width':1.5,'stroke-linejoin':'round'});
+ sv(grp,'polygon',{points:`${x},${y-IZ} ${x+IW},${y+IH-IZ} ${x},${y+2*IH-IZ} ${x-IW},${y+IH-IZ}`,fill:c[0]});
+ sv(grp,'polygon',{points:`${x-IW},${y+IH-IZ} ${x},${y+2*IH-IZ} ${x},${y+2*IH} ${x-IW},${y+IH}`,fill:c[1]});
+ sv(grp,'polygon',{points:`${x+IW},${y+IH-IZ} ${x},${y+2*IH-IZ} ${x},${y+2*IH} ${x+IW},${y+IH}`,fill:c[2]});
+ sv(grp,'rect',{x:x-IW*.55,y:y+IH*.9-IZ*.2,width:0,height:0});return grp}
+const GREY=['#E4E3DE','#BDBCB6','#9D9C97'];
+// S1 mur : 7 x 5 parpaings, ligne par ligne
+const wall=$('wall');sv(wall,'polygon',{points:'540,1060 1000,1320 540,1580 80,1320',fill:'#EADCC6'});
+const WB=[];for(let k=0;k<5;k++)for(let i=0;i<7;i++){WB.push({g:cube(wall,540,1060,i,0,k,GREY),i,j:0,k})}
+for(let k=0;k<5;k++)for(let j=1;j<5;j++){WB.push({g:cube(wall,540,1060,0,j,k,GREY),i:0,j,k})}
+[...WB].sort((a,b)=>(a.i+a.j)-(b.i+b.j)||a.k-b.k).forEach(b=>wall.appendChild(b.g));
+WB.sort((a,b)=>a.k-b.k||(a.i-a.j)-(b.i-b.j));
+// render order fix: re-append by depth (k asc, then i+j)
+// S2 trajet entre vendeurs
+const run=$('run');const SH=[[200,700],[820,820],[300,1060],[800,1280],[260,1450]];
+const pth=sv(run,'path',{d:'M'+SH.map(p=>p.join(' ')).join(' L'),stroke:'#FFC72C','stroke-width':8,fill:'none','stroke-dasharray':'2 22','stroke-linecap':'round'});
+const pm=sv(run,'path',{d:'M'+SH.map(p=>p.join(' ')).join(' L'),fill:'none',stroke:'none'});
+const shops=SH.map(([x,y],k)=>{const g=sv(run,'g',{});sv(g,'rect',{x:x-70,y:y-60,width:140,height:100,rx:12,fill:'#fff'});sv(g,'path',{d:`M${x-84} ${y-60} h168 l-14 -36 h-140 z`,fill:k%2?'#ED6334':'#FFC72C'});sv(g,'rect',{x:x-24,y:y-10,width:48,height:50,fill:'#0A1F5C'});const tx=sv(g,'text',{x,y:y+90,'text-anchor':'middle','font-family':'Mont','font-size':30,fill:'#fff'});tx.textContent='Vendeur '+(k+1);return g});
+const runner=sv(run,'circle',{r:22,fill:'#ED6334',stroke:'#fff','stroke-width':6});
+// S3 / S8 hexagone (logo redessiné)
+function hexLogo(svg,cx,cy,R){const P=(a,r=R)=>[cx+r*Math.cos(a),cy+r*Math.sin(a)];const A=k=>-Math.PI/2+k*Math.PI/3;const pts=[0,1,2,3,4,5].map(k=>P(A(k)));const C=[cx,cy];
+ const f=(arr,fill)=>sv(svg,'polygon',{points:arr.map(p=>p.join(',')).join(' '),fill});
+ const top=f([pts[5],pts[0],pts[1],C],'#F3A287'),left=f([pts[3],pts[4],pts[5],C],'#F8D1C2'),right=f([pts[1],pts[2],pts[3],C],'#F3835E');
+ const r2=R*.3;const inner=f([0,1,2,3,4,5].map(k=>P(A(k),r2)),'#ED6334');return {top,left,right,inner,cx,cy}}
+const H1=hexLogo($('hex'),540,700,230),H2=hexLogo($('hex2'),540,620,200);
+function hexAnim(H,t,a){[['top',0,-500],['left',-500,300],['right',500,300]].forEach(([k,dx,dy],n)=>{const p=E(t,a+n*.1,a+n*.1+.55,'quintOut');H[k].setAttribute('transform',`translate(${(1-p)*dx},${(1-p)*dy})`);H[k].style.opacity=clamp(p*2)});
+ const q=E(t,a+.5,a+.9,'backOut');H.inner.setAttribute('transform',`translate(${H.cx},${H.cy}) scale(${q}) translate(${-H.cx},${-H.cy})`)}
+// S4 matériaux iso
+const isoS=$('iso');sv(isoS,'polygon',{points:'540,760 1000,1020 540,1280 80,1020',fill:'#163380'});sv(isoS,'polygon',{points:'80,1020 540,1280 540,1310 80,1050',fill:'#0B1D50'});sv(isoS,'polygon',{points:'1000,1020 540,1280 540,1310 1000,1050',fill:'#081640'});
+function item(fn){const g=sv(isoS,'g',{});fn(g);return g}
+const I1=item(g=>{// sac de ciment
+ sv(g,'path',{d:'M330 880 q50 -18 100 0 l14 150 q-64 22 -128 0 z',fill:'#F3A287'});sv(g,'path',{d:'M330 880 q50 -18 100 0 l4 40 q-54 14 -108 0z',fill:'#1E5BC6'});sv(g,'rect',{x:342,y:950,width:76,height:40,rx:6,fill:'#fff'});const t=sv(g,'text',{x:380,y:978,'text-anchor':'middle','font-family':'Mont','font-size':20,fill:'#C0392B'});t.textContent='50 kg'});
+const pile=(cx,cy,c1,c2,dots)=>g=>{sv(g,'path',{d:`M${cx-150} ${cy} Q ${cx} ${cy-260} ${cx+150} ${cy} Q ${cx} ${cy+60} ${cx-150} ${cy}z`,fill:c1});sv(g,'path',{d:`M${cx} ${cy-130} Q ${cx+90} ${cy-60} ${cx+150} ${cy} Q ${cx+60} ${cy+40} ${cx} ${cy+30}z`,fill:c2});if(dots)for(let n=0;n<60;n++){const x=cx-120+((n*37)%240),y=cy-((n*53)%120)+10;if(Math.abs(x-cx)<150-(cy-y)*1.1)sv(g,'circle',{cx:x,cy:y,r:4+(n%3),fill:n%2?'#6E7178':'#C9CBD0'})}};
+const I2=item(pile(650,960,'#E3B672','#C99650',false));
+const I3=item(pile(430,1150,'#A9ADB5','#8B9099',true));
+const I4=item(g=>{for(let k=0;k<3;k++)for(let i=0;i<3;i++)for(let j=0;j<2;j++)cube(g,720,1020,i,j,k,GREY)});
+// wipe hexagonal (#017)
+const wp=$('wipe');const WH=[];for(let r=0;r<16;r++)for(let c=0;c<9;c++){const x=c*130+(r%2?65:0),y=r*126;WH.push({el:sv(wp,'polygon',{points:[0,1,2,3,4,5].map(k=>{const a=Math.PI/6+k*Math.PI/3;return `${x+80*Math.cos(a)},${y+80*Math.sin(a)}`}).join(' '),fill:(r+c)%3==0?'#ED6334':((r+c)%3==1?'#FFC72C':'#0A1F5C')}),d:(c+r*.5)/12,x,y})}
+function wipe(vt){let p=-1;SC.slice(1).forEach(s=>{const c=s.a+.12;if(vt>c-.32&&vt<c+.32)p=(vt-(c-.32))/.64});
+ WH.forEach(h=>{let s=0;if(p>=0){const q=clamp(p*1.6-h.d*.6);s=q<.5?EZ.cubicOut(q*2):1-EZ.cubicIn((q-.5)*2)}h.el.setAttribute('transform',`translate(${h.x},${h.y}) scale(${s}) translate(${-h.x},${-h.y})`)})}
+function render(t){const vt=t-O;wipe(vt);
+ const light=(vt>=SC[0].a&&vt<SC[1].a)||(vt>=SC[2].a&&vt<SC[3].a)||(vt>=SC[7].a);$('sig').style.color=light?'rgba(20,22,31,.4)':'rgba(255,255,255,.5)';if(vt>=SC[6].a&&vt<SC[7].a)$('sig').style.color='rgba(10,31,92,.5)';
+ SC.forEach(({el,a,b})=>{el.style.display=vt>=a&&vt<b+.12?'block':'none'});
+ // S1
+ fade('h1',vt,0);fade('h2',vt,T(3));{const p=E(vt,T(6)-.1,T(6)+.35,'backOut');tf($('h3'),{c:false,s:clamp(p,0,1.2),op:clamp(p*2)})}
+ WB.forEach((b,n)=>{const a=.15+n*.045;const p=E(vt,a,a+.35,'bounce');b.g.setAttribute('transform',`translate(0,${(1-p)*-500})`);b.g.style.opacity=vt>a?1:0});
+ // S2
+ {const a=SC[1].a+.12;fade('r1',vt,a);fade('r1b',vt,T(10));shops.forEach((g,k)=>{const p=E(vt,a+.1+k*.2,a+.5+k*.2,'backOut');g.setAttribute('transform',`translate(${SH[k][0]},${SH[k][1]}) scale(${p}) translate(${-SH[k][0]},${-SH[k][1]})`)});
+  const L=pm.getTotalLength();const p=E(vt,a+.3,T(13),'cubicIO');pth.setAttribute('stroke-dashoffset',0);pth.style.clipPath='';pth.setAttribute('stroke-dasharray',`2 22`);pth.style.strokeDasharray='2 22';pth.setAttribute('d','M'+SH.map(p=>p.join(' ')).join(' L'));
+  const P=pm.getPointAtLength(L*p);runner.setAttribute('cx',P.x);runner.setAttribute('cy',P.y+Math.sin(vt*30)*6);
+  const q=E(vt,T(13)-.05,T(13)+.2,'cubicIn');tf($('r2'),{x:540,y:1100,s:lerp(2.4,1,q),r:-8,op:clamp(q*3)});}
+ // S3 logo
+ {const a=SC[2].a+.12;hexAnim(H1,vt,a);{const q=E(vt,T(15),T(15)+.5);$('l1').style.clipPath=`inset(0 ${(1-q)*50}% 0 ${(1-q)*50}%)`}fade('l2',vt,T(16));{const p=E(vt,T(17),T(17)+.45,'backOut');tf($('l3'),{c:false,s:p,op:clamp(p*2)})}}
+ // S4 iso
+ {const a=SC[3].a+.12;fade('m0',vt,a);[[I1,T(22),'t1',330,850],[I2,T(23),'t2',580,790],[I3,T(24),'t3',430,1010],[I4,T(25),'t4',880,890]].forEach(([g,b,lab,x,y])=>{const p=E(vt,b-.1,b+.4,'bounce');g.setAttribute('transform',`translate(0,${(1-p)*-700})`);g.style.opacity=vt>b-.1?1:0;pop(lab,vt,b+.2,x,y-40)})}
+ // S5 pavés (#021 flip)
+ {const a=SC[4].a+.12;fade('p0',vt,a);[['pa',T(26),320,600],['pb',T(27),760,600],['pc',T(29),320,1040-60],['pd',T(29)+.25,760,1040-60]].forEach(([id,b,x,y],k)=>{const p=E(vt,b-.1,b+.5,'cubicOut');$(id).style.transform=`translate(${x}px,${y}px) translate(-50%,-50%) perspective(1200px) rotateY(${(1-p)*90}deg) scale(${.9+.1*p}) rotate(${[-3,2,2,-2][k]}deg)`;$(id).style.opacity=p>0?1:0;$(id).style.transform+=` scale(${1-E(vt,T(30)-.2,T(30)+.3)*.35}) translateY(${-E(vt,T(30)-.2,T(30)+.3)*180}px)`});
+  [...$('pi').children].forEach((el,k)=>{const b=[T(30),T(33)][k];const p=E(vt,b-.05,b+.4,'backOut');el.style.transform=`translateY(${(1-clamp(p))*200}px) scale(${p})`;el.style.opacity=clamp(p*2)})}
+ // S6 chat
+ {const a=SC[5].a+.12;fade('w0',vt,a);{const p=E(vt,a,a+.5,'quintOut');tf($('ph'),{c:false,y:(1-p)*600,op:p})}
+  [['b1',T(36)],['b2',T(39)],['b3',T(46)]].forEach(([id,b])=>{const p=E(vt,b,b+.35,'backOut');$(id).style.transform=`scale(${clamp(p,0,1.1)})`;$(id).style.transformOrigin=id=='b3'?'0 0':'100% 0';$(id).style.opacity=clamp(p*2);$(id).style.display=vt>b?'block':'none'});
+  {const on=vt>T(44)-.2&&vt<T(46);$('bt').style.display=on?'block':'none';$('bt').style.opacity=.5+.5*Math.sin(vt*14)}fade('w1',vt,a+.6)}
+ // S7 numéro
+ {const a=SC[6].a+.12;{const p=E(vt,a,a+.4,'backOut');tf($('n0'),{c:false,s:p,op:clamp(p*2)})}[...$('n1').children].forEach((el,k)=>{const b=T([53,54,55,56][k]);const p=E(vt,b-.1,b+.3,'backOut');el.style.display='inline-block';el.style.transform=`translateY(${(1-clamp(p))*90}px) scale(${clamp(p,0,1.2)})`;el.style.opacity=clamp(p*2);el.style.background=vt>b-.1&&vt<b+.4?'#0A1F5C':'#fff';el.style.color=vt>b-.1&&vt<b+.4?'#FFC72C':'#0A1F5C'});
+  fade('n2',vt,T(56)+.2);fade('n3',vt,T(56)+.4)}
+ // S8
+ {const a=SC[7].a+.12;hexAnim(H2,vt,a);{const q=E(vt,T(57),T(57)+.5);$('e1').style.clipPath=`inset(0 ${(1-q)*50}% 0 ${(1-q)*50}%)`}fade('e2',vt,T(58));fade('e3',vt,T(60));
+  const h=E(vt,T(62),T(62)+.4);$('e3h').style.background=`linear-gradient(90deg,#FFC72C ${h*100}%,transparent ${h*100}%)`;fade('e4',vt,T(63)+.3)}
+}
+window.render=render;
+const img=s=>new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src=s});
+window.ready=Promise.all([document.fonts.load('900 40px Unb'),document.fonts.load('800 40px Mont'),document.fonts.load('700 40px DM'),document.fonts.load('500 40px DM'),...['pave-couleurs','pave-rosace','pave-vague-blanc','pave-vague-gris'].map(n=>img(`assets/${n}.jpg`))]);
+</script></body></html>
