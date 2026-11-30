@@ -56,3 +56,11 @@ Pour **chaque scène**, chercher le mouvement adapté dans **Motion Prompt** (`n
 - **La voix :** ElevenLabs, avec Bakumba, la voix de la série. Kokoro est écarté pour ces vidéos, sa prononciation du français n'étant pas satisfaisante.
 - **Une analyse approfondie des informations fournies :** recouper les sources, signaler les contradictions, écarter ce qui n'est pas une source (une réponse de ChatGPT, par exemple), dater les chiffres, puis faire la fiche des faits avant le script.
 - Gabarit **Explainer Sogoba** (voir explainer-toguna/ et explainer-tatam/).
+
+## 8. Les courbes de mouvement (easing), d'après l'analyse du 30 nov.
+- **Jamais de mouvement linéaire** pour un élément qui entre, sort ou se déplace. Le linéaire n'est permis que pour les défilements continus (braises, lignes de vitesse).
+- **Entrée** d'un élément : *ease-out*, il arrive vite et se pose en douceur (quintOut, expoOut), en **0,4 à 0,6 s**.
+- **Sortie** : *ease-in*, il démarre doucement puis accélère, et c'est **plus court qu'une entrée** (environ 0,3 s).
+- **Déplacement de caméra, traversée d'écran, carrousel** : *ease-in-out*, lent, rapide, lent.
+- **Léger dépassement** (overshoot, backOut) : **seulement pour les boutons, les icônes et les tampons**, pas pour les textes ni les grandes images.
+- **Le mouvement annonce le texte :** l'élément arrive juste avant ou pendant le mot de la voix, jamais après.
