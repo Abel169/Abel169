@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Conseil · Photos produits au téléphone</title>
+<style>
+@font-face{font-family:Unb;src:url(fonts/unbounded-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Fr;src:url(fonts/fraunces-latin-400-italic.woff2);font-style:italic;font-weight:400}
+:root{--bg:#FFF6E9;--co:#FF5A36;--te:#11A89A;--ye:#FFC93C;--ink:#1D1B2F;--mut:#8C8698;--gr:linear-gradient(100deg,#25D0D8 0%,#7B4CF6 50%,#FE2C55 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:DM;color:var(--ink)}
+#bg{position:absolute;inset:0;background:radial-gradient(circle at 15% 85%,rgba(17,168,154,.14),transparent 40%),radial-gradient(circle at 90% 20%,rgba(255,201,60,.25),transparent 40%)}
+.a{position:absolute;left:0;top:0;will-change:transform,opacity}
+.cw{width:1080px;text-align:center;white-space:nowrap}
+.ttl{position:absolute;left:0;width:1080px;top:150px;text-align:center;white-space:nowrap}
+.chip{display:inline-block;padding:12px 28px;border-radius:40px;background:var(--ink);color:#fff;font-family:Mont;font-weight:800;font-size:30px;letter-spacing:3px}
+.big{font-family:Unb;font-weight:900;font-size:84px;letter-spacing:-2px;line-height:1.05;margin-top:18px}
+.hint{display:inline-block;margin:0 8px;padding:12px 24px;border-radius:18px;background:#fff;box-shadow:0 10px 24px rgba(0,0,0,.08);font-family:Mont;font-weight:800;font-size:32px}
+#phone{position:absolute;left:225px;top:440px;width:630px;height:1170px;border-radius:78px;background:#16151C;padding:20px;box-shadow:0 50px 100px rgba(29,27,47,.35)}
+#scr{position:relative;width:100%;height:100%;border-radius:60px;overflow:hidden;background:#000}
+#topb{position:absolute;left:0;right:0;top:0;height:90px;display:flex;align-items:center;justify-content:space-between;padding:20px 40px 0;color:#fff;font-family:Mont;font-weight:800;font-size:28px;z-index:5}
+#vf{position:absolute;left:0;top:90px;width:590px;height:790px;overflow:hidden;background:#222}
+#vfi{position:absolute;inset:0;transform-origin:50% 60%}
+#ctrl{position:absolute;left:0;right:0;bottom:0;height:340px;background:#000;z-index:5}
+.zm{display:flex;gap:18px;justify-content:center;margin-top:24px}.zm span{width:70px;height:70px;border-radius:50%;background:#2a2a2a;color:#fff;display:grid;place-items:center;font-family:Mont;font-weight:800;font-size:24px}
+#shut{position:absolute;left:50%;top:140px;width:130px;height:130px;margin-left:-65px;border-radius:50%;border:8px solid #fff;display:grid;place-items:center}#shut i{width:96px;height:96px;border-radius:50%;background:#fff}
+#post{position:absolute;inset:0;background:#F0F2F5;z-index:8;opacity:0}
+.bub{position:absolute;z-index:9;padding:16px 24px;border-radius:24px;background:#fff;font-weight:700;font-size:30px;box-shadow:0 10px 24px rgba(0,0,0,.12);white-space:nowrap}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:9}
+#dots{position:absolute;left:0;width:1080px;top:1755px;display:flex;justify-content:center;gap:16px}
+#dots b{width:54px;height:54px;border-radius:50%;border:4px solid var(--ink);display:grid;place-items:center;font-family:Unb;font-weight:900;font-size:24px;color:var(--ink);background:#fff}
+#out{position:absolute;inset:0;background:var(--bg);opacity:0;z-index:20}
+#sig{position:absolute;left:0;width:1080px;top:1850px;text-align:center;font-family:DM;font-weight:700;font-size:22px;letter-spacing:9px;color:rgba(29,27,47,.35);z-index:30}
+</style></head><body><div id="bg"></div>
+<div class="ttl" id="T0"><div class="big">Tes photos font<br><span style="color:var(--co)">fuir</span> tes clients ?</div></div>
+<div class="ttl" id="T1"><div class="big" style="font-size:72px">Ton téléphone<br><span style="color:var(--te)">suffit</span> ✓</div></div>
+<div class="ttl" id="T2"><span class="chip">ASTUCE 1/5</span><div class="big">La <span style="color:#F2A900">lumière</span> ☀️</div></div>
+<div class="ttl" id="T3"><span class="chip">ASTUCE 2/5</span><div class="big">Le <span style="color:var(--te)">fond</span></div></div>
+<div class="ttl" id="T4"><span class="chip">ASTUCE 3/5</span><div class="big" style="font-size:72px">Essuie l’<span style="color:var(--co)">objectif</span></div></div>
+<div class="ttl" id="T5"><span class="chip">ASTUCE 4/5</span><div class="big">Ne <span style="color:var(--co)">zoome</span> pas</div></div>
+<div class="ttl" id="T6"><span class="chip">ASTUCE 5/5</span><div class="big">La <span style="color:#7B4CF6">grille</span> #</div></div>
+<div class="ttl" id="T7"><div class="big">Le <span style="color:var(--te)">résultat</span> ✨</div></div>
+<div id="phone"><div id="scr">
+ <div id="topb"><span id="fl">⚡ ON</span><span style="opacity:.8">PHOTO</span><span>⚙︎</span></div>
+ <div id="vf"><div id="vfi">
+  <svg width="590" height="790" viewBox="0 0 590 790" id="sv" style="overflow:visible">
+   <defs>
+    <linearGradient id="wallD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E5A4A"/><stop offset="1" stop-color="#4A3B30"/></linearGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFDF8"/><stop offset=".62" stop-color="#F6EEE2"/><stop offset=".63" stop-color="#EDE2D1"/><stop offset="1" stop-color="#E6D8C4"/></linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF6D8" stop-opacity=".9"/><stop offset="1" stop-color="#FFF6D8" stop-opacity="0"/></linearGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E9D9B8"/><stop offset=".45" stop-color="#FFF8E8"/><stop offset="1" stop-color="#D9C49C"/></linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B98A2E"/><stop offset=".5" stop-color="#F2C45A"/><stop offset="1" stop-color="#A67A22"/></linearGradient>
+    <radialGradient id="glare"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".35" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="px" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="2"/></pattern>
+   </defs>
+   <rect x="-250" y="-250" width="1090" height="1290" fill="url(#wallD)" id="messyBg"/>
+   <rect x="-250" y="520" width="1090" height="520" fill="#3A2E25" id="messyTable"/>
+   <rect x="-250" y="-250" width="1090" height="1290" fill="url(#cloth)" id="cleanBg" opacity="0"/>
+   <g id="win" opacity="0"><polygon points="-250,-250 170,-250 620,1040 -250,1040" fill="url(#ray)"/></g>
+   <g id="clutter">
+    <g id="c1"><rect x="40" y="430" width="110" height="130" rx="14" fill="#2E86C1"/><path d="M150 460 q40 10 0 60" stroke="#2E86C1" stroke-width="14" fill="none"/></g>
+    <g id="c2"><rect x="420" y="380" width="130" height="180" rx="8" fill="#C0392B" transform="rotate(8 485 470)"/><rect x="440" y="410" width="90" height="30" fill="#F1C40F" transform="rotate(8 485 470)"/></g>
+    <g id="c3"><path d="M60 640 q120 -60 220 20 t200 -10" stroke="#111" stroke-width="10" fill="none"/></g>
+    <g id="c4"><rect x="380" y="590" width="170" height="110" rx="6" fill="#ECF0F1" transform="rotate(-10 465 645)"/><rect x="395" y="610" width="120" height="8" fill="#95A5A6" transform="rotate(-10 465 645)"/><rect x="395" y="630" width="100" height="8" fill="#95A5A6" transform="rotate(-10 465 645)"/></g>
+    <g id="c5"><circle cx="110" cy="250" r="60" fill="#7F8C8D" opacity=".6"/><rect x="250" y="120" width="40" height="200" fill="#5D4E40"/></g>
+   </g>
+   <g id="prod">
+    <ellipse cx="295" cy="602" rx="150" ry="26" fill="rgba(60,40,20,.28)"/>
+    <rect x="165" y="380" width="260" height="225" rx="30" fill="url(#jar)"/>
+    <rect x="155" y="330" width="280" height="70" rx="16" fill="url(#lid)"/>
+    <rect x="185" y="440" width="220" height="120" rx="14" fill="#2F6B3A"/>
+    <text x="295" y="500" text-anchor="middle" font-family="Unb" font-size="38" fill="#FFF3D6">KARITÉ</text>
+    <text x="295" y="538" text-anchor="middle" font-family="DM" font-weight="700" font-size="20" fill="#FFE29A" letter-spacing="3">BEURRE PUR · MALI</text>
+    <path d="M295 445 q-26 -22 -6 -40 q20 12 6 40z" fill="#8BC34A" opacity="0"/>
+   </g>
+   <rect x="-250" y="-250" width="1090" height="1290" fill="#000" id="dark" opacity=".5"/>
+   <circle cx="320" cy="430" r="170" fill="url(#glare)" id="glr"/>
+   <g id="smudge" opacity=".8"><ellipse cx="250" cy="360" rx="120" ry="90" fill="rgba(255,255,255,.22)"/><ellipse cx="270" cy="380" rx="70" ry="50" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="5"/><ellipse cx="270" cy="380" rx="90" ry="66" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="5"/><ellipse cx="270" cy="380" rx="50" ry="34" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="5"/></g>
+  </svg>
+ </div>
+  <svg id="gridL" width="590" height="790" style="position:absolute;left:0;top:0"><line x1="196" y1="0" x2="196" y2="790" stroke="#fff" stroke-width="3" pathLength="1" class="gl"/><line x1="393" y1="0" x2="393" y2="790" stroke="#fff" stroke-width="3" pathLength="1" class="gl"/><line x1="0" y1="263" x2="590" y2="263" stroke="#fff" stroke-width="3" pathLength="1" class="gl"/><line x1="0" y1="526" x2="590" y2="526" stroke="#fff" stroke-width="3" pathLength="1" class="gl"/></svg>
+  <div id="pix" style="position:absolute;inset:0;background:url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2224%22 height=%2224%22><rect width=%2212%22 height=%2212%22 fill=%22rgba(0,0,0,.12)%22/><rect x=%2212%22 y=%2212%22 width=%2212%22 height=%2212%22 fill=%22rgba(255,255,255,.12)%22/></svg>');opacity:0"></div>
+  <div id="cloth" style="position:absolute;left:-300px;top:200px;width:260px;height:340px;border-radius:30px;background:repeating-linear-gradient(45deg,#7FD1C7 0 18px,#5DBDB1 18px 36px);box-shadow:0 20px 40px rgba(0,0,0,.35)"></div>
+  <div id="bad" style="position:absolute;left:30px;top:30px;padding:10px 20px;border-radius:14px;background:var(--co);color:#fff;font-family:Mont;font-weight:800;font-size:28px;opacity:0">✗ pixelisé</div>
+ </div>
+ <div id="ctrl"><div class="zm"><span>.5</span><span id="z1" style="background:#fff;color:#000">1x</span><span id="z3">3x</span></div><div id="shut"><i></i></div></div>
+ <div id="post">
+  <div style="background:#fff;padding:40px 30px 20px;display:flex;align-items:center;gap:16px"><div style="width:64px;height:64px;border-radius:50%;background:#2F6B3A;color:#fff;display:grid;place-items:center;font-family:Unb;font-size:26px">K</div><div><div style="font-weight:700;font-size:30px">Ma Boutique Karité</div><div style="font-size:22px;color:#888">À l’instant · 🌍</div></div></div>
+  <div id="pimg" style="height:640px;overflow:hidden;background:#fff"></div>
+  <div style="background:#fff;padding:18px 30px;font-weight:700;font-size:28px;color:#555">❤️👍 <span id="lk">0</span></div>
+ </div>
+ <div class="bub" id="q1" style="left:30px;top:800px;opacity:0">😍 C’est combien ?</div>
+ <div class="bub" id="q2" style="right:30px;top:900px;opacity:0">Je prends 2 pots !</div>
+ <div id="flash"></div>
+</div></div>
+<div class="a cw" id="H" style="top:1645px"></div>
+<div id="dots"><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b></div>
+<div id="out">
+ <div class="a" id="o1" style="width:300px;height:300px;border-radius:50%;padding:10px;background:var(--gr)"><div style="width:100%;height:100%;border-radius:50%;border:8px solid var(--bg);background:#ddd url(assets/abel.jpg) center 22%/cover"></div></div>
+ <div class="a cw" id="o2" style="top:1000px;font-family:Unb;font-weight:900;font-size:90px">Abonne-toi</div>
+ <div class="a cw" id="o3" style="top:1120px;font-family:Fr;font-style:italic;font-size:56px;color:#7B4CF6">pour d’autres astuces business</div>
+ <div class="a cw" id="o4" style="top:1240px"><span class="chip" style="font-size:36px">@sogobacreative</span></div>
+</div>
+<div id="sig">SOGOBA CRÉATIVE · BAMAKO</div>
+<script src="assets/words.js"></script>
+<script>
+// Motion Prompt (MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/): #005 Mask reveal, #007 Count-up, #017 Mask transition
+// Courbes : entrées ease-out 0,45 s ; sorties ease-in 0,3 s ; caméra ease-in-out ; rebond réservé aux boutons et icônes.
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const lerp=(a,b,t)=>a+(b-a)*t;const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const EZ={out:x=>1-Math.pow(1-x,5),in:x=>x*x*x,io:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,back:(x,s=1.7)=>1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2),expo:x=>x>=1?1:1-Math.pow(2,-10*x)};
+const E=(t,a,b,e='out')=>EZ[e](seg(t,a,b));
+const O=0.3;const W=WORDS.filter(w=>!['?','!',':'].includes(w.t));const T=i=>W[i].s;
+// titres : entrée ease-out 0,45 s, sortie ease-in 0,3 s
+const TT=[['T0',-1,T(8)],['T1',T(8),T(19)],['T2',T(19),T(30)],['T3',T(30),T(45)],['T4',T(45),T(56)],['T5',T(56),T(65)],['T6',T(65),T(79)],['T7',T(79),T(86)]];
+function titles(vt){TT.forEach(([id,a,b])=>{const i=E(vt,a-.1,a+.35),o=E(vt,b-.35,b-.05,'in');const el=$(id);el.style.opacity=i*(1-o);el.style.transform=`translateY(${(1-i)*50-o*40}px)`;el.style.display=vt>a-.1&&vt<b?'block':'none'})}
+// indices sous le téléphone
+const HINTS=[[T(22),T(30),['près d’une fenêtre',T(25)],['en journée',T(27)],['sans flash',T(28)]],[T(33),T(45),['mur blanc',T(35)],['tissu uni',T(39)],['rien derrière',T(44)]],[T(48),T(56),['une trace de doigt = flou',T(51)]],[T(60),T(65),['✓ avance vers ton produit',T(60)]],[T(72),T(79),['produit sur une ligne',T(73)]]];
+let lastH=-1;function hints(vt){let hi=-1;HINTS.forEach((h,k)=>{if(vt>=h[0]-.1&&vt<h[1])hi=k});if(hi!==lastH){$('H').innerHTML=hi<0?'':HINTS[hi].slice(2).map(([s])=>`<span class="hint">${s}</span>`).join('');lastH=hi}
+ if(hi>=0){[...$('H').children].forEach((el,k)=>{const a=HINTS[hi][2+k][1];const p=E(vt,a-.1,a+.35);el.style.opacity=p*(1-E(vt,HINTS[hi][1]-.35,HINTS[hi][1]-.05,'in'));el.style.display=vt>a-.1?'inline-block':'none';el.style.transform=`translateY(${(1-p)*30}px)`})}}
+function render(t){const vt=t-O;titles(vt);hints(vt);
+ // téléphone : entrée
+ {const p=E(vt,.05,.6);$('phone').style.transform=`translateY(${(1-p)*900}px)`}
+ // état de la photo
+ const L=E(vt,T(21),T(21)+.8,'io');                    // lumière
+ $('dark').setAttribute('opacity',.5*(1-L));$('win').setAttribute('opacity',L);
+ const flOff=vt>T(29);$('fl').textContent=flOff?'⚡ OFF':'⚡ ON';$('glr').setAttribute('opacity',1-E(vt,T(29),T(29)+.3,'in'));
+ // fond : le désordre sort (ease-in, 0,3 s, en cascade), le tissu apparaît
+ ['c1','c2','c3','c4','c5'].forEach((id,k)=>{const a=T(41)+k*.08;const p=E(vt,a,a+.3,'in');const d=[[-700,0],[700,-100],[0,700],[700,300],[-500,-600]][k];$(id).setAttribute('transform',`translate(${d[0]*p},${d[1]*p})`);$(id).style.opacity=1-p});
+ const C=E(vt,T(34),T(38),'io');$('cleanBg').setAttribute('opacity',C);$('messyBg').setAttribute('opacity',1-C);$('messyTable').setAttribute('opacity',1-C);
+ // objectif : le chiffon essuie (ease-in-out), le flou et la trace disparaissent
+ const S=E(vt,T(46),T(47)+.5,'io');$('cloth').style.transform=`translate(${S*1000}px,${Math.sin(S*Math.PI*3)*60}px) rotate(${S*30}deg)`;$('cloth').style.opacity=S>0&&S<1?1:0;
+ const blur=3.2*(1-S);$('smudge').setAttribute('opacity',.8*(1-S));
+ // zoom : mauvais 3x pixelisé, puis on avance (mouvement de caméra en ease-in-out)
+ const Zb=E(vt,T(58),T(58)+.4),Zo=E(vt,T(60)-.1,T(60)+.2,'in');const bad=Zb*(1-Zo);
+ const dolly=E(vt,T(60),T(64)+.3,'io');
+ const zoomScale=1+bad*.55;const baseS=lerp(.78,1.05,dolly);
+ $('pix').style.opacity=bad*.9;$('bad').style.opacity=bad;$('z3').style.background=bad>.5?'#FFC93C':'#2a2a2a';$('z3').style.color=bad>.5?'#000':'#fff';$('z1').style.background=bad>.5?'#2a2a2a':'#fff';$('z1').style.color=bad>.5?'#fff':'#000';
+ // grille + cadrage
+ const G=E(vt,T(68),T(68)+.6,'io');document.querySelectorAll('.gl').forEach((l,k)=>{l.style.strokeDasharray=1;l.style.strokeDashoffset=1-E(vt,T(68)+k*.1,T(68)+k*.1+.5,'io');l.style.opacity=.75*(1-E(vt,T(79)+.2,T(79)+.5,'in'))});
+ const F=E(vt,T(73),T(73)+.8,'io');const tilt=lerp(-7,0,Math.max(F,C*.0));
+ $('vfi').style.transform=`translateX(${F*-98}px) rotate(${tilt}deg) scale(${baseS*zoomScale})`;
+ const bright=lerp(.75,1.06,L),sat=lerp(.8,1.12,L);$('vfi').style.filter=`blur(${blur+bad*2.5}px) brightness(${bright}) saturate(${sat})`;
+ // résultat : déclencheur (rebond autorisé : bouton), flash, publication
+ {const a=T(79);const k=vt-a;const sp=k>0&&k<.35?1-.15*Math.sin(k/.35*Math.PI):1;$('shut').style.transform=`scale(${sp})`;$('flash').style.opacity=k>0.05&&k<.5?(1-(k-.05)/.45):0;
+  const P=E(vt,a+.25,a+.75);$('post').style.opacity=P;if(P>0&&!$('pimg').firstChild){const c=$('vf').cloneNode(true);c.id='vfc';c.style.position='relative';c.style.top='0';c.style.transform='scale(1.0)';c.style.transformOrigin='0 0';c.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));$('pimg').appendChild(c)}
+  if($('pimg').firstChild){const c=$('pimg').firstChild;c.style.height='640px';c.querySelector('svg+svg')&&(c.querySelector('svg+svg').style.display='none');[...c.children].forEach(ch=>{if(ch.tagName==='DIV'&&!ch.querySelector('svg'))ch.style.display='none'})}
+  $('lk').textContent=Math.round(248*E(vt,a+.8,a+2.2,'expo'));
+  [['q1',T(83)],['q2',T(84)+.3]].forEach(([id,b])=>{const p=E(vt,b,b+.4,'back');$(id).style.opacity=clamp(p*2)*(vt>a?1:0);$(id).style.transform=`scale(${p})`})}
+ // pastilles de progression (icônes : rebond autorisé)
+ [...$('dots').children].forEach((d,k)=>{const a=[T(19),T(30),T(45),T(56),T(65)][k];const p=E(vt,a,a+.4,'back');d.style.background=vt>a?['#FFC93C','#11A89A','#FF5A36','#7B4CF6','#1D1B2F'][k]:'#fff';d.style.color=vt>a?'#fff':'#1D1B2F';d.style.transform=`scale(${vt>a?clamp(p,0,1.2):1})`;d.style.borderColor=vt>a?'transparent':'#1D1B2F'});
+ $('dots').style.opacity=E(vt,T(16),T(16)+.4)*(1-E(vt,T(79)-.3,T(79),'in'));
+ // fin
+ {const a=T(86);const p=E(vt,a-.15,a+.35);$('out').style.opacity=p;const q=E(vt,a,a+.45,'back');$('o1').style.transform=`translate(540px,760px) translate(-50%,-50%) scale(${q})`;
+  [['o2',a+.1],['o3',T(88)],['o4',T(90)]].forEach(([id,b])=>{const r=E(vt,b,b+.45);$(id).style.opacity=r;$(id).style.transform=`translateY(${(1-r)*40}px)`})}
+}
+window.render=render;
+window.ready=Promise.all([document.fonts.load('900 40px Unb'),document.fonts.load('800 40px Mont'),document.fonts.load('700 40px DM'),document.fonts.load('500 40px DM'),document.fonts.load('italic 400 40px Fr'),new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src='assets/abel.jpg'})]);
+</script></body></html>

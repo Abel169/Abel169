@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Photo produit · Couverture</title><style>
+@font-face{font-family:Unb;src:url(fonts/unbounded-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#FFF6E9;color:#1D1B2F;font-family:DM}
+.a{position:absolute}.t{left:0;width:1080px;text-align:center;white-space:nowrap}
+.card{position:absolute;top:560px;width:470px;height:700px;border-radius:40px;overflow:hidden;border:10px solid #1D1B2F;background:#000 center/cover;box-shadow:0 30px 70px rgba(29,27,47,.3)}
+.tag{position:absolute;top:1220px;padding:16px 40px;border-radius:40px;font-family:Unb;font-weight:900;font-size:44px;color:#fff}
+</style></head><body>
+<div class="a t" style="top:200px;font-family:Unb;font-weight:900;font-size:92px;letter-spacing:-2px">PHOTO PRODUIT</div>
+<div class="a t" style="top:330px;font-family:Mont;font-weight:800;font-size:62px">avec ton <span style="background:#FFC93C;padding:0 16px;border-radius:14px">téléphone</span> 📱</div>
+<div class="card" style="left:50px;background-image:url(assets/cover/avant.png);transform:rotate(-4deg)"></div>
+<div class="card" style="left:560px;background-image:url(assets/cover/apres.png);transform:rotate(3deg)"></div>
+<div class="tag" style="left:150px;background:#FF5A36;transform:rotate(-4deg)">✗ AVANT</div>
+<div class="tag" style="left:670px;background:#11A89A;transform:rotate(3deg)">✓ APRÈS</div>
+<div class="a t" style="top:1420px;font-family:Unb;font-weight:900;font-size:110px;color:#FF5A36">5 astuces</div>
+<div class="a t" style="top:1840px;font-weight:700;font-size:22px;letter-spacing:9px;color:rgba(29,27,47,.4)">SOGOBA CRÉATIVE · BAMAKO</div>
+<script>window.ready=Promise.all([document.fonts.load('900 40px Unb'),document.fonts.load('800 40px Mont'),...['avant','apres'].map(n=>new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src=`assets/cover/${n}.png`}))]);</script></body></html>
