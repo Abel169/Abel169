@@ -64,3 +64,9 @@ Pour **chaque scène**, chercher le mouvement adapté dans **Motion Prompt** (`n
 - **Déplacement de caméra, traversée d'écran, carrousel** : *ease-in-out*, lent, rapide, lent.
 - **Léger dépassement** (overshoot, backOut) : **seulement pour les boutons, les icônes et les tampons**, pas pour les textes ni les grandes images.
 - **Le mouvement annonce le texte :** l'élément arrive juste avant ou pendant le mot de la voix, jamais après.
+
+## 9. En attente (à faire seulement quand Abel le demande)
+- **Les versions modifiables des histoires de marque**, en deux formes :
+  1. un kit « remplir et exporter » (`contenu.txt`, un dossier `photos/`, `exporter.bat`, avec Node.js et FFmpeg sur Windows) pour les épisodes déjà faits ;
+  2. un gabarit After Effects 2024 (script `.jsx` avec de vrais calques et images clés), à tester d'abord sur l'épisode 7 (Studio Sam).
+- **Rappel :** une nouvelle voix oblige à recaler les temps des scènes.
