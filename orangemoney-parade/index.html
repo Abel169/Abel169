@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Spot · Parade Orange Money</title>
+<style>
+@font-face{font-family:Unb;src:url(fonts/unbounded-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Mont;src:url(fonts/montserrat-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:DM;src:url(fonts/dm-sans-latin-500-normal.woff2);font-weight:500}
+:root{--o:#FF7900;--k:#0B0B0B;--w:#FFFFFF;--g:#F3F3F3}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--k);font-family:DM;color:#fff}
+.a{position:absolute;left:0;top:0;will-change:transform,opacity}
+.cw{width:1080px;text-align:center;white-space:nowrap}
+.sc{position:absolute;inset:0;display:none;overflow:hidden}
+.U{font-family:Unb;font-weight:900;letter-spacing:-2px;line-height:1}
+.M{font-family:Mont;font-weight:800}
+.chip{display:inline-block;padding:16px 36px;border-radius:60px;background:var(--o);color:#000;font-family:Mont;font-weight:800;font-size:40px}
+.om{display:inline-flex;align-items:center;gap:22px}
+.om .sq{width:120px;height:120px;background:var(--o);display:grid;place-items:center;font-family:Unb;font-weight:900;font-size:58px;color:#000}
+.om .tx{font-family:Unb;font-weight:900;font-size:86px;letter-spacing:-2px;line-height:.95;text-align:left}
+.ph{border-radius:30px;background:#222 center/cover;border:8px solid #fff;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.ben{width:280px;text-align:center}.ben .c{width:200px;height:200px;margin:0 auto;border-radius:50%;background:var(--o);display:grid;place-items:center;font-size:100px}.ben .l{margin-top:18px;font-family:Mont;font-weight:800;font-size:42px}
+#sig{position:absolute;left:0;width:1080px;top:1850px;text-align:center;font-family:DM;font-weight:700;font-size:22px;letter-spacing:9px;z-index:50}
+#road{position:absolute;left:0;width:1080px;height:330px;top:1450px}
+#wipe{position:absolute;inset:0;background:var(--o);z-index:40;transform:translateX(-110%)}
+</style></head><body>
+<!-- route + défilé (permanent sur S1-S2) -->
+<svg id="road" viewBox="0 0 1080 330"><rect y="70" width="1080" height="260" fill="#1A1A1A"/><g id="dash"></g><g id="convoy"></g></svg>
+<div class="sc" id="s1">
+ <div class="a cw U" id="h1" style="top:300px;font-size:150px">BAMAKO,</div>
+ <div class="a cw M" id="h2" style="top:470px;font-size:72px;color:#ccc">tu entends ça ? 📣</div>
+ <div class="a cw U" id="h3" style="top:680px;font-size:96px;color:var(--o)">LA PARADE</div>
+ <div class="a cw U" id="h4" style="top:800px;font-size:90px">ORANGE MONEY</div>
+ <div class="a cw" id="h5" style="top:1000px"><span class="chip">arrive ! 🛺🛺🛺</span></div>
+</div>
+<div class="sc" id="s2">
+ <div class="a ph" id="r0" style="left:60px;top:120px;width:960px;height:635px;background-image:url(assets/parade.jpg)"></div>
+ <svg class="a" width="1080" height="1920" viewBox="0 0 1080 1920"><path id="rp" d="M170 1000 C 420 1250, 620 900, 840 1180" stroke="#FF7900" stroke-width="12" stroke-dasharray="4 26" stroke-linecap="round" fill="none"/><path id="rpm" d="M170 1000 C 420 1250, 620 900, 840 1180" fill="none"/></svg>
+ <div class="a" id="r1"><div style="text-align:center"><div style="width:44px;height:44px;margin:0 auto 12px;border-radius:50%;background:#fff;border:12px solid var(--o)"></div><div class="M" style="font-size:44px">ACI 2000</div></div></div>
+ <div class="a" id="r2"><div style="text-align:center"><div style="width:44px;height:44px;margin:0 auto 12px;border-radius:50%;background:#fff;border:12px solid var(--o)"></div><div class="M" style="font-size:44px">Tour d’Afrique</div></div></div>
+ <div class="a" id="rk" style="font-size:80px">🛺</div>
+ <div class="a cw M" id="r3" style="top:1300px;font-size:52px">aux couleurs <span style="color:var(--o)">orange</span></div>
+</div>
+<div class="sc" id="s3" style="background:var(--o)">
+ <div class="a cw" id="n1" style="top:520px;font-size:230px">📩</div>
+ <div class="a cw U" id="n2" style="top:900px;font-size:110px;color:#000">UNE BONNE</div>
+ <div class="a cw U" id="n3" style="top:1020px;font-size:110px;color:#fff">NOUVELLE !</div>
+</div>
+<div class="sc" id="s4">
+ <div class="a cw M" id="z0" style="top:330px;font-size:58px;color:#ccc">Transfert national</div>
+ <div class="a cw U" id="z1" style="top:470px;font-size:520px;color:var(--o);letter-spacing:-20px">0F</div>
+ <div class="a cw" id="z2" style="top:1120px"><span class="chip" style="font-size:48px">🇲🇱 partout au Mali</span></div>
+</div>
+<div class="sc" id="s5" style="background:#fff;color:#000">
+ <div class="a cw M" id="t0" style="top:300px;font-size:58px">Total frais de retrait</div>
+ <svg class="a" id="t1" width="1080" height="900" viewBox="0 0 1080 900" style="top:420px"><rect x="300" y="140" width="200" height="560" rx="20" fill="#DDD"/><rect id="bar2" x="580" y="140" width="200" height="560" rx="20" fill="#FF7900"/><path id="arw" d="M680 120 L680 40" stroke="#000" stroke-width="0"/></svg>
+ <div class="a" id="t2" style="font-family:Unb;font-weight:900;font-size:180px;color:#000">↓</div>
+ <div class="a cw U" id="t3" style="top:1220px;font-size:120px;color:var(--o)">A BAISSÉ</div>
+</div>
+<div class="sc" id="s6">
+ <div class="a" id="b0" style="left:0;top:330px;width:1080px;display:flex;justify-content:center;gap:40px">
+  <div class="ben"><div class="c">👨‍👩‍👧</div><div class="l">envoyer</div></div><div class="ben"><div class="c">🛒</div><div class="l">payer</div></div><div class="ben"><div class="c">💵</div><div class="l">retirer</div></div></div>
+ <div class="a cw U" id="b1" style="top:900px;font-size:100px">SIMPLE</div>
+ <div class="a cw U" id="b2" style="top:1030px;font-size:100px;color:var(--o)">&amp; MOINS CHER</div>
+</div>
+<div class="sc" id="s7">
+ <div class="a ph" id="e0" style="left:90px;top:160px;width:900px;height:560px;background-image:url(assets/katakatanis.jpg)"></div>
+ <div class="a cw" id="e1" style="top:820px"><span class="om"><span class="sq">OM</span><span class="tx">Orange<br>Money</span></span></div>
+ <div class="a cw M" id="e2" style="top:1110px;font-size:54px">ton argent, <span style="color:var(--o)">partout avec toi</span></div>
+ <div class="a cw" id="e3" style="top:1230px"><span class="chip" style="font-size:38px">#ngaorangemoney</span></div>
+</div>
+<div id="wipe"></div>
+<div id="sig">MOTION DESIGN · SOGOBA CRÉATIVE</div>
+<script src="assets/words.js"></script>
+<script>
+// Motion Prompt (MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/): #005 Mask reveal, #007 Count-up, #017 Mask transition
+// Courbes : entrées ease-out, sorties ease-in courtes, caméra ease-in-out, rebond réservé aux icônes et boutons.
+const $=id=>document.getElementById(id);const NS='http://www.w3.org/2000/svg';
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const lerp=(a,b,t)=>a+(b-a)*t;const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const EZ={out:x=>1-Math.pow(1-x,5),in:x=>x*x*x,io:x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,back:(x,s=1.7)=>1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2),expo:x=>x>=1?1:1-Math.pow(2,-10*x)};
+const E=(t,a,b,e='out')=>EZ[e](seg(t,a,b));
+function tf(el,o){const {x=0,y=0,s=1,r=0,c=true,op}=o;el.style.transform=`translate(${x}px,${y}px)${c?' translate(-50%,-50%)':''} rotate(${r}deg) scale(${s})`;if(op!==undefined)el.style.opacity=op;}
+function sv(p,t,a){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+const fade=(id,t,a,d=40)=>{const p=E(t,a,a+.4);tf($(id),{c:false,op:p,y:(1-p)*d})};
+const slam=(id,t,a,from=2)=>{const p=E(t,a,a+.25,'in');tf($(id),{c:false,s:lerp(from,1,p),op:clamp(p*3)})};
+const O=0.3;const W=WORDS.filter(w=>!['?','!',':'].includes(w.t));const T=i=>W[i].s;
+const CUT=[[ 's1',-1],['s2',T(9)],['s3',T(22)],['s4',T(28)],['s5',T(35)],['s6',T(44)],['s7',T(55)]];
+// katakatani (tricycle cargo + parasol orange)
+function kata(g){sv(g,'rect',{x:0,y:-70,width:130,height:62,rx:6,fill:'#3B5BA9'});sv(g,'rect',{x:6,y:-64,width:118,height:12,fill:'#FF7900'});
+ sv(g,'path',{d:'M130 -40 h40 l20 30 v22 h-60z',fill:'#E8E8E8'});sv(g,'rect',{x:138,y:-36,width:26,height:22,fill:'#7FB3D5'});
+ sv(g,'line',{x1:60,y1:-70,x2:60,y2:-150,stroke:'#555','stroke-width':5});sv(g,'path',{d:'M-10 -150 Q60 -205 130 -150z',fill:'#FF7900'});sv(g,'path',{d:'M-10 -150 Q60 -170 130 -150',stroke:'#C85F00','stroke-width':3,fill:'none'});
+ for(const x of [25,105,175]){sv(g,'circle',{cx:x,cy:2,r:20,fill:'#111'});sv(g,'circle',{cx:x,cy:2,r:8,fill:'#999'})}}
+const cv=$('convoy');const K=[];for(let i=0;i<7;i++){const g=sv(cv,'g',{});kata(g);K.push(g)}
+const dash=$('dash');for(let i=0;i<14;i++)sv(dash,'rect',{x:i*90,y:205,width:50,height:8,fill:'#FFF',opacity:.6});
+function render(t){const vt=t-O;
+ // défilé : linéaire autorisé (mouvement continu)
+ const roadOn=vt<CUT[2][1]-.1;$('road').style.opacity=roadOn?1:0;
+ K.forEach((g,i)=>{const x=((vt*260+i*230)%(1080+460))-300;g.setAttribute('transform',`translate(${x},${250+Math.sin(vt*14+i)*3})`)});
+ dash.setAttribute('transform',`translate(${-(vt*260)%90},0)`);
+ // scènes + volet orange (#017)
+ CUT.forEach(([id,a],k)=>{const b=k<CUT.length-1?CUT[k+1][1]:99;$(id).style.display=vt>=a-.05&&vt<b?'block':'none'});
+ let w=-1;CUT.slice(1).forEach(([id,c])=>{if(vt>c-.3&&vt<c+.3)w=(vt-(c-.3))/.6});$('wipe').style.transform=w<0?'translateX(-110%)':`translateX(${lerp(-110,110,EZ.io(w))}%) skewX(-10deg)`;
+ const light=(vt>=CUT[4][1]&&vt<CUT[5][1]);$('sig').style.color=light?'rgba(0,0,0,.45)':(vt>=CUT[2][1]&&vt<CUT[3][1]?'rgba(0,0,0,.5)':'rgba(255,255,255,.5)');
+ // S1
+ slam('h1',vt,-.05,1.8);fade('h2',vt,T(1));{const p=E(vt,T(5)-.1,T(5)+.4);$('h3').style.clipPath=`inset(0 ${(1-p)*100}% 0 0)`;tf($('h3'),{c:false})}{const p=E(vt,T(6)-.1,T(6)+.4);$('h4').style.clipPath=`inset(0 0 0 ${(1-p)*100}%)`;tf($('h4'),{c:false})}
+ {const p=E(vt,T(8),T(8)+.4,'back');tf($('h5'),{c:false,s:clamp(p,0,1.2),op:clamp(p*2)})}
+ // S2 (caméra ease-in-out)
+ {const a=CUT[1][1];const p=E(vt,a,a+.5);tf($('r0'),{c:false,op:p,y:(1-p)*60});$('r0').style.backgroundSize=`${lerp(115,100,seg(vt,a,a+4))}%`}
+ {const p=E(vt,T(10)-.1,T(10)+.4,'back');tf($('r1'),{x:170,y:1060,s:p,op:clamp(p*2)})}{const p=E(vt,T(14)-.1,T(14)+.4,'back');tf($('r2'),{x:840,y:1240,s:p,op:clamp(p*2)})}
+ {const m=$('rpm'),L=m.getTotalLength(),p=E(vt,T(10),T(15),'io');const P=m.getPointAtLength(L*p);tf($('rk'),{x:P.x,y:P.y-40,op:vt>T(10)?1:0});$('rp').style.opacity=E(vt,T(10),T(10)+.3)}
+ fade('r3',vt,T(19));
+ // S3
+ {const p=E(vt,T(22),T(22)+.45,'back');tf($('n1'),{c:false,s:clamp(p,0,1.2),op:clamp(p*2),r:Math.sin(vt*10)*4*clamp(1-seg(vt,T(22)+.5,T(27)))})}fade('n2',vt,T(25));fade('n3',vt,T(26));
+ // S4 0F (slam)
+ fade('z0',vt,T(28));{const a=T(33)-.1;const p=E(vt,a,a+.28,'in');tf($('z1'),{c:false,s:lerp(2.6,1,p),op:clamp(p*3)})}{const p=E(vt,T(34)+.2,T(34)+.6,'back');tf($('z2'),{c:false,s:clamp(p,0,1.15),op:clamp(p*2)})}
+ // S5 baisse (ease-in-out)
+ fade('t0',vt,T(35));{const p=E(vt,T(41),T(43)+.2,'io');const h=lerp(560,250,p);$('bar2').setAttribute('y',700-h+0);$('bar2').setAttribute('height',h)}
+ {const p=E(vt,T(43)-.1,T(43)+.35,'back');tf($('t2'),{x:680,y:420+lerp(-120,300,E(vt,T(41),T(43)+.2,'io')),s:clamp(p,0,1.1),op:clamp(p*2)})}{const p=E(vt,T(43),T(43)+.25,'in');tf($('t3'),{c:false,s:lerp(1.8,1,p),op:clamp(p*3)})}
+ // S6
+ [...$('b0').children].forEach((el,k)=>{const a=T([44,48,49][k])-.05;const p=E(vt,a,a+.4,'back');el.style.transform=`scale(${clamp(p,0,1.15)})`;el.style.opacity=clamp(p*2)});fade('b1',vt,T(51));fade('b2',vt,T(53));
+ // S7
+ {const a=CUT[6][1];const p=E(vt,a,a+.5);tf($('e0'),{c:false,op:p,y:(1-p)*60});const q=E(vt,a+.15,a+.65,'back');tf($('e1'),{c:false,s:clamp(q,0,1.1),op:clamp(q*2)});fade('e2',vt,T(57));{const r=E(vt,T(61)+.2,T(61)+.6,'back');tf($('e3'),{c:false,s:clamp(r,0,1.1),op:clamp(r*2)})}}
+}
+window.render=render;
+const img=s=>new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src=s});
+window.ready=Promise.all([document.fonts.load('900 40px Unb'),document.fonts.load('800 40px Mont'),document.fonts.load('700 40px DM'),img('assets/parade.jpg'),img('assets/katakatanis.jpg')]);
+</script></body></html>
